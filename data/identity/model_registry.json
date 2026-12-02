@@ -644,6 +644,35 @@
       }
     }
   },
+  "amazon/amazon-ergo": {
+    "family_id": "amazon/amazon-ergo",
+    "canonical_family_name": "Amazon Ergo",
+    "provider": "Amazon",
+    "version": null,
+    "source_aliases": {
+      "artificial_analysis": [
+        "Amazon Ergo"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/amazon-ergo"
+      ]
+    },
+    "variants": {
+      "amazon/amazon-ergo:default": {
+        "variant_id": "amazon/amazon-ergo:default",
+        "deployment_profile_id": "amazon/amazon-ergo:default:deployment",
+        "source_name": "Amazon Ergo",
+        "reasoning_effort": null,
+        "deployment_profile": [],
+        "fallback_enabled": false,
+        "parameter_count": null
+      }
+    }
+  },
   "amazon/nova-2-0-lite": {
     "family_id": "amazon/nova-2-0-lite",
     "canonical_family_name": "Nova 2.0 Lite",
@@ -4515,64 +4544,6 @@
         "variant_id": "unknown/magistral-small-1-2:default",
         "deployment_profile_id": "unknown/magistral-small-1-2:default:deployment",
         "source_name": "Magistral Small 1.2",
-        "reasoning_effort": null,
-        "deployment_profile": [],
-        "fallback_enabled": false,
-        "parameter_count": null
-      }
-    }
-  },
-  "unknown/mai-code-2": {
-    "family_id": "unknown/mai-code-2",
-    "canonical_family_name": "MAI Code 2",
-    "provider": null,
-    "version": null,
-    "source_aliases": {
-      "artificial_analysis": [
-        "MAI Code 2"
-      ],
-      "llmstats": []
-    },
-    "source_ids": {},
-    "source_urls": {
-      "artificial_analysis": [
-        "https://artificialanalysis.ai/models/mai-code-2"
-      ]
-    },
-    "variants": {
-      "unknown/mai-code-2:default": {
-        "variant_id": "unknown/mai-code-2:default",
-        "deployment_profile_id": "unknown/mai-code-2:default:deployment",
-        "source_name": "MAI Code 2",
-        "reasoning_effort": null,
-        "deployment_profile": [],
-        "fallback_enabled": false,
-        "parameter_count": null
-      }
-    }
-  },
-  "unknown/mai-code-2-1": {
-    "family_id": "unknown/mai-code-2-1",
-    "canonical_family_name": "MAI Code 2.1",
-    "provider": null,
-    "version": "2.1",
-    "source_aliases": {
-      "artificial_analysis": [
-        "MAI Code 2.1"
-      ],
-      "llmstats": []
-    },
-    "source_ids": {},
-    "source_urls": {
-      "artificial_analysis": [
-        "https://artificialanalysis.ai/models/mai-code-2-1"
-      ]
-    },
-    "variants": {
-      "unknown/mai-code-2-1:default": {
-        "variant_id": "unknown/mai-code-2-1:default",
-        "deployment_profile_id": "unknown/mai-code-2-1:default:deployment",
-        "source_name": "MAI Code 2.1",
         "reasoning_effort": null,
         "deployment_profile": [],
         "fallback_enabled": false,
