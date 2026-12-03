@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T08:11:43.683035+00:00",
+  "generated_at": "2026-12-03T12:48:56.015076+00:00",
   "methodology_version": "LLMStats source-native current",
   "source": "LLMStats",
-  "source_updated_at": "2026-12-02T08:12:13.374771+00:00",
+  "source_updated_at": "2026-12-03T12:49:22.847024+00:00",
   "source_health": {
     "source": "LLMStats",
     "rows_scraped": 110,
@@ -12,15 +12,23 @@
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 29.685,
-    "timestamp": "2026-12-02T08:12:13.374771+00:00",
+    "duration_seconds": 26.828,
+    "timestamp": "2026-12-03T12:49:22.847024+00:00",
     "parse_warning_count": 0,
     "warnings": [],
-    "last_successful_update": "2026-12-02T08:12:13.374771+00:00",
+    "last_successful_update": "2026-12-03T12:49:22.847024+00:00",
     "schema_changes": []
   },
   "capability": "reasoning",
   "benchmark_columns": [
+    {
+      "benchmark_id": "llmstats__terminal-bench-4-0",
+      "canonical_name": "Terminal-Bench 4.0",
+      "version": null,
+      "source_name": "Terminal-Bench 4.0",
+      "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
+      "source_population": 41
+    },
     {
       "benchmark_id": "scicode",
       "canonical_name": "SciCode",
@@ -44,14 +52,6 @@
       "source_name": "MCP Atlas",
       "source_url": "https://llm-stats.com/benchmarks/mcp-atlas",
       "source_population": 44
-    },
-    {
-      "benchmark_id": "llmstats__terminal-bench-4-0",
-      "canonical_name": "Terminal-Bench 4.0",
-      "version": null,
-      "source_name": "Terminal-Bench 4.0",
-      "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
-      "source_population": 40
     },
     {
       "benchmark_id": "aime_2025",
@@ -138,10 +138,10 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10,
-            "tool_calling": 9
+            "reasoning": 7,
+            "tool_calling": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -241,10 +241,10 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10,
-            "tool_calling": 9
+            "reasoning": 7,
+            "tool_calling": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -324,10 +324,10 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10,
-            "tool_calling": 9
+            "reasoning": 7,
+            "tool_calling": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -446,10 +446,10 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10,
-            "tool_calling": 9
+            "reasoning": 7,
+            "tool_calling": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -516,7 +516,7 @@
     },
     {
       "category_rank": 9.0,
-      "category_score": 52.9,
+      "category_score": 53.0,
       "source_name": "Kimi K3.1 Pro",
       "provider": "MoonshotAI",
       "source_model_id": "kimi-k3.1-pro",
@@ -568,17 +568,17 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10,
-            "tool_calling": 9
+            "reasoning": 7,
+            "tool_calling": 7
           },
-          "source_population": 40
+          "source_population": 41
         }
       },
       "source_updated_at": null
     },
     {
       "category_rank": 10.0,
-      "category_score": 52.8,
+      "category_score": 52.9,
       "source_name": "Claude Mythos 5.2",
       "provider": "Anthropic",
       "source_model_id": "claude-mythos-5-2",
@@ -611,17 +611,17 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10,
-            "tool_calling": 9
+            "reasoning": 7,
+            "tool_calling": 7
           },
-          "source_population": 40
+          "source_population": 41
         }
       },
       "source_updated_at": null
     },
     {
       "category_rank": 11.0,
-      "category_score": 52.2,
+      "category_score": 52.3,
       "source_name": "Claude Opus 5",
       "provider": "Anthropic",
       "source_model_id": "claude-opus-5",
@@ -672,9 +672,9 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10
+            "reasoning": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -749,7 +749,7 @@
           ],
           "source_column_indices": {
             "coding": 13,
-            "reasoning": 8
+            "reasoning": 9
           },
           "source_population": 57
         },
@@ -768,9 +768,9 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10
+            "reasoning": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -827,10 +827,10 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10,
-            "tool_calling": 9
+            "reasoning": 7,
+            "tool_calling": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -856,7 +856,7 @@
     },
     {
       "category_rank": 14.0,
-      "category_score": 49.7,
+      "category_score": 49.5,
       "source_name": "ERNIE 5.5 Flash Preview",
       "provider": "Baidu",
       "source_model_id": "ernie-5.5-flash-preview",
@@ -908,8 +908,8 @@
           ],
           "source_column_indices": {
             "coding": 16,
-            "reasoning": 9,
-            "tool_calling": 8
+            "reasoning": 10,
+            "tool_calling": 9
           },
           "source_population": 44
         },
@@ -929,10 +929,10 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10,
-            "tool_calling": 9
+            "reasoning": 7,
+            "tool_calling": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -958,7 +958,7 @@
     },
     {
       "category_rank": 15.0,
-      "category_score": 49.6,
+      "category_score": 49.5,
       "source_name": "Claude Fable 5",
       "provider": "Anthropic",
       "source_model_id": "claude-fable-5",
@@ -990,7 +990,7 @@
           ],
           "source_column_indices": {
             "coding": 13,
-            "reasoning": 8
+            "reasoning": 9
           },
           "source_population": 57
         },
@@ -1009,9 +1009,9 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10
+            "reasoning": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -1087,8 +1087,8 @@
           ],
           "source_column_indices": {
             "coding": 16,
-            "reasoning": 9,
-            "tool_calling": 8
+            "reasoning": 10,
+            "tool_calling": 9
           },
           "source_population": 44
         },
@@ -1108,8 +1108,8 @@
           ],
           "source_column_indices": {
             "coding": 13,
-            "reasoning": 8,
-            "tool_calling": 7
+            "reasoning": 9,
+            "tool_calling": 8
           },
           "source_population": 57
         },
@@ -1137,7 +1137,7 @@
     },
     {
       "category_rank": 17.0,
-      "category_score": 49.3,
+      "category_score": 49.4,
       "source_name": "Claude Fable 5.1",
       "provider": "Anthropic",
       "source_model_id": "claude-fable-5-1",
@@ -1167,9 +1167,9 @@
             "reasoning"
           ],
           "source_column_indices": {
-            "reasoning": 10
+            "reasoning": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -1268,8 +1268,8 @@
           ],
           "source_column_indices": {
             "coding": 13,
-            "reasoning": 8,
-            "tool_calling": 7
+            "reasoning": 9,
+            "tool_calling": 8
           },
           "source_population": 57
         },
@@ -1297,7 +1297,7 @@
     },
     {
       "category_rank": 21.0,
-      "category_score": 49.1,
+      "category_score": 49.0,
       "source_name": "GLM-5.3",
       "provider": "ZAI",
       "source_model_id": "glm-5.3",
@@ -1330,8 +1330,8 @@
           ],
           "source_column_indices": {
             "coding": 13,
-            "reasoning": 8,
-            "tool_calling": 7
+            "reasoning": 9,
+            "tool_calling": 8
           },
           "source_population": 57
         },
@@ -1351,10 +1351,10 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10,
-            "tool_calling": 9
+            "reasoning": 7,
+            "tool_calling": 7
           },
-          "source_population": 40
+          "source_population": 41
         },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
@@ -1431,28 +1431,9 @@
           ],
           "source_column_indices": {
             "coding": 16,
-            "reasoning": 9
-          },
-          "source_population": 44
-        },
-        "llmstats__terminal-bench-4-0": {
-          "benchmark_id": "llmstats__terminal-bench-4-0",
-          "canonical_name": "Terminal-Bench 4.0",
-          "source_name": "Terminal-Bench 4.0",
-          "value": 23.6,
-          "raw_value": "23.6%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
-          "capabilities": [
-            "coding",
-            "reasoning"
-          ],
-          "source_column_indices": {
-            "coding": 17,
             "reasoning": 10
           },
-          "source_population": 40
+          "source_population": 44
         }
       },
       "source_updated_at": null
@@ -1491,9 +1472,9 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10
+            "reasoning": 7
           },
-          "source_population": 40
+          "source_population": 41
         }
       },
       "source_updated_at": null
@@ -1531,8 +1512,8 @@
             "tool_calling"
           ],
           "source_column_indices": {
-            "reasoning": 8,
-            "tool_calling": 7
+            "reasoning": 9,
+            "tool_calling": 8
           },
           "source_population": 57
         },
@@ -1550,8 +1531,8 @@
             "tool_calling"
           ],
           "source_column_indices": {
-            "reasoning": 9,
-            "tool_calling": 8
+            "reasoning": 10,
+            "tool_calling": 9
           },
           "source_population": 44
         }
@@ -1590,7 +1571,7 @@
             "reasoning"
           ],
           "source_column_indices": {
-            "reasoning": 8
+            "reasoning": 9
           },
           "source_population": 57
         },
@@ -1646,7 +1627,7 @@
             "reasoning"
           ],
           "source_column_indices": {
-            "reasoning": 8
+            "reasoning": 9
           },
           "source_population": 57
         },
@@ -1663,7 +1644,7 @@
             "reasoning"
           ],
           "source_column_indices": {
-            "reasoning": 9
+            "reasoning": 10
           },
           "source_population": 44
         },
@@ -1690,6 +1671,85 @@
     {
       "category_rank": 27.0,
       "category_score": 47.6,
+      "source_name": "Inkling 2 Small",
+      "provider": "Thinking Machines",
+      "source_model_id": "inkling-2-small",
+      "source_model_url": "https://llm-stats.com/models/inkling-2-small",
+      "license": "Proprietary",
+      "family_id": "thinking-machines/inkling-2-small",
+      "matched_aa_family_id": null,
+      "match_status": "source_missing",
+      "match_confidence": 0.0,
+      "score_status": "llmstats_only",
+      "score_status_label": "LLMStats only",
+      "availability_class": "unknown",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {
+        "mcp_atlas": {
+          "benchmark_id": "mcp_atlas",
+          "canonical_name": "MCP Atlas",
+          "source_name": "MCP Atlas",
+          "value": 85.0,
+          "raw_value": "85.0%",
+          "version": "source-reported",
+          "provenance": "Source observation",
+          "source_url": "https://llm-stats.com/benchmarks/mcp-atlas",
+          "capabilities": [
+            "reasoning"
+          ],
+          "source_column_indices": {
+            "reasoning": 10
+          },
+          "source_population": 44
+        },
+        "browsecomp": {
+          "benchmark_id": "browsecomp",
+          "canonical_name": "BrowseComp",
+          "source_name": "BrowseComp",
+          "value": 90.2,
+          "raw_value": "90.2%",
+          "version": "source-reported",
+          "provenance": "Source observation",
+          "source_url": "https://llm-stats.com/benchmarks/browsecomp",
+          "capabilities": [
+            "reasoning",
+            "research"
+          ],
+          "source_column_indices": {
+            "reasoning": 12,
+            "research": 7
+          },
+          "source_population": 77
+        }
+      },
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 28.0,
+      "category_score": 47.5,
+      "source_name": "Qwen3.8-Flash-Next",
+      "provider": "Alibaba",
+      "source_model_id": "qwen3.8-flash-next",
+      "source_model_url": "https://llm-stats.com/models/qwen3.8-flash-next",
+      "license": "Open Source",
+      "family_id": "alibaba/qwen3-8-flash-next",
+      "matched_aa_family_id": "alibaba/qwen3-8-flash-next",
+      "match_status": "matched_family",
+      "match_confidence": 0.95,
+      "score_status": "consensus",
+      "score_status_label": "Consensus",
+      "availability_class": "open_weights",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {},
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 29.0,
+      "category_score": 47.5,
       "source_name": "LongCat-2.5",
       "provider": "Meituan",
       "source_model_id": "longcat-2.5",
@@ -1741,8 +1801,8 @@
           ],
           "source_column_indices": {
             "coding": 16,
-            "reasoning": 9,
-            "tool_calling": 8
+            "reasoning": 10,
+            "tool_calling": 9
           },
           "source_population": 44
         },
@@ -1762,8 +1822,8 @@
           ],
           "source_column_indices": {
             "coding": 13,
-            "reasoning": 8,
-            "tool_calling": 7
+            "reasoning": 9,
+            "tool_calling": 8
           },
           "source_population": 57
         },
@@ -1783,96 +1843,17 @@
           ],
           "source_column_indices": {
             "coding": 17,
-            "reasoning": 10,
-            "tool_calling": 9
+            "reasoning": 7,
+            "tool_calling": 7
           },
-          "source_population": 40
+          "source_population": 41
         }
       },
-      "source_updated_at": null
-    },
-    {
-      "category_rank": 28.0,
-      "category_score": 47.6,
-      "source_name": "Inkling 2 Small",
-      "provider": "Thinking Machines",
-      "source_model_id": "inkling-2-small",
-      "source_model_url": "https://llm-stats.com/models/inkling-2-small",
-      "license": "Proprietary",
-      "family_id": "thinking-machines/inkling-2-small",
-      "matched_aa_family_id": null,
-      "match_status": "source_missing",
-      "match_confidence": 0.0,
-      "score_status": "llmstats_only",
-      "score_status_label": "LLMStats only",
-      "availability_class": "unknown",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {
-        "mcp_atlas": {
-          "benchmark_id": "mcp_atlas",
-          "canonical_name": "MCP Atlas",
-          "source_name": "MCP Atlas",
-          "value": 85.0,
-          "raw_value": "85.0%",
-          "version": "source-reported",
-          "provenance": "Source observation",
-          "source_url": "https://llm-stats.com/benchmarks/mcp-atlas",
-          "capabilities": [
-            "reasoning"
-          ],
-          "source_column_indices": {
-            "reasoning": 9
-          },
-          "source_population": 44
-        },
-        "browsecomp": {
-          "benchmark_id": "browsecomp",
-          "canonical_name": "BrowseComp",
-          "source_name": "BrowseComp",
-          "value": 90.2,
-          "raw_value": "90.2%",
-          "version": "source-reported",
-          "provenance": "Source observation",
-          "source_url": "https://llm-stats.com/benchmarks/browsecomp",
-          "capabilities": [
-            "reasoning",
-            "research"
-          ],
-          "source_column_indices": {
-            "reasoning": 12,
-            "research": 7
-          },
-          "source_population": 77
-        }
-      },
-      "source_updated_at": null
-    },
-    {
-      "category_rank": 29.0,
-      "category_score": 47.5,
-      "source_name": "Qwen3.8-Flash-Next",
-      "provider": "Alibaba",
-      "source_model_id": "qwen3.8-flash-next",
-      "source_model_url": "https://llm-stats.com/models/qwen3.8-flash-next",
-      "license": "Open Source",
-      "family_id": "alibaba/qwen3-8-flash-next",
-      "matched_aa_family_id": "alibaba/qwen3-8-flash-next",
-      "match_status": "matched_family",
-      "match_confidence": 0.95,
-      "score_status": "consensus",
-      "score_status_label": "Consensus",
-      "availability_class": "open_weights",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {},
       "source_updated_at": null
     },
     {
       "category_rank": 30.0,
-      "category_score": 47.5,
+      "category_score": 47.4,
       "source_name": "Qwen3.8 Flash",
       "provider": "Alibaba",
       "source_model_id": "qwen3.8-flash",
