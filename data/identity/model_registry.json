@@ -389,38 +389,6 @@
       }
     }
   },
-  "alibaba/qwen3-8-27b": {
-    "family_id": "alibaba/qwen3-8-27b",
-    "canonical_family_name": "Qwen3.8 27B",
-    "provider": "Alibaba",
-    "version": "3.8",
-    "source_aliases": {
-      "artificial_analysis": [
-        "Qwen3.8 27B Xhigh"
-      ],
-      "llmstats": []
-    },
-    "source_ids": {},
-    "source_urls": {
-      "artificial_analysis": [
-        "https://artificialanalysis.ai/models/qwen3-8-27b"
-      ]
-    },
-    "variants": {
-      "alibaba/qwen3-8-27b:xhigh": {
-        "variant_id": "alibaba/qwen3-8-27b:xhigh",
-        "deployment_profile_id": "alibaba/qwen3-8-27b:xhigh:deployment",
-        "source_name": "Qwen3.8 27B Xhigh",
-        "reasoning_effort": "xhigh",
-        "deployment_profile": [],
-        "fallback_enabled": false,
-        "parameter_count": {
-          "total_billions": 27.0,
-          "active_billions": null
-        }
-      }
-    }
-  },
   "alibaba/qwen3-8-flash-next": {
     "family_id": "alibaba/qwen3-8-flash-next",
     "canonical_family_name": "Qwen3.8-Flash-Next",
@@ -641,6 +609,38 @@
         "deployment_profile": [],
         "fallback_enabled": false,
         "parameter_count": null
+      }
+    }
+  },
+  "alibaba/qwen4-35b-a3b": {
+    "family_id": "alibaba/qwen4-35b-a3b",
+    "canonical_family_name": "Qwen4 35B A3B",
+    "provider": "Alibaba",
+    "version": null,
+    "source_aliases": {
+      "artificial_analysis": [
+        "Qwen4 35B A3B Xhigh"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+      ]
+    },
+    "variants": {
+      "alibaba/qwen4-35b-a3b:xhigh": {
+        "variant_id": "alibaba/qwen4-35b-a3b:xhigh",
+        "deployment_profile_id": "alibaba/qwen4-35b-a3b:xhigh:deployment",
+        "source_name": "Qwen4 35B A3B Xhigh",
+        "reasoning_effort": "xhigh",
+        "deployment_profile": [],
+        "fallback_enabled": false,
+        "parameter_count": {
+          "total_billions": 35.0,
+          "active_billions": null
+        }
       }
     }
   },
@@ -1996,6 +1996,35 @@
         "variant_id": "minimax/minimax-m3-1-flash:default",
         "deployment_profile_id": "minimax/minimax-m3-1-flash:default:deployment",
         "source_name": "MiniMax-M3.1-Flash",
+        "reasoning_effort": null,
+        "deployment_profile": [],
+        "fallback_enabled": false,
+        "parameter_count": null
+      }
+    }
+  },
+  "minimax/minimax-m4": {
+    "family_id": "minimax/minimax-m4",
+    "canonical_family_name": "MiniMax-M4",
+    "provider": "MiniMax",
+    "version": null,
+    "source_aliases": {
+      "artificial_analysis": [
+        "MiniMax-M4"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/minimax-m4"
+      ]
+    },
+    "variants": {
+      "minimax/minimax-m4:default": {
+        "variant_id": "minimax/minimax-m4:default",
+        "deployment_profile_id": "minimax/minimax-m4:default:deployment",
+        "source_name": "MiniMax-M4",
         "reasoning_effort": null,
         "deployment_profile": [],
         "fallback_enabled": false,
@@ -4728,6 +4757,38 @@
       }
     }
   },
+  "unknown/minicpm5-15b-a2-5b": {
+    "family_id": "unknown/minicpm5-15b-a2-5b",
+    "canonical_family_name": "MiniCPM5-15B-A2.5B",
+    "provider": null,
+    "version": "2.5",
+    "source_aliases": {
+      "artificial_analysis": [
+        "MiniCPM5-15B-A2.5B"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/minicpm5-15b-a2-5b"
+      ]
+    },
+    "variants": {
+      "unknown/minicpm5-15b-a2-5b:default": {
+        "variant_id": "unknown/minicpm5-15b-a2-5b:default",
+        "deployment_profile_id": "unknown/minicpm5-15b-a2-5b:default:deployment",
+        "source_name": "MiniCPM5-15B-A2.5B",
+        "reasoning_effort": null,
+        "deployment_profile": [],
+        "fallback_enabled": false,
+        "parameter_count": {
+          "total_billions": 15.0,
+          "active_billions": 2.5
+        }
+      }
+    }
+  },
   "unknown/minicpm5-1b-reasoning": {
     "family_id": "unknown/minicpm5-1b-reasoning",
     "canonical_family_name": "MiniCPM5-1B Reasoning",
@@ -6311,35 +6372,6 @@
       }
     }
   },
-  "zhipu-ai/glm-5-3": {
-    "family_id": "zhipu-ai/glm-5-3",
-    "canonical_family_name": "GLM-5.3",
-    "provider": "Zhipu AI",
-    "version": "5.3",
-    "source_aliases": {
-      "artificial_analysis": [
-        "GLM-5.3 Max"
-      ],
-      "llmstats": []
-    },
-    "source_ids": {},
-    "source_urls": {
-      "artificial_analysis": [
-        "https://artificialanalysis.ai/models/glm-5-3"
-      ]
-    },
-    "variants": {
-      "zhipu-ai/glm-5-3:max": {
-        "variant_id": "zhipu-ai/glm-5-3:max",
-        "deployment_profile_id": "zhipu-ai/glm-5-3:max:deployment",
-        "source_name": "GLM-5.3 Max",
-        "reasoning_effort": "max",
-        "deployment_profile": [],
-        "fallback_enabled": false,
-        "parameter_count": null
-      }
-    }
-  },
   "zhipu-ai/glm-5-3-flash": {
     "family_id": "zhipu-ai/glm-5-3-flash",
     "canonical_family_name": "GLM-5.3-Flash",
@@ -6362,6 +6394,35 @@
         "variant_id": "zhipu-ai/glm-5-3-flash:max",
         "deployment_profile_id": "zhipu-ai/glm-5-3-flash:max:deployment",
         "source_name": "GLM-5.3-Flash Max",
+        "reasoning_effort": "max",
+        "deployment_profile": [],
+        "fallback_enabled": false,
+        "parameter_count": null
+      }
+    }
+  },
+  "zhipu-ai/glm-5-4": {
+    "family_id": "zhipu-ai/glm-5-4",
+    "canonical_family_name": "GLM-5.4",
+    "provider": "Zhipu AI",
+    "version": "5.4",
+    "source_aliases": {
+      "artificial_analysis": [
+        "GLM-5.4 Max"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/glm-5-4"
+      ]
+    },
+    "variants": {
+      "zhipu-ai/glm-5-4:max": {
+        "variant_id": "zhipu-ai/glm-5-4:max",
+        "deployment_profile_id": "zhipu-ai/glm-5-4:max:deployment",
+        "source_name": "GLM-5.4 Max",
         "reasoning_effort": "max",
         "deployment_profile": [],
         "fallback_enabled": false,

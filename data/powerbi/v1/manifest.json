@@ -1,21 +1,21 @@
 {
   "schema_version": "powerbi-v2-wide",
   "source_snapshot_dates": {
-    "artificial_analysis": "2026-12-03",
-    "llmstats": "2026-12-03"
+    "artificial_analysis": "2026-12-04",
+    "llmstats": "2026-12-04"
   },
   "earliest_catalog_event_date": "2026-03-16",
   "earliest_observed_snapshot_date": "2026-07-23",
-  "latest_observed_snapshot_date": "2026-12-03",
-  "catalog_event_row_count": 116,
-  "observed_snapshot_row_count": 34700,
+  "latest_observed_snapshot_date": "2026-12-04",
+  "catalog_event_row_count": 119,
+  "observed_snapshot_row_count": 34998,
   "historical_coverage_limitations": "Pre-LLMDEX historical rows represent repository-supported catalogue or release events and must not be interpreted as daily historical benchmark measurements.",
   "row_counts": {
-    "artificial_analysis_benchmarks": 209,
-    "llmstats_benchmarks": 318,
+    "artificial_analysis_benchmarks": 211,
+    "llmstats_benchmarks": 317,
     "combined_latest": 1,
-    "model_family_history": 34816,
-    "provider_metadata": 35,
+    "model_family_history": 35117,
+    "provider_metadata": 34,
     "data_dictionary": 205
   },
   "column_counts": {
@@ -24,8 +24,8 @@
     "model_family_history": 36,
     "provider_metadata": 21
   },
-  "providers_discovered": 35,
-  "providers_fully_enriched": 25,
+  "providers_discovered": 34,
+  "providers_fully_enriched": 24,
   "providers_requiring_metadata": 10,
   "unresolved_provider_ids": [
     "hy4",
@@ -40,13 +40,13 @@
     "stepfun"
   ],
   "number_of_benchmark_columns": 57,
-  "llmstats_general_row_count": 110,
-  "llmstats_general_missing_score_count": 80,
-  "llmstats_general_missing_rank_count": 80,
+  "llmstats_general_row_count": 109,
+  "llmstats_general_missing_score_count": 79,
+  "llmstats_general_missing_rank_count": 79,
   "llmstats_general_missing_provider_count": 0,
-  "llmstats_provider_populated_count": 318,
+  "llmstats_provider_populated_count": 317,
   "llmstats_provider_missing_count": 0,
-  "llmstats_availability_unknown_count": 257,
+  "llmstats_availability_unknown_count": 254,
   "malformed_name_count_detected": 0,
   "malformed_name_count_corrected": 0,
   "unresolved_malformed_name_count": 0,
@@ -63,17 +63,17 @@
   ],
   "corrected_open_weight_inconsistency_count": 153,
   "sha256_hashes": {
-    "artificial_analysis_benchmarks.csv": "ed581bccb35ef225be1cdc44fc1718d135eb5ba94db2aa3c2c239129281fcfdc",
-    "llmstats_benchmarks.csv": "15173cf393083e96d1edaaae7a0f9ce8ccd986e9d50f1b0a66c33bee32d06efc",
-    "combined_latest.json": "b4eb688e0a3e6dff9ca11626754ac13fc7196787f86ef105434179873b64689b",
-    "model_family_history.csv": "8f705bf5058e7b0e4af4c338d155b54a3cadbf301d661f9704102de1ab567a3b",
-    "provider_metadata.csv": "43ed0f5c2a2e77eb09d350d057906725ccdcf39bc1f896138e4e0831a4ab03b1",
-    "provider_metadata_validation.json": "fa1cace24061b3a138f2c680baa5ef3d7ae70ec19ef6bdb6d3aff2bea25eee54",
-    "data_dictionary.csv": "76936f1e396672f40a0b7e89c9a6ec28731afbecb17d3cdd44223146c8d0a406"
+    "artificial_analysis_benchmarks.csv": "5577b09a903f2417488bbc61b455ddd3b3603c4944bb88659bbbf2d0ea360692",
+    "llmstats_benchmarks.csv": "44874793d22105ab36fce29a504efe700fd969b55b35fddd3c3ad1eebddd0042",
+    "combined_latest.json": "b02efa94f79406c0b095660406c572957ff8398b9d1fd36747afdff093e38009",
+    "model_family_history.csv": "69e02c18c73cfbfc7d13c506eece815f97d27fb76425a9179e835b3ba44e04e6",
+    "provider_metadata.csv": "d246e20262ee030610a7fb87d1c92b0d9c4eb69ceb9998ea041fc26c40c140b0",
+    "provider_metadata_validation.json": "9a9d7bb03163096f00dcf375c60a87ee8c0e19be96e27db9a852c6b69b747346",
+    "data_dictionary.csv": "f9ae31df33fb95dd3a5ee87d560baee75c177b5894252c5bb61c2e1da6042194"
   },
   "validation_status": "valid",
   "warnings": [
     "Provider metadata required: hy4, inception, inclusionai, institute-of-foundation-models, k2, liquid-ai, nous-research, openbmb, reflection, stepfun"
   ],
-  "generated_from_commit": "696fb079a5386c1beb272f6d08a74604647e5c18"
+  "generated_from_commit": "4dc4a16836e6600032a38a46baf59f1d6aab6988"
 }
