@@ -262,20 +262,6 @@
   },
   {
     "source": "llmstats",
-    "source_name": "Muse Wonder Full",
-    "source_model_id": "muse-wonder-full",
-    "source_model_url": "https://llm-stats.com/models/muse-wonder-full",
-    "provider": "Meta",
-    "candidate_family_id": null,
-    "candidate_family_name": null,
-    "match_status": "source_missing",
-    "match_confidence": 0.0,
-    "match_method": "no_candidate",
-    "review_reason": "No corresponding family exists in the current AA population.",
-    "competing_candidates": []
-  },
-  {
-    "source": "llmstats",
     "source_name": "GPT-5.6 Sol",
     "source_model_id": "gpt-5.6-sol",
     "source_model_url": "https://llm-stats.com/models/gpt-5.6-sol",
@@ -298,6 +284,20 @@
         "similarity": 0.7273
       }
     ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Muse Wonder Full",
+    "source_model_id": "muse-wonder-full",
+    "source_model_url": "https://llm-stats.com/models/muse-wonder-full",
+    "provider": "Meta",
+    "candidate_family_id": null,
+    "candidate_family_name": null,
+    "match_status": "source_missing",
+    "match_confidence": 0.0,
+    "match_method": "no_candidate",
+    "review_reason": "No corresponding family exists in the current AA population.",
+    "competing_candidates": []
   },
   {
     "source": "llmstats",
@@ -329,20 +329,6 @@
   },
   {
     "source": "llmstats",
-    "source_name": "Kimi K3",
-    "source_model_id": "kimi-k3",
-    "source_model_url": "https://llm-stats.com/models/kimi-k3",
-    "provider": "Moonshot AI",
-    "candidate_family_id": null,
-    "candidate_family_name": null,
-    "match_status": "source_missing",
-    "match_confidence": 0.0,
-    "match_method": "no_candidate",
-    "review_reason": "No corresponding family exists in the current AA population.",
-    "competing_candidates": []
-  },
-  {
-    "source": "llmstats",
     "source_name": "Qwen4-Max",
     "source_model_id": "qwen4-max",
     "source_model_url": "https://llm-stats.com/models/qwen4-max",
@@ -353,6 +339,20 @@
     "match_confidence": 0.95,
     "match_method": "exact_provider_family_version",
     "review_reason": null,
+    "competing_candidates": []
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Kimi K3",
+    "source_model_id": "kimi-k3",
+    "source_model_url": "https://llm-stats.com/models/kimi-k3",
+    "provider": "Moonshot AI",
+    "candidate_family_id": null,
+    "candidate_family_name": null,
+    "match_status": "source_missing",
+    "match_confidence": 0.0,
+    "match_method": "no_candidate",
+    "review_reason": "No corresponding family exists in the current AA population.",
     "competing_candidates": []
   },
   {
@@ -486,10 +486,10 @@
   },
   {
     "source": "llmstats",
-    "source_name": "MiMo-V2.6-Pro",
-    "source_model_id": "mimo-v2.6-pro",
-    "source_model_url": "https://llm-stats.com/models/mimo-v2.6-pro",
-    "provider": "Xiaomi",
+    "source_name": "SWE-2",
+    "source_model_id": "swe-2",
+    "source_model_url": "https://llm-stats.com/models/swe-2",
+    "provider": "Cognition",
     "candidate_family_id": null,
     "candidate_family_name": null,
     "match_status": "source_missing",
@@ -1406,13 +1406,19 @@
     "source_model_id": "minimax-m3",
     "source_model_url": "https://llm-stats.com/models/minimax-m3",
     "provider": "MiniMax",
-    "candidate_family_id": "minimax/minimax-m3",
-    "candidate_family_name": "MiniMax-M3",
-    "match_status": "matched_family",
-    "match_confidence": 0.95,
-    "match_method": "exact_provider_family_version",
-    "review_reason": null,
-    "competing_candidates": []
+    "candidate_family_id": "minimax/minimax-m4",
+    "candidate_family_name": "MiniMax-M4",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "minimax/minimax-m4",
+        "family_name": "MiniMax-M4",
+        "similarity": 0.9
+      }
+    ]
   },
   {
     "source": "llmstats",
@@ -1589,11 +1595,6 @@
         "family_id": "minimax/minimax-m4",
         "family_name": "MiniMax-M4",
         "similarity": 0.8333
-      },
-      {
-        "family_id": "minimax/minimax-m3",
-        "family_name": "MiniMax-M3",
-        "similarity": 0.75
       }
     ]
   },
@@ -1698,6 +1699,20 @@
         "similarity": 0.7556
       }
     ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "MiMo-V2.6-Pro",
+    "source_model_id": "mimo-v2.6-pro",
+    "source_model_url": "https://llm-stats.com/models/mimo-v2.6-pro",
+    "provider": "Xiaomi",
+    "candidate_family_id": null,
+    "candidate_family_name": null,
+    "match_status": "source_missing",
+    "match_confidence": 0.0,
+    "match_method": "no_candidate",
+    "review_reason": "No corresponding family exists in the current AA population.",
+    "competing_candidates": []
   },
   {
     "source": "llmstats",
