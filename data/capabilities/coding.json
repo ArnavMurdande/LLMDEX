@@ -1,22 +1,37 @@
 {
-  "generated_at": "2026-12-07T23:59:42.849632+00:00",
+  "generated_at": "2026-12-08T22:02:30.273034+00:00",
   "methodology_version": "LLMStats source-native current",
   "source": "LLMStats",
   "source_updated_at": "2026-12-08T00:00:09.626732+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 110,
+    "rows_scraped": 32,
     "expected_range": [
       20,
       250
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 26.771,
-    "timestamp": "2026-12-08T00:00:09.626732+00:00",
+    "duration_seconds": 226.399,
+    "timestamp": "2026-12-08T22:06:16.676845+00:00",
     "parse_warning_count": 0,
-    "warnings": [],
-    "last_successful_update": "2026-12-08T00:00:09.626732+00:00",
+    "warnings": [
+      "math rendered table unavailable: TimeoutException",
+      "reasoning rendered table unavailable: TimeoutException",
+      "writing rendered table unavailable: TimeoutException",
+      "research rendered table unavailable: TimeoutException",
+      "long_context rendered table unavailable: TimeoutException",
+      "tool_calling rendered table unavailable: TimeoutException",
+      "Rendered table and supplemental top-model payload were unavailable for: long_context, reasoning, research, tool_calling, writing. Visible-table category scores remain available.",
+      "Live extraction for coding had insufficient benchmark data; preserving last-known-good coding contract.",
+      "Live extraction for math had insufficient benchmark data; preserving last-known-good math contract.",
+      "Live extraction for reasoning had insufficient benchmark data; preserving last-known-good reasoning contract.",
+      "Live extraction for writing had insufficient benchmark data; preserving last-known-good writing contract.",
+      "Live extraction for research had insufficient benchmark data; preserving last-known-good research contract.",
+      "Live extraction for long_context had insufficient benchmark data; preserving last-known-good long_context contract.",
+      "Live extraction for tool_calling had insufficient benchmark data; preserving last-known-good tool_calling contract."
+    ],
+    "last_successful_update": "2026-12-08T22:06:16.676845+00:00",
     "schema_changes": []
   },
   "capability": "coding",

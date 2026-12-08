@@ -1,26 +1,26 @@
 {
   "schema_version": "powerbi-v2-wide",
   "source_snapshot_dates": {
-    "artificial_analysis": "2026-12-07",
-    "llmstats": "2026-12-07"
+    "artificial_analysis": "2026-12-08",
+    "llmstats": "2026-12-08"
   },
   "earliest_catalog_event_date": "2026-03-16",
   "earliest_observed_snapshot_date": "2026-07-23",
-  "latest_observed_snapshot_date": "2026-12-07",
-  "catalog_event_row_count": 119,
-  "observed_snapshot_row_count": 35897,
+  "latest_observed_snapshot_date": "2026-12-08",
+  "catalog_event_row_count": 121,
+  "observed_snapshot_row_count": 36198,
   "historical_coverage_limitations": "Pre-LLMDEX historical rows represent repository-supported catalogue or release events and must not be interpreted as daily historical benchmark measurements.",
   "row_counts": {
-    "artificial_analysis_benchmarks": 211,
-    "llmstats_benchmarks": 318,
+    "artificial_analysis_benchmarks": 206,
+    "llmstats_benchmarks": 240,
     "combined_latest": 1,
-    "model_family_history": 36016,
+    "model_family_history": 36319,
     "provider_metadata": 35,
-    "data_dictionary": 205
+    "data_dictionary": 204
   },
   "column_counts": {
     "artificial_analysis_benchmarks": 74,
-    "llmstats_benchmarks": 74,
+    "llmstats_benchmarks": 73,
     "model_family_history": 36,
     "provider_metadata": 21
   },
@@ -39,14 +39,14 @@
     "reflection",
     "stepfun"
   ],
-  "number_of_benchmark_columns": 57,
-  "llmstats_general_row_count": 110,
-  "llmstats_general_missing_score_count": 80,
-  "llmstats_general_missing_rank_count": 80,
+  "number_of_benchmark_columns": 56,
+  "llmstats_general_row_count": 32,
+  "llmstats_general_missing_score_count": 2,
+  "llmstats_general_missing_rank_count": 2,
   "llmstats_general_missing_provider_count": 0,
-  "llmstats_provider_populated_count": 318,
+  "llmstats_provider_populated_count": 240,
   "llmstats_provider_missing_count": 0,
-  "llmstats_availability_unknown_count": 256,
+  "llmstats_availability_unknown_count": 188,
   "malformed_name_count_detected": 0,
   "malformed_name_count_corrected": 0,
   "unresolved_malformed_name_count": 0,
@@ -61,19 +61,19 @@
     "aa_cache_read_cost_usd_per_1m",
     "aa_cache_write_cost_usd_per_1m"
   ],
-  "corrected_open_weight_inconsistency_count": 152,
+  "corrected_open_weight_inconsistency_count": 151,
   "sha256_hashes": {
-    "artificial_analysis_benchmarks.csv": "1309a922134703cdc8be6336cd1445f973d15ca259535313a91f07d945ce6930",
-    "llmstats_benchmarks.csv": "cf1b53339224e4034056ce4133b879adef6d62662be0e3888b5417acacd7eb1b",
-    "combined_latest.json": "47b67995e4041a86fd34887b30279add708bbb459ea82768e9670b09521a4897",
-    "model_family_history.csv": "74541a6277cb66f6933eb6239009e66ef10271e2a0a30000db270bd8f0dd7328",
+    "artificial_analysis_benchmarks.csv": "9b880d2fbb69b7770ed5e63f6ab4b2eb4d314b36af64be211c7b03642c47a829",
+    "llmstats_benchmarks.csv": "181eb12ca924b95c068276add58a0f268fe25896c9886579fbe47efd6be903f7",
+    "combined_latest.json": "bba841f5ae59e31e864f15653827d3ef57265e58f2844d28d1c1bbee05d6b4f6",
+    "model_family_history.csv": "517c9d370a727143cf82898744cca276d9e9476fd5496b52a98d7a520929a926",
     "provider_metadata.csv": "26fde5445f4985f3d14167614f0b29356ede3381608015cf023c26ff61d73602",
     "provider_metadata_validation.json": "21228ad575f7bce941ece5d2d498895d74c3f8b23133bb8e8edbf8bf85f11d85",
-    "data_dictionary.csv": "719d836483d9ac9a24323d1d675165753a83fe9d0c4e1f388b8cdd45a5f02220"
+    "data_dictionary.csv": "e19ca70d8d6d38e6923ad21acf8d2363bb4ea16c58194d782153079cc54a2ba0"
   },
   "validation_status": "valid",
   "warnings": [
     "Provider metadata required: hy4, inception, inclusionai, institute-of-foundation-models, k2, liquid-ai, nous-research, openbmb, reflection, stepfun"
   ],
-  "generated_from_commit": "504497980fb37853dce7f409a1e5e26bbeeafa2e"
+  "generated_from_commit": "84d210e26c8ddc7f52cd58ef7f4e7b72dec3dfad"
 }
