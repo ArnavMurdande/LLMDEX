@@ -6,15 +6,15 @@
   },
   "earliest_catalog_event_date": "2026-03-16",
   "earliest_observed_snapshot_date": "2026-07-23",
-  "latest_observed_snapshot_date": "2026-12-11",
-  "catalog_event_row_count": 122,
-  "observed_snapshot_row_count": 36650,
+  "latest_observed_snapshot_date": "2026-12-12",
+  "catalog_event_row_count": 123,
+  "observed_snapshot_row_count": 36948,
   "historical_coverage_limitations": "Pre-LLMDEX historical rows represent repository-supported catalogue or release events and must not be interpreted as daily historical benchmark measurements.",
   "row_counts": {
-    "artificial_analysis_benchmarks": 208,
+    "artificial_analysis_benchmarks": 209,
     "llmstats_benchmarks": 317,
     "combined_latest": 1,
-    "model_family_history": 36772,
+    "model_family_history": 37071,
     "provider_metadata": 34,
     "data_dictionary": 205
   },
@@ -46,11 +46,11 @@
   "llmstats_general_missing_provider_count": 0,
   "llmstats_provider_populated_count": 317,
   "llmstats_provider_missing_count": 0,
-  "llmstats_availability_unknown_count": 255,
+  "llmstats_availability_unknown_count": 259,
   "malformed_name_count_detected": 0,
   "malformed_name_count_corrected": 0,
   "unresolved_malformed_name_count": 0,
-  "consensus_family_count": 8,
+  "consensus_family_count": 7,
   "empty_reserved_columns": [
     "aa_aime25",
     "aa_livecodebench",
@@ -63,17 +63,17 @@
   ],
   "corrected_open_weight_inconsistency_count": 151,
   "sha256_hashes": {
-    "artificial_analysis_benchmarks.csv": "7a4632a962887a489b7df4d969bfd056ec10e9fe89ab8089231133d894b4efee",
-    "llmstats_benchmarks.csv": "751d501eef12063894542e76afac09041435f444520959c00cecbf86c87cca4f",
-    "combined_latest.json": "b8914d9ac55d3ff087b966d1c123dd9645ff41c863e2eb129c8811ffdb1f5f82",
-    "model_family_history.csv": "03eaec9a2ee53e1242b92bd079db9397408910c6b3f613345eb2f426c443e7e2",
+    "artificial_analysis_benchmarks.csv": "d6e72d6ae371851836a29278c29d0473e5a6d77492b0be50ce78dcc53cd669d0",
+    "llmstats_benchmarks.csv": "e324696827495d24e29323d6412f0e5ca4319eaf89aadf9fdf640e30fa6a8bce",
+    "combined_latest.json": "b53e0e4b8655488932dee57e8211fe2c29c5fb31b1fa75d35615022f1d2a5573",
+    "model_family_history.csv": "89e74e1dda38d0b35dd898ba5ce1805719014d564f0a01b779b1417ea21d4e1f",
     "provider_metadata.csv": "cd46b697bcc11b56e5f78a0071f84371bfb68f10f598c97e0daccf72d656e393",
     "provider_metadata_validation.json": "9be5bda0b98652db0a0bb36bef663761aa9733733cb640548b1b27c664d9fac7",
-    "data_dictionary.csv": "9a5e32305cc1b7fc6036af498e4dd7180fb5ccb12137b7bc059df4dcb85f3ff3"
+    "data_dictionary.csv": "52325db65aa6b2edcdae7f8492da5b8b3385755a7ceb28f40a671f74317d9d5b"
   },
   "validation_status": "valid",
   "warnings": [
     "Provider metadata required: hy4, inception, inclusionai, institute-of-foundation-models, k2, liquid-ai, nous-research, openbmb, reflection, stepfun"
   ],
-  "generated_from_commit": "fe0695b3e113eb171ee27cb2401e3d82bdd4b563"
+  "generated_from_commit": "a24e0a585d58939aab5de922db56af18185f02f8"
 }

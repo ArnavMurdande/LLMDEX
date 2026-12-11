@@ -1,6 +1,36 @@
 [
   {
     "source": "llmstats",
+    "source_name": "GPT-6.2 Astra",
+    "source_model_id": "gpt-6.2-astra",
+    "source_model_url": "https://llm-stats.com/models/gpt-6.2-astra",
+    "provider": "OpenAI",
+    "candidate_family_id": "openai/gpt-6-3-astra",
+    "candidate_family_name": "GPT-6.3 Astra",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "openai/gpt-6-3-astra",
+        "family_name": "GPT-6.3 Astra",
+        "similarity": 0.9231
+      },
+      {
+        "family_id": "openai/gpt-6-1-terra",
+        "family_name": "GPT-6.1 Terra",
+        "similarity": 0.7692
+      },
+      {
+        "family_id": "openai/gpt-6-2-sol",
+        "family_name": "GPT-6.2 Sol",
+        "similarity": 0.75
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
     "source_name": "Claude Opus 5.5",
     "source_model_id": "claude-opus-5-5",
     "source_model_url": "https://llm-stats.com/models/claude-opus-5-5",
@@ -25,16 +55,16 @@
     "source_model_id": "gpt-6-astra",
     "source_model_url": "https://llm-stats.com/models/gpt-6-astra",
     "provider": "OpenAI",
-    "candidate_family_id": "openai/gpt-6-2-astra",
-    "candidate_family_name": "GPT-6.2 Astra",
+    "candidate_family_id": "openai/gpt-6-3-astra",
+    "candidate_family_name": "GPT-6.3 Astra",
     "match_status": "identity_unresolved",
     "match_confidence": 0.8,
     "match_method": "fuzzy_review_candidate",
     "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
     "competing_candidates": [
       {
-        "family_id": "openai/gpt-6-2-astra",
-        "family_name": "GPT-6.2 Astra",
+        "family_id": "openai/gpt-6-3-astra",
+        "family_name": "GPT-6.3 Astra",
         "similarity": 0.9167
       },
       {
