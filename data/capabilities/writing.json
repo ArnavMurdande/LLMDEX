@@ -1,43 +1,23 @@
 {
-  "generated_at": "2026-12-10T01:03:40.871053+00:00",
+  "generated_at": "2026-12-11T03:46:40.487246+00:00",
   "methodology_version": "LLMStats source-native current",
   "source": "LLMStats",
-  "source_updated_at": "2026-12-08T00:00:09.626732+00:00",
+  "source_updated_at": "2026-12-11T03:47:06.902197+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 32,
+    "rows_scraped": 109,
     "expected_range": [
       20,
       250
     ],
-    "status": "degraded",
-    "error_message": "No valid public leaderboard rows were extracted.",
-    "duration_seconds": 280.506,
-    "timestamp": "2026-12-10T01:08:21.382082+00:00",
+    "status": "healthy",
+    "error_message": null,
+    "duration_seconds": 26.408,
+    "timestamp": "2026-12-11T03:47:06.902197+00:00",
     "parse_warning_count": 0,
-    "warnings": [
-      "general rendered table unavailable: TimeoutException",
-      "coding rendered table unavailable: TimeoutException",
-      "math rendered table unavailable: TimeoutException",
-      "reasoning rendered table unavailable: TimeoutException",
-      "writing rendered table unavailable: TimeoutException",
-      "research rendered table unavailable: TimeoutException",
-      "long_context rendered table unavailable: TimeoutException",
-      "tool_calling rendered table unavailable: TimeoutException",
-      "Rendered table and supplemental top-model payload were unavailable for: coding, long_context, math, reasoning, research, tool_calling, writing. Visible-table category scores remain available.",
-      "Live extraction failed; serving the last-known-good LLMStats snapshot.",
-      "Live extraction for coding had insufficient benchmark data; preserving last-known-good coding contract.",
-      "Live extraction for math had insufficient benchmark data; preserving last-known-good math contract.",
-      "Live extraction for reasoning had insufficient benchmark data; preserving last-known-good reasoning contract.",
-      "Live extraction for writing had insufficient benchmark data; preserving last-known-good writing contract.",
-      "Live extraction for research had insufficient benchmark data; preserving last-known-good research contract.",
-      "Live extraction for long_context had insufficient benchmark data; preserving last-known-good long_context contract.",
-      "Live extraction for tool_calling had insufficient benchmark data; preserving last-known-good tool_calling contract."
-    ],
-    "last_successful_update": "2026-12-08T22:06:16.676438+00:00",
-    "schema_changes": [
-      "Missing required columns: LLM Stats, Model, Organization"
-    ]
+    "warnings": [],
+    "last_successful_update": "2026-12-11T03:47:06.902197+00:00",
+    "schema_changes": []
   },
   "capability": "writing",
   "benchmark_columns": [
@@ -1820,10 +1800,10 @@
       "license": "Open Source",
       "family_id": "alibaba/qwen3-vl-235b-a22b",
       "matched_aa_family_id": null,
-      "match_status": "identity_unresolved",
-      "match_confidence": 0.7879,
-      "score_status": "identity_review",
-      "score_status_label": "Identity review",
+      "match_status": "source_missing",
+      "match_confidence": 0.0,
+      "score_status": "llmstats_only",
+      "score_status_label": "LLMStats only",
       "availability_class": "unknown",
       "is_sota": false,
       "is_open_sota": false,

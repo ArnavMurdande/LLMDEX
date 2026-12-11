@@ -1,42 +1,22 @@
 {
-  "generated_at": "2026-12-10T01:03:40.871053+00:00",
+  "generated_at": "2026-12-11T03:46:40.487246+00:00",
   "methodology_version": "LLMStats source-native current",
-  "source_updated_at": "2026-12-08T22:06:16.676438+00:00",
+  "source_updated_at": "2026-12-11T03:47:06.902197+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 32,
+    "rows_scraped": 109,
     "expected_range": [
       20,
       250
     ],
-    "status": "degraded",
-    "error_message": "No valid public leaderboard rows were extracted.",
-    "duration_seconds": 280.506,
-    "timestamp": "2026-12-10T01:08:21.382082+00:00",
+    "status": "healthy",
+    "error_message": null,
+    "duration_seconds": 26.408,
+    "timestamp": "2026-12-11T03:47:06.902197+00:00",
     "parse_warning_count": 0,
-    "warnings": [
-      "general rendered table unavailable: TimeoutException",
-      "coding rendered table unavailable: TimeoutException",
-      "math rendered table unavailable: TimeoutException",
-      "reasoning rendered table unavailable: TimeoutException",
-      "writing rendered table unavailable: TimeoutException",
-      "research rendered table unavailable: TimeoutException",
-      "long_context rendered table unavailable: TimeoutException",
-      "tool_calling rendered table unavailable: TimeoutException",
-      "Rendered table and supplemental top-model payload were unavailable for: coding, long_context, math, reasoning, research, tool_calling, writing. Visible-table category scores remain available.",
-      "Live extraction failed; serving the last-known-good LLMStats snapshot.",
-      "Live extraction for coding had insufficient benchmark data; preserving last-known-good coding contract.",
-      "Live extraction for math had insufficient benchmark data; preserving last-known-good math contract.",
-      "Live extraction for reasoning had insufficient benchmark data; preserving last-known-good reasoning contract.",
-      "Live extraction for writing had insufficient benchmark data; preserving last-known-good writing contract.",
-      "Live extraction for research had insufficient benchmark data; preserving last-known-good research contract.",
-      "Live extraction for long_context had insufficient benchmark data; preserving last-known-good long_context contract.",
-      "Live extraction for tool_calling had insufficient benchmark data; preserving last-known-good tool_calling contract."
-    ],
-    "last_successful_update": "2026-12-08T22:06:16.676438+00:00",
-    "schema_changes": [
-      "Missing required columns: LLM Stats, Model, Organization"
-    ]
+    "warnings": [],
+    "last_successful_update": "2026-12-11T03:47:06.902197+00:00",
+    "schema_changes": []
   },
   "categories": {
     "coding": {
@@ -57,7 +37,7 @@
           "version": "Verified",
           "source_name": "SWE-Bench Verified",
           "source_url": "https://llm-stats.com/benchmarks/swe-bench-verified",
-          "source_population": 125
+          "source_population": 126
         },
         {
           "benchmark_id": "llmstats__livecodebench",
@@ -81,7 +61,7 @@
           "version": null,
           "source_name": "SWE-Bench Pro",
           "source_url": "https://llm-stats.com/benchmarks/swe-bench-pro",
-          "source_population": 64
+          "source_population": 65
         },
         {
           "benchmark_id": "llmstats__deepswe-1-1",
@@ -89,7 +69,7 @@
           "version": null,
           "source_name": "DeepSWE 1.1",
           "source_url": "https://llm-stats.com/benchmarks/deepswe-1.1",
-          "source_population": 60
+          "source_population": 64
         },
         {
           "benchmark_id": "llmstats__terminal-bench-2-1",
@@ -97,7 +77,7 @@
           "version": null,
           "source_name": "Terminal-Bench 2.1",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
-          "source_population": 57
+          "source_population": 62
         },
         {
           "benchmark_id": "llmstats__swe-bench-multilingual",
@@ -145,7 +125,7 @@
           "version": null,
           "source_name": "NL2Repo",
           "source_url": "https://llm-stats.com/benchmarks/nl2repo",
-          "source_population": 28
+          "source_population": 29
         },
         {
           "benchmark_id": "llmstats__frontiercode-1-1",
@@ -256,6 +236,14 @@
       "url": "data/capabilities/reasoning.json",
       "benchmark_columns": [
         {
+          "benchmark_id": "llmstats__terminal-bench-2-1",
+          "canonical_name": "Terminal-Bench 2.1",
+          "version": null,
+          "source_name": "Terminal-Bench 2.1",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
+          "source_population": 62
+        },
+        {
           "benchmark_id": "llmstats__terminal-bench-4-0",
           "canonical_name": "Terminal-Bench 4.0",
           "version": null,
@@ -270,14 +258,6 @@
           "source_name": "SciCode",
           "source_url": "https://llm-stats.com/benchmarks/scicode",
           "source_population": 37
-        },
-        {
-          "benchmark_id": "llmstats__terminal-bench-2-1",
-          "canonical_name": "Terminal-Bench 2.1",
-          "version": null,
-          "source_name": "Terminal-Bench 2.1",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
-          "source_population": 57
         },
         {
           "benchmark_id": "mcp_atlas",
@@ -457,7 +437,7 @@
           "version": null,
           "source_name": "WideSearch",
           "source_url": "https://llm-stats.com/benchmarks/widesearch",
-          "source_population": 14
+          "source_population": 15
         },
         {
           "benchmark_id": "llmstats__draco",
@@ -600,20 +580,20 @@
       "url": "data/capabilities/tool_calling.json",
       "benchmark_columns": [
         {
+          "benchmark_id": "llmstats__terminal-bench-2-1",
+          "canonical_name": "Terminal-Bench 2.1",
+          "version": null,
+          "source_name": "Terminal-Bench 2.1",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
+          "source_population": 62
+        },
+        {
           "benchmark_id": "llmstats__terminal-bench-4-0",
           "canonical_name": "Terminal-Bench 4.0",
           "version": null,
           "source_name": "Terminal-Bench 4.0",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
           "source_population": 41
-        },
-        {
-          "benchmark_id": "llmstats__terminal-bench-2-1",
-          "canonical_name": "Terminal-Bench 2.1",
-          "version": null,
-          "source_name": "Terminal-Bench 2.1",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
-          "source_population": 57
         },
         {
           "benchmark_id": "mcp_atlas",
@@ -661,7 +641,7 @@
           "version": null,
           "source_name": "Agents' Last Exam",
           "source_url": "https://llm-stats.com/benchmarks/agents-last-exam",
-          "source_population": 33
+          "source_population": 34
         },
         {
           "benchmark_id": "llmstats__tau2-airline",
