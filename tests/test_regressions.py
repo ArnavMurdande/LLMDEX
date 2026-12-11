@@ -538,5 +538,27 @@ class AdvisorRegressionTests(unittest.TestCase):
         )
 
 
+class CloudflarePagesContractTests(unittest.TestCase):
+    def test_published_static_assets_stay_under_cloudflare_pages_limit(self):
+        root = Path(__file__).resolve().parents[1]
+        max_bytes = 25 * 1024 * 1024
+        self.assertFalse(
+            (root / "data" / "history" / "family_snapshots.json").exists(),
+            "Redundant family_snapshots.json exceeds Cloudflare Pages 25 MiB limit and must not be generated",
+        )
+        multisource_src = (root / "pipeline" / "multisource.py").read_text(encoding="utf-8")
+        self.assertNotIn("family_snapshots.json", multisource_src)
+        ignored_dirs = {"raw", "archive", "pipeline_reports", "sentiment_cache"}
+        for root_dir in (root / "website", root / "data"):
+            for file_path in root_dir.rglob("*"):
+                if not file_path.is_file() or any(part in ignored_dirs for part in file_path.parts):
+                    continue
+                self.assertLess(
+                    file_path.stat().st_size,
+                    max_bytes,
+                    f"{file_path.relative_to(root)} exceeds Cloudflare Pages 25 MiB limit",
+                )
+
+
 if __name__ == "__main__":
     unittest.main()

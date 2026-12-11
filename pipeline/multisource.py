@@ -594,13 +594,6 @@ def publish_multisource(
         family_history,
         ("snapshot_date", "family_id", "score_version"),
     )
-    with (DATA_DIR / "history" / "family_snapshots.csv").open(
-        "r", encoding="utf-8", newline=""
-    ) as handle:
-        _write_json(
-            DATA_DIR / "history" / "family_snapshots.json",
-            list(csv.DictReader(handle)),
-        )
     _append_idempotent_csv(
         DATA_DIR / "history" / "score_history.csv",
         family_history,
