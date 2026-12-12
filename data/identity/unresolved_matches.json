@@ -1,6 +1,26 @@
 [
   {
     "source": "llmstats",
+    "source_name": "Claude Opus 5.5",
+    "source_model_id": "claude-opus-5-5",
+    "source_model_url": "https://llm-stats.com/models/claude-opus-5-5",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-haiku-5-5",
+    "candidate_family_name": "Claude Haiku 5.5",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.7742,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-haiku-5-5",
+        "family_name": "Claude Haiku 5.5",
+        "similarity": 0.7742
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
     "source_name": "GPT-6.2 Astra",
     "source_model_id": "gpt-6.2-astra",
     "source_model_url": "https://llm-stats.com/models/gpt-6.2-astra",
@@ -26,26 +46,6 @@
         "family_id": "openai/gpt-6-2-sol",
         "family_name": "GPT-6.2 Sol",
         "similarity": 0.75
-      }
-    ]
-  },
-  {
-    "source": "llmstats",
-    "source_name": "Claude Opus 5.5",
-    "source_model_id": "claude-opus-5-5",
-    "source_model_url": "https://llm-stats.com/models/claude-opus-5-5",
-    "provider": "Anthropic",
-    "candidate_family_id": "anthropic/claude-haiku-5-5",
-    "candidate_family_name": "Claude Haiku 5.5",
-    "match_status": "identity_unresolved",
-    "match_confidence": 0.7742,
-    "match_method": "fuzzy_review_candidate",
-    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
-    "competing_candidates": [
-      {
-        "family_id": "anthropic/claude-haiku-5-5",
-        "family_name": "Claude Haiku 5.5",
-        "similarity": 0.7742
       }
     ]
   },
@@ -296,36 +296,6 @@
         "family_id": "openai/gpt-6-2-sol",
         "family_name": "GPT-6.2 Sol",
         "similarity": 0.7273
-      }
-    ]
-  },
-  {
-    "source": "llmstats",
-    "source_name": "Qwen3.8 Flash",
-    "source_model_id": "qwen3.8-flash",
-    "source_model_url": "https://llm-stats.com/models/qwen3.8-flash",
-    "provider": "Alibaba",
-    "candidate_family_id": "alibaba/qwen3-8-flash-next",
-    "candidate_family_name": "Qwen3.8-Flash-Next",
-    "match_status": "identity_unresolved",
-    "match_confidence": 0.8,
-    "match_method": "fuzzy_review_candidate",
-    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
-    "competing_candidates": [
-      {
-        "family_id": "alibaba/qwen3-8-flash-next",
-        "family_name": "Qwen3.8-Flash-Next",
-        "similarity": 0.8387
-      },
-      {
-        "family_id": "alibaba/qwen3-5-omni-flash",
-        "family_name": "Qwen3.5 Omni Flash",
-        "similarity": 0.7742
-      },
-      {
-        "family_id": "alibaba/qwen3-7-plus",
-        "family_name": "Qwen3.7 Plus",
-        "similarity": 0.72
       }
     ]
   },
@@ -596,6 +566,36 @@
         "family_id": "meta/llama-3-3-instruct-70b",
         "family_name": "Llama 3.3 Instruct 70B",
         "similarity": 0.7556
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Qwen3.8 Flash",
+    "source_model_id": "qwen3.8-flash",
+    "source_model_url": "https://llm-stats.com/models/qwen3.8-flash",
+    "provider": "Alibaba",
+    "candidate_family_id": "alibaba/qwen3-8-flash-next",
+    "candidate_family_name": "Qwen3.8-Flash-Next",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "alibaba/qwen3-8-flash-next",
+        "family_name": "Qwen3.8-Flash-Next",
+        "similarity": 0.8387
+      },
+      {
+        "family_id": "alibaba/qwen3-5-omni-flash",
+        "family_name": "Qwen3.5 Omni Flash",
+        "similarity": 0.7742
+      },
+      {
+        "family_id": "alibaba/qwen3-7-plus",
+        "family_name": "Qwen3.7 Plus",
+        "similarity": 0.72
       }
     ]
   },

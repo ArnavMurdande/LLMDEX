@@ -43,6 +43,40 @@
   },
   {
     "source": "llmstats",
+    "source_name": "GPT-6.3 Astra",
+    "source_model_id": "gpt-6.3-astra",
+    "source_model_url": "https://llm-stats.com/models/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "candidate_family_id": "openai/gpt-6-3-astra",
+    "candidate_family_name": "GPT-6.3 Astra",
+    "match_status": "matched_family",
+    "match_confidence": 0.95,
+    "match_method": "exact_provider_family_version",
+    "review_reason": null,
+    "competing_candidates": []
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Opus 5.5",
+    "source_model_id": "claude-opus-5-5",
+    "source_model_url": "https://llm-stats.com/models/claude-opus-5-5",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-haiku-5-5",
+    "candidate_family_name": "Claude Haiku 5.5",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.7742,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-haiku-5-5",
+        "family_name": "Claude Haiku 5.5",
+        "similarity": 0.7742
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
     "source_name": "GPT-6.2 Astra",
     "source_model_id": "gpt-6.2-astra",
     "source_model_url": "https://llm-stats.com/models/gpt-6.2-astra",
@@ -68,26 +102,6 @@
         "family_id": "openai/gpt-6-2-sol",
         "family_name": "GPT-6.2 Sol",
         "similarity": 0.75
-      }
-    ]
-  },
-  {
-    "source": "llmstats",
-    "source_name": "Claude Opus 5.5",
-    "source_model_id": "claude-opus-5-5",
-    "source_model_url": "https://llm-stats.com/models/claude-opus-5-5",
-    "provider": "Anthropic",
-    "candidate_family_id": "anthropic/claude-haiku-5-5",
-    "candidate_family_name": "Claude Haiku 5.5",
-    "match_status": "identity_unresolved",
-    "match_confidence": 0.7742,
-    "match_method": "fuzzy_review_candidate",
-    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
-    "competing_candidates": [
-      {
-        "family_id": "anthropic/claude-haiku-5-5",
-        "family_name": "Claude Haiku 5.5",
-        "similarity": 0.7742
       }
     ]
   },
@@ -160,20 +174,6 @@
   },
   {
     "source": "llmstats",
-    "source_name": "GPT-6.2 Sol",
-    "source_model_id": "gpt-6.2-sol",
-    "source_model_url": "https://llm-stats.com/models/gpt-6.2-sol",
-    "provider": "OpenAI",
-    "candidate_family_id": "openai/gpt-6-2-sol",
-    "candidate_family_name": "GPT-6.2 Sol",
-    "match_status": "matched_family",
-    "match_confidence": 0.95,
-    "match_method": "exact_provider_family_version",
-    "review_reason": null,
-    "competing_candidates": []
-  },
-  {
-    "source": "llmstats",
     "source_name": "Claude Mythos Preview",
     "source_model_id": "claude-mythos-preview",
     "source_model_url": "https://llm-stats.com/models/claude-mythos-preview",
@@ -184,6 +184,20 @@
     "match_confidence": 0.0,
     "match_method": "no_candidate",
     "review_reason": "No corresponding family exists in the current AA population.",
+    "competing_candidates": []
+  },
+  {
+    "source": "llmstats",
+    "source_name": "GPT-6.2 Sol",
+    "source_model_id": "gpt-6.2-sol",
+    "source_model_url": "https://llm-stats.com/models/gpt-6.2-sol",
+    "provider": "OpenAI",
+    "candidate_family_id": "openai/gpt-6-2-sol",
+    "candidate_family_name": "GPT-6.2 Sol",
+    "match_status": "matched_family",
+    "match_confidence": 0.95,
+    "match_method": "exact_provider_family_version",
+    "review_reason": null,
     "competing_candidates": []
   },
   {
@@ -199,6 +213,26 @@
     "match_method": "exact_provider_family_version",
     "review_reason": null,
     "competing_candidates": []
+  },
+  {
+    "source": "llmstats",
+    "source_name": "GPT-6.1 Sol",
+    "source_model_id": "gpt-6.1-sol",
+    "source_model_url": "https://llm-stats.com/models/gpt-6.1-sol",
+    "provider": "OpenAI",
+    "candidate_family_id": "openai/gpt-6-2-sol",
+    "candidate_family_name": "GPT-6.2 Sol",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "openai/gpt-6-2-sol",
+        "family_name": "GPT-6.2 Sol",
+        "similarity": 0.9091
+      }
+    ]
   },
   {
     "source": "llmstats",
@@ -230,29 +264,23 @@
   },
   {
     "source": "llmstats",
-    "source_name": "GPT-6.1 Sol",
-    "source_model_id": "gpt-6.1-sol",
-    "source_model_url": "https://llm-stats.com/models/gpt-6.1-sol",
-    "provider": "OpenAI",
-    "candidate_family_id": "openai/gpt-6-2-sol",
-    "candidate_family_name": "GPT-6.2 Sol",
-    "match_status": "identity_unresolved",
-    "match_confidence": 0.8,
-    "match_method": "fuzzy_review_candidate",
-    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
-    "competing_candidates": [
-      {
-        "family_id": "openai/gpt-6-2-sol",
-        "family_name": "GPT-6.2 Sol",
-        "similarity": 0.9091
-      }
-    ]
-  },
-  {
-    "source": "llmstats",
     "source_name": "Claude Fable 5.1",
     "source_model_id": "claude-fable-5-1",
     "source_model_url": "https://llm-stats.com/models/claude-fable-5-1",
+    "provider": "Anthropic",
+    "candidate_family_id": null,
+    "candidate_family_name": null,
+    "match_status": "source_missing",
+    "match_confidence": 0.0,
+    "match_method": "no_candidate",
+    "review_reason": "No corresponding family exists in the current AA population.",
+    "competing_candidates": []
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Fable 5",
+    "source_model_id": "claude-fable-5",
+    "source_model_url": "https://llm-stats.com/models/claude-fable-5",
     "provider": "Anthropic",
     "candidate_family_id": null,
     "candidate_family_name": null,
@@ -286,20 +314,6 @@
         "similarity": 0.7273
       }
     ]
-  },
-  {
-    "source": "llmstats",
-    "source_name": "Claude Fable 5",
-    "source_model_id": "claude-fable-5",
-    "source_model_url": "https://llm-stats.com/models/claude-fable-5",
-    "provider": "Anthropic",
-    "candidate_family_id": null,
-    "candidate_family_name": null,
-    "match_status": "source_missing",
-    "match_confidence": 0.0,
-    "match_method": "no_candidate",
-    "review_reason": "No corresponding family exists in the current AA population.",
-    "competing_candidates": []
   },
   {
     "source": "llmstats",
@@ -498,20 +512,6 @@
     "match_confidence": 0.95,
     "match_method": "exact_provider_family_version",
     "review_reason": null,
-    "competing_candidates": []
-  },
-  {
-    "source": "llmstats",
-    "source_name": "SWE-2",
-    "source_model_id": "swe-2",
-    "source_model_url": "https://llm-stats.com/models/swe-2",
-    "provider": "Cognition",
-    "candidate_family_id": null,
-    "candidate_family_name": null,
-    "match_status": "source_missing",
-    "match_confidence": 0.0,
-    "match_method": "no_candidate",
-    "review_reason": "No corresponding family exists in the current AA population.",
     "competing_candidates": []
   },
   {
@@ -872,36 +872,6 @@
     "match_method": "exact_provider_family_version",
     "review_reason": null,
     "competing_candidates": []
-  },
-  {
-    "source": "llmstats",
-    "source_name": "Qwen3.8 Flash",
-    "source_model_id": "qwen3.8-flash",
-    "source_model_url": "https://llm-stats.com/models/qwen3.8-flash",
-    "provider": "Alibaba",
-    "candidate_family_id": "alibaba/qwen3-8-flash-next",
-    "candidate_family_name": "Qwen3.8-Flash-Next",
-    "match_status": "identity_unresolved",
-    "match_confidence": 0.8,
-    "match_method": "fuzzy_review_candidate",
-    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
-    "competing_candidates": [
-      {
-        "family_id": "alibaba/qwen3-8-flash-next",
-        "family_name": "Qwen3.8-Flash-Next",
-        "similarity": 0.8387
-      },
-      {
-        "family_id": "alibaba/qwen3-5-omni-flash",
-        "family_name": "Qwen3.5 Omni Flash",
-        "similarity": 0.7742
-      },
-      {
-        "family_id": "alibaba/qwen3-7-plus",
-        "family_name": "Qwen3.7 Plus",
-        "similarity": 0.72
-      }
-    ]
   },
   {
     "source": "llmstats",
@@ -1523,6 +1493,20 @@
   },
   {
     "source": "llmstats",
+    "source_name": "Mercury 3",
+    "source_model_id": "mercury-3",
+    "source_model_url": "https://llm-stats.com/models/mercury-3",
+    "provider": "Inception",
+    "candidate_family_id": null,
+    "candidate_family_name": null,
+    "match_status": "source_missing",
+    "match_confidence": 0.0,
+    "match_method": "no_candidate",
+    "review_reason": "No corresponding family exists in the current AA population.",
+    "competing_candidates": []
+  },
+  {
+    "source": "llmstats",
     "source_name": "Gemini 3.8 Flash",
     "source_model_id": "gemini-3.8-flash",
     "source_model_url": "https://llm-stats.com/models/gemini-3.8-flash",
@@ -1540,20 +1524,6 @@
         "similarity": 0.8108
       }
     ]
-  },
-  {
-    "source": "llmstats",
-    "source_name": "Mercury 3",
-    "source_model_id": "mercury-3",
-    "source_model_url": "https://llm-stats.com/models/mercury-3",
-    "provider": "Inception",
-    "candidate_family_id": null,
-    "candidate_family_name": null,
-    "match_status": "source_missing",
-    "match_confidence": 0.0,
-    "match_method": "no_candidate",
-    "review_reason": "No corresponding family exists in the current AA population.",
-    "competing_candidates": []
   },
   {
     "source": "llmstats",
@@ -1654,20 +1624,6 @@
   },
   {
     "source": "llmstats",
-    "source_name": "MiniCPM-SALA",
-    "source_model_id": "minicpm-sala",
-    "source_model_url": "https://llm-stats.com/models/minicpm-sala",
-    "provider": "OpenBMB",
-    "candidate_family_id": null,
-    "candidate_family_name": null,
-    "match_status": "source_missing",
-    "match_confidence": 0.0,
-    "match_method": "no_candidate",
-    "review_reason": "No corresponding family exists in the current AA population.",
-    "competing_candidates": []
-  },
-  {
-    "source": "llmstats",
     "source_name": "GPT-6.1 Terra",
     "source_model_id": "gpt-6.1-terra",
     "source_model_url": "https://llm-stats.com/models/gpt-6.1-terra",
@@ -1735,17 +1691,33 @@
   },
   {
     "source": "llmstats",
-    "source_name": "Gemini 4 Hydrogen",
-    "source_model_id": "gemini-4-hydrogen",
-    "source_model_url": "https://llm-stats.com/models/gemini-4-hydrogen",
-    "provider": "Google",
-    "candidate_family_id": "google/gemini-4-hydrogen",
-    "candidate_family_name": "Gemini 4 Hydrogen",
-    "match_status": "matched_family",
-    "match_confidence": 0.95,
-    "match_method": "exact_provider_family_version",
-    "review_reason": null,
-    "competing_candidates": []
+    "source_name": "Qwen3.8 Flash",
+    "source_model_id": "qwen3.8-flash",
+    "source_model_url": "https://llm-stats.com/models/qwen3.8-flash",
+    "provider": "Alibaba",
+    "candidate_family_id": "alibaba/qwen3-8-flash-next",
+    "candidate_family_name": "Qwen3.8-Flash-Next",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "alibaba/qwen3-8-flash-next",
+        "family_name": "Qwen3.8-Flash-Next",
+        "similarity": 0.8387
+      },
+      {
+        "family_id": "alibaba/qwen3-5-omni-flash",
+        "family_name": "Qwen3.5 Omni Flash",
+        "similarity": 0.7742
+      },
+      {
+        "family_id": "alibaba/qwen3-7-plus",
+        "family_name": "Qwen3.7 Plus",
+        "similarity": 0.72
+      }
+    ]
   },
   {
     "source": "llmstats",
@@ -1769,16 +1741,16 @@
   },
   {
     "source": "llmstats",
-    "source_name": "Muse Ember",
-    "source_model_id": "muse-ember-1.0",
-    "source_model_url": "https://llm-stats.com/models/muse-ember-1.0",
-    "provider": "Baidu",
-    "candidate_family_id": null,
-    "candidate_family_name": null,
-    "match_status": "source_missing",
-    "match_confidence": 0.0,
-    "match_method": "no_candidate",
-    "review_reason": "No corresponding family exists in the current AA population.",
+    "source_name": "Gemini 4 Hydrogen",
+    "source_model_id": "gemini-4-hydrogen",
+    "source_model_url": "https://llm-stats.com/models/gemini-4-hydrogen",
+    "provider": "Google",
+    "candidate_family_id": "google/gemini-4-hydrogen",
+    "candidate_family_name": "Gemini 4 Hydrogen",
+    "match_status": "matched_family",
+    "match_confidence": 0.95,
+    "match_method": "exact_provider_family_version",
+    "review_reason": null,
     "competing_candidates": []
   }
 ]

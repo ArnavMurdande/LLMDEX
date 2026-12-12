@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-11T22:12:03.303562+00:00",
+  "generated_at": "2026-12-12T03:38:47.308387+00:00",
   "methodology_version": "LLMStats source-native current",
   "source": "LLMStats",
-  "source_updated_at": "2026-12-11T22:12:29.997572+00:00",
+  "source_updated_at": "2026-12-12T03:39:15.068647+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 110,
+    "rows_scraped": 108,
     "expected_range": [
       20,
       250
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 26.687,
-    "timestamp": "2026-12-11T22:12:29.997572+00:00",
+    "duration_seconds": 27.756,
+    "timestamp": "2026-12-12T03:39:15.068647+00:00",
     "parse_warning_count": 0,
     "warnings": [],
-    "last_successful_update": "2026-12-11T22:12:29.997572+00:00",
+    "last_successful_update": "2026-12-12T03:39:15.068647+00:00",
     "schema_changes": []
   },
   "capability": "reasoning",
@@ -105,7 +105,7 @@
   "rows": [
     {
       "category_rank": 1.0,
-      "category_score": 59.3,
+      "category_score": 59.0,
       "source_name": "Claude Fable 5.2",
       "provider": "Anthropic",
       "source_model_id": "claude-fable-5-2",
@@ -167,7 +167,7 @@
     },
     {
       "category_rank": 2.0,
-      "category_score": 56.7,
+      "category_score": 56.0,
       "source_name": "Gemini 4 Neon",
       "provider": "Google",
       "source_model_id": "gemini-4-neon",
@@ -180,7 +180,7 @@
       "score_status": "consensus",
       "score_status_label": "Consensus",
       "availability_class": "proprietary",
-      "is_sota": true,
+      "is_sota": false,
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
       "benchmark_observations": {
@@ -208,7 +208,7 @@
     },
     {
       "category_rank": 3.0,
-      "category_score": 56.2,
+      "category_score": 56.0,
       "source_name": "Claude Opus 5.5",
       "provider": "Anthropic",
       "source_model_id": "claude-opus-5-5",
@@ -270,7 +270,28 @@
     },
     {
       "category_rank": 4.0,
-      "category_score": 54.8,
+      "category_score": 54.7,
+      "source_name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "source_model_id": "gpt-6.3-astra",
+      "source_model_url": "https://llm-stats.com/models/gpt-6.3-astra",
+      "license": "Proprietary",
+      "family_id": "openai/gpt-6-3-astra",
+      "matched_aa_family_id": "openai/gpt-6-3-astra",
+      "match_status": "matched_family",
+      "match_confidence": 0.95,
+      "score_status": "consensus",
+      "score_status_label": "Consensus",
+      "availability_class": "proprietary",
+      "is_sota": true,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {},
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 5.0,
+      "category_score": 54.5,
       "source_name": "GPT-6.2 Astra",
       "provider": "OpenAI",
       "source_model_id": "gpt-6.2-astra",
@@ -290,8 +311,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 5.0,
-      "category_score": 54.2,
+      "category_rank": 6.0,
+      "category_score": 54.0,
       "source_name": "Claude Sonnet 5.5",
       "provider": "Anthropic",
       "source_model_id": "claude-sonnet-5-5",
@@ -352,8 +373,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 6.0,
-      "category_score": 53.9,
+      "category_rank": 7.0,
+      "category_score": 53.7,
       "source_name": "Claude Mythos Preview",
       "provider": "Anthropic",
       "source_model_id": "claude-mythos-preview",
@@ -393,8 +414,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 7.0,
-      "category_score": 53.9,
+      "category_rank": 8.0,
+      "category_score": 53.6,
       "source_name": "GPT-6 Astra",
       "provider": "OpenAI",
       "source_model_id": "gpt-6-astra",
@@ -474,8 +495,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 8.0,
-      "category_score": 53.1,
+      "category_rank": 9.0,
+      "category_score": 52.6,
       "source_name": "Gemini 4 Carbon",
       "provider": "Google",
       "source_model_id": "gemini-4-carbon",
@@ -515,8 +536,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 9.0,
-      "category_score": 52.6,
+      "category_rank": 10.0,
+      "category_score": 52.4,
       "source_name": "Kimi K3.1 Pro",
       "provider": "MoonshotAI",
       "source_model_id": "kimi-k3.1-pro",
@@ -577,51 +598,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 10.0,
-      "category_score": 52.4,
-      "source_name": "Claude Mythos 5.2",
-      "provider": "Anthropic",
-      "source_model_id": "claude-mythos-5-2",
-      "source_model_url": "https://llm-stats.com/models/claude-mythos-5-2",
-      "license": "Proprietary",
-      "family_id": "anthropic/claude-mythos-5-2",
-      "matched_aa_family_id": null,
-      "match_status": "source_missing",
-      "match_confidence": 0.0,
-      "score_status": "llmstats_only",
-      "score_status_label": "LLMStats only",
-      "availability_class": "unknown",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {
-        "llmstats__terminal-bench-4-0": {
-          "benchmark_id": "llmstats__terminal-bench-4-0",
-          "canonical_name": "Terminal-Bench 4.0",
-          "source_name": "Terminal-Bench 4.0",
-          "value": 70.5,
-          "raw_value": "70.5%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
-          "capabilities": [
-            "coding",
-            "reasoning",
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "coding": 17,
-            "reasoning": 8,
-            "tool_calling": 8
-          },
-          "source_population": 41
-        }
-      },
-      "source_updated_at": null
-    },
-    {
       "category_rank": 11.0,
-      "category_score": 51.8,
+      "category_score": 51.6,
       "source_name": "Claude Opus 5",
       "provider": "Anthropic",
       "source_model_id": "claude-opus-5",
@@ -698,7 +676,50 @@
     },
     {
       "category_rank": 12.0,
-      "category_score": 50.3,
+      "category_score": 51.6,
+      "source_name": "Claude Mythos 5.2",
+      "provider": "Anthropic",
+      "source_model_id": "claude-mythos-5-2",
+      "source_model_url": "https://llm-stats.com/models/claude-mythos-5-2",
+      "license": "Proprietary",
+      "family_id": "anthropic/claude-mythos-5-2",
+      "matched_aa_family_id": null,
+      "match_status": "source_missing",
+      "match_confidence": 0.0,
+      "score_status": "llmstats_only",
+      "score_status_label": "LLMStats only",
+      "availability_class": "unknown",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {
+        "llmstats__terminal-bench-4-0": {
+          "benchmark_id": "llmstats__terminal-bench-4-0",
+          "canonical_name": "Terminal-Bench 4.0",
+          "source_name": "Terminal-Bench 4.0",
+          "value": 70.5,
+          "raw_value": "70.5%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
+          "capabilities": [
+            "coding",
+            "reasoning",
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "coding": 17,
+            "reasoning": 8,
+            "tool_calling": 8
+          },
+          "source_population": 41
+        }
+      },
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 13.0,
+      "category_score": 50.1,
       "source_name": "GPT-5.6 Sol",
       "provider": "OpenAI",
       "source_model_id": "gpt-5.6-sol",
@@ -793,8 +814,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 13.0,
-      "category_score": 49.9,
+      "category_rank": 14.0,
+      "category_score": 49.6,
       "source_name": "Gemini 4 Argon",
       "provider": "Google",
       "source_model_id": "gemini-4-argon",
@@ -855,8 +876,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 14.0,
-      "category_score": 49.2,
+      "category_rank": 15.0,
+      "category_score": 49.0,
       "source_name": "Kimi K3",
       "provider": "MoonshotAI",
       "source_model_id": "kimi-k3",
@@ -957,8 +978,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 15.0,
-      "category_score": 49.1,
+      "category_rank": 16.0,
+      "category_score": 49.0,
       "source_name": "Claude Fable 5.1",
       "provider": "Anthropic",
       "source_model_id": "claude-fable-5-1",
@@ -1013,29 +1034,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 16.0,
-      "category_score": 49.1,
-      "source_name": "GPT-6.2 Sol",
-      "provider": "OpenAI",
-      "source_model_id": "gpt-6.2-sol",
-      "source_model_url": "https://llm-stats.com/models/gpt-6.2-sol",
-      "license": "Proprietary",
-      "family_id": "openai/gpt-6-2-sol",
-      "matched_aa_family_id": "openai/gpt-6-2-sol",
-      "match_status": "matched_family",
-      "match_confidence": 0.95,
-      "score_status": "consensus",
-      "score_status_label": "Consensus",
-      "availability_class": "proprietary",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {},
-      "source_updated_at": null
-    },
-    {
       "category_rank": 17.0,
-      "category_score": 49.0,
+      "category_score": 48.9,
       "source_name": "Claude Fable 5",
       "provider": "Anthropic",
       "source_model_id": "claude-fable-5",
@@ -1112,28 +1112,7 @@
     },
     {
       "category_rank": 18.0,
-      "category_score": 48.9,
-      "source_name": "GPT-6.1 Sol",
-      "provider": "OpenAI",
-      "source_model_id": "gpt-6.1-sol",
-      "source_model_url": "https://llm-stats.com/models/gpt-6.1-sol",
-      "license": "Proprietary",
-      "family_id": "openai/gpt-6-1-sol",
-      "matched_aa_family_id": null,
-      "match_status": "identity_unresolved",
-      "match_confidence": 0.8,
-      "score_status": "identity_review",
-      "score_status_label": "Identity review",
-      "availability_class": "unknown",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {},
-      "source_updated_at": null
-    },
-    {
-      "category_rank": 19.0,
-      "category_score": 48.9,
+      "category_score": 48.8,
       "source_name": "ERNIE 5.5 Flash Preview",
       "provider": "Baidu",
       "source_model_id": "ernie-5.5-flash-preview",
@@ -1234,8 +1213,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 20.0,
-      "category_score": 48.9,
+      "category_rank": 19.0,
+      "category_score": 48.7,
       "source_name": "Muse Spark 1.3",
       "provider": "Meta",
       "source_model_id": "muse-spark-1.3",
@@ -1296,8 +1275,29 @@
       "source_updated_at": null
     },
     {
+      "category_rank": 20.0,
+      "category_score": 48.7,
+      "source_name": "GPT-6.1 Sol",
+      "provider": "OpenAI",
+      "source_model_id": "gpt-6.1-sol",
+      "source_model_url": "https://llm-stats.com/models/gpt-6.1-sol",
+      "license": "Proprietary",
+      "family_id": "openai/gpt-6-1-sol",
+      "matched_aa_family_id": null,
+      "match_status": "identity_unresolved",
+      "match_confidence": 0.8,
+      "score_status": "identity_review",
+      "score_status_label": "Identity review",
+      "availability_class": "unknown",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {},
+      "source_updated_at": null
+    },
+    {
       "category_rank": 21.0,
-      "category_score": 48.8,
+      "category_score": 48.7,
       "source_name": "GLM-5.3",
       "provider": "ZAI",
       "source_model_id": "glm-5.3",
@@ -1381,6 +1381,27 @@
     {
       "category_rank": 22.0,
       "category_score": 48.6,
+      "source_name": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "source_model_id": "gpt-6.2-sol",
+      "source_model_url": "https://llm-stats.com/models/gpt-6.2-sol",
+      "license": "Proprietary",
+      "family_id": "openai/gpt-6-2-sol",
+      "matched_aa_family_id": "openai/gpt-6-2-sol",
+      "match_status": "matched_family",
+      "match_confidence": 0.95,
+      "score_status": "consensus",
+      "score_status_label": "Consensus",
+      "availability_class": "proprietary",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {},
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 23.0,
+      "category_score": 48.5,
       "source_name": "Qwen4-Max",
       "provider": "Qwen",
       "source_model_id": "qwen4-max",
@@ -1420,8 +1441,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 23.0,
-      "category_score": 48.4,
+      "category_rank": 24.0,
+      "category_score": 48.3,
       "source_name": "Claude Opus 4.8",
       "provider": "Anthropic",
       "source_model_id": "claude-opus-4-8",
@@ -1480,8 +1501,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 24.0,
-      "category_score": 48.0,
+      "category_rank": 25.0,
+      "category_score": 47.9,
       "source_name": "Qwen3.8 Max",
       "provider": "Qwen",
       "source_model_id": "qwen3.8-max",
@@ -1536,8 +1557,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 25.0,
-      "category_score": 48.0,
+      "category_rank": 26.0,
+      "category_score": 47.8,
       "source_name": "Muse Spark 1.1",
       "provider": "Baidu",
       "source_model_id": "muse-spark-1.1",
@@ -1596,8 +1617,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 26.0,
-      "category_score": 47.5,
+      "category_rank": 27.0,
+      "category_score": 47.3,
       "source_name": "Hy4 preview",
       "provider": null,
       "source_model_id": "hy4-preview",
@@ -1669,8 +1690,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 27.0,
-      "category_score": 47.4,
+      "category_rank": 28.0,
+      "category_score": 47.2,
       "source_name": "LongCat-2.5",
       "provider": "Meituan",
       "source_model_id": "longcat-2.5",
@@ -1767,8 +1788,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 28.0,
-      "category_score": 47.3,
+      "category_rank": 29.0,
+      "category_score": 47.2,
       "source_name": "Inkling 2 Small",
       "provider": "Thinking Machines",
       "source_model_id": "inkling-2-small",
@@ -1825,8 +1846,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 29.0,
-      "category_score": 47.2,
+      "category_rank": 30.0,
+      "category_score": 47.1,
       "source_name": "Qwen3.8-Flash-Next",
       "provider": "Alibaba",
       "source_model_id": "qwen3.8-flash-next",
@@ -1839,27 +1860,6 @@
       "score_status": "consensus",
       "score_status_label": "Consensus",
       "availability_class": "open_weights",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {},
-      "source_updated_at": null
-    },
-    {
-      "category_rank": 30.0,
-      "category_score": 47.1,
-      "source_name": "Qwen3.8 Flash",
-      "provider": "Alibaba",
-      "source_model_id": "qwen3.8-flash",
-      "source_model_url": "https://llm-stats.com/models/qwen3.8-flash",
-      "license": "Proprietary",
-      "family_id": "alibaba/qwen3-8-flash",
-      "matched_aa_family_id": null,
-      "match_status": "identity_unresolved",
-      "match_confidence": 0.8,
-      "score_status": "identity_review",
-      "score_status_label": "Identity review",
-      "availability_class": "unknown",
       "is_sota": false,
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",

@@ -1,21 +1,21 @@
 {
   "schema_version": "powerbi-v2-wide",
   "source_snapshot_dates": {
-    "artificial_analysis": "2026-12-11",
-    "llmstats": "2026-12-11"
+    "artificial_analysis": "2026-12-12",
+    "llmstats": "2026-12-12"
   },
   "earliest_catalog_event_date": "2026-03-16",
   "earliest_observed_snapshot_date": "2026-07-23",
-  "latest_observed_snapshot_date": "2026-12-11",
+  "latest_observed_snapshot_date": "2026-12-12",
   "catalog_event_row_count": 123,
-  "observed_snapshot_row_count": 36652,
+  "observed_snapshot_row_count": 36949,
   "historical_coverage_limitations": "Pre-LLMDEX historical rows represent repository-supported catalogue or release events and must not be interpreted as daily historical benchmark measurements.",
   "row_counts": {
     "artificial_analysis_benchmarks": 209,
-    "llmstats_benchmarks": 318,
+    "llmstats_benchmarks": 316,
     "combined_latest": 1,
-    "model_family_history": 36775,
-    "provider_metadata": 34,
+    "model_family_history": 37072,
+    "provider_metadata": 33,
     "data_dictionary": 205
   },
   "column_counts": {
@@ -24,9 +24,9 @@
     "model_family_history": 36,
     "provider_metadata": 21
   },
-  "providers_discovered": 35,
-  "providers_fully_enriched": 25,
-  "providers_requiring_metadata": 10,
+  "providers_discovered": 33,
+  "providers_fully_enriched": 24,
+  "providers_requiring_metadata": 9,
   "unresolved_provider_ids": [
     "hy4",
     "inception",
@@ -35,22 +35,21 @@
     "k2",
     "liquid-ai",
     "nous-research",
-    "openbmb",
     "reflection",
     "stepfun"
   ],
   "number_of_benchmark_columns": 57,
-  "llmstats_general_row_count": 110,
-  "llmstats_general_missing_score_count": 80,
-  "llmstats_general_missing_rank_count": 80,
+  "llmstats_general_row_count": 108,
+  "llmstats_general_missing_score_count": 78,
+  "llmstats_general_missing_rank_count": 78,
   "llmstats_general_missing_provider_count": 0,
-  "llmstats_provider_populated_count": 318,
+  "llmstats_provider_populated_count": 316,
   "llmstats_provider_missing_count": 0,
-  "llmstats_availability_unknown_count": 260,
+  "llmstats_availability_unknown_count": 253,
   "malformed_name_count_detected": 0,
   "malformed_name_count_corrected": 0,
   "unresolved_malformed_name_count": 0,
-  "consensus_family_count": 7,
+  "consensus_family_count": 8,
   "empty_reserved_columns": [
     "aa_aime25",
     "aa_livecodebench",
@@ -63,17 +62,17 @@
   ],
   "corrected_open_weight_inconsistency_count": 151,
   "sha256_hashes": {
-    "artificial_analysis_benchmarks.csv": "d6e72d6ae371851836a29278c29d0473e5a6d77492b0be50ce78dcc53cd669d0",
-    "llmstats_benchmarks.csv": "e324696827495d24e29323d6412f0e5ca4319eaf89aadf9fdf640e30fa6a8bce",
-    "combined_latest.json": "b53e0e4b8655488932dee57e8211fe2c29c5fb31b1fa75d35615022f1d2a5573",
-    "model_family_history.csv": "9b4d9319d2929cbc2fed92c8ebf08b883e08317909ab9e1f7b7d124cff450acd",
-    "provider_metadata.csv": "09f22c82c66ea25b445021b0af04e0f8fa38afe7aca182904f0b64bb671c7e22",
-    "provider_metadata_validation.json": "9be5bda0b98652db0a0bb36bef663761aa9733733cb640548b1b27c664d9fac7",
-    "data_dictionary.csv": "5b5e4d961c0ec630232611a70d2fea2d740a6fa774231a3f7dea091eb44eeb22"
+    "artificial_analysis_benchmarks.csv": "dddc78222f0a14de094f0c1aa24fc99acb62c6d89a5a1609fad41e6ab563f95b",
+    "llmstats_benchmarks.csv": "005d607147923323d1988b04e5b131d777be4b0700cf0db8c4fc54facb782502",
+    "combined_latest.json": "b60d3e95e1bd77e238062018fd38a011fe1017894db5525fba5d3c5dd723fa16",
+    "model_family_history.csv": "3320c8c3db93dd48ddb462146928fb15b6729cdd043c5ba969507ee6367854bc",
+    "provider_metadata.csv": "7488acf226de864dd0595bad2727dc31f94c81d91830356c9ffbca393cf9caf2",
+    "provider_metadata_validation.json": "45380b0a303a64e51d354481f1ca3bcccfc898a5fb3fc34337f1a721ab4f5d2e",
+    "data_dictionary.csv": "ae3a75b4e89683f5bbec992665f5f9e178f9295dad87ec1318ceee96ad97b8c9"
   },
   "validation_status": "valid",
   "warnings": [
-    "Provider metadata required: hy4, inception, inclusionai, institute-of-foundation-models, k2, liquid-ai, nous-research, openbmb, reflection, stepfun"
+    "Provider metadata required: hy4, inception, inclusionai, institute-of-foundation-models, k2, liquid-ai, nous-research, reflection, stepfun"
   ],
-  "generated_from_commit": "e47f02f5eb351db5c83889b63054aff94ff74c57"
+  "generated_from_commit": "64e27f1ef57fca383ade3d1802763204013f8dab"
 }
