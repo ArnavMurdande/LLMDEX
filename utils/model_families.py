@@ -17,6 +17,21 @@ _VARIANT_SUFFIXES = re.compile(
     re.IGNORECASE,
 )
 
+_TRAILING_COMMA_VARIANT = re.compile(
+    r",\s*(?:default\s+fallback|with\s+fallback|adaptive(?:\s+reasoning)?|"
+    r"non[-\s]?reasoning|non[-\s]?thinking|thinking|reasoning|"
+    r"xhigh|max|high|medium|low|min)\s*$",
+    re.IGNORECASE,
+)
+
+_TRAILING_EFFORT_TOKEN = re.compile(
+    r"\s+(xhigh|max|high|medium|low|min|non[-\s]?reasoning|non[-\s]?thinking)\s*$",
+    re.IGNORECASE,
+)
+
+_PRESERVE_MEDIUM_PREFIXES = ("mistral", "devstral", "magistral")
+_PRESERVE_MAX_PATTERN = re.compile(r"^qwen\d+(?:\.\d+)?$", re.IGNORECASE)
+
 
 def normalize_release_name(name: str) -> str:
     """Collapse effort/fallback variants to one public model release."""
@@ -25,6 +40,17 @@ def normalize_release_name(name: str) -> str:
     while value and previous != value:
         previous = value
         value = _VARIANT_SUFFIXES.sub("", value).strip()
+        value = _TRAILING_COMMA_VARIANT.sub("", value).strip()
+        match = _TRAILING_EFFORT_TOKEN.search(value)
+        if match:
+            token = match.group(1).lower()
+            prefix = value[: match.start()].strip()
+            if prefix:
+                if token == "medium" and prefix.lower().endswith(_PRESERVE_MEDIUM_PREFIXES):
+                    break
+                if token == "max" and _PRESERVE_MAX_PATTERN.match(prefix):
+                    break
+                value = prefix
     return value or (name or "Unknown model").strip()
 
 

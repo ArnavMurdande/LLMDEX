@@ -2786,66 +2786,71 @@ function renderSentimentCharts(sentimentData) {
     (item) => modelColors.get(item.model_name) || theme.soft,
   );
 
-  Plotly.newPlot(
-    "sentiment-liked-chart",
-    [
-      {
-        type: "bar",
-        orientation: "h",
-        y: liked.map((s) => clipName(s.model_name)),
-        x: liked.map((s) => s.community_sentiment),
-        marker: {
-          color: likedColors,
-          line: {
-            color: liked.map((item) =>
-              item.community_sentiment <= -0.1
-                ? theme.negative
-                : item.community_sentiment >= 0.1
-                  ? theme.positive
-                  : theme.soft,
-            ),
-            width: 1.2,
+  if (liked.length > 0) {
+    Plotly.newPlot(
+      "sentiment-liked-chart",
+      [
+        {
+          type: "bar",
+          orientation: "h",
+          y: liked.map((s) => clipName(s.model_name)),
+          x: liked.map((s) => s.community_sentiment),
+          marker: {
+            color: likedColors,
+            line: {
+              color: liked.map((item) =>
+                item.community_sentiment <= -0.1
+                  ? theme.negative
+                  : item.community_sentiment >= 0.1
+                    ? theme.positive
+                    : theme.soft,
+              ),
+              width: 1.2,
+            },
+            cornerradius: 4,
           },
-          cornerradius: 4,
-        },
-        width: 0.75, // Force bar thickness
-        text: liked.map((s) => " " + s.community_sentiment.toFixed(3)),
-        textposition: liked.map((item) =>
-          item.community_sentiment < -0.15 ? "inside" : "outside",
-        ),
-        textfont: {
-          color: liked.map((item) =>
-            item.community_sentiment < -0.15
-              ? document.documentElement.dataset.theme === "light"
-                ? "#ffffff"
-                : "#000000"
-              : theme.text,
+          width: 0.75, // Force bar thickness
+          text: liked.map((s) => " " + s.community_sentiment.toFixed(3)),
+          textposition: liked.map((item) =>
+            item.community_sentiment < -0.15 ? "inside" : "outside",
           ),
-          size: isMobile ? 9 : 12,
+          textfont: {
+            color: liked.map((item) =>
+              item.community_sentiment < -0.15
+                ? document.documentElement.dataset.theme === "light"
+                  ? "#ffffff"
+                  : "#000000"
+                : theme.text,
+            ),
+            size: isMobile ? 9 : 12,
+          },
+          hovertext: liked.map(buildHoverText),
+          hoverinfo: "text",
+          cliponaxis: false,
         },
-        hovertext: liked.map(buildHoverText),
-        hoverinfo: "text",
-        cliponaxis: false,
-      },
-    ],
-    {
-      ...baseLayout,
-      xaxis: {
-        ...baseLayout.xaxis,
-        title: {
-          text: "Sentiment Score",
-          font: { color: theme.muted, size: 11 },
+      ],
+      {
+        ...baseLayout,
+        xaxis: {
+          ...baseLayout.xaxis,
+          title: {
+            text: "Sentiment Score",
+            font: { color: theme.muted, size: 11 },
+          },
+          range: [
+            Math.min(0, ...liked.map((s) => s.community_sentiment)) - 0.05,
+            (liked.length
+              ? Math.max(...liked.map((s) => s.community_sentiment))
+              : 0.5) * 1.45,
+          ],
         },
-        range: [
-          Math.min(0, ...liked.map((s) => s.community_sentiment)) - 0.05,
-          (liked.length
-            ? Math.max(...liked.map((s) => s.community_sentiment))
-            : 0.5) * 1.45,
-        ],
       },
-    },
-    plotlyConfig,
-  );
+      plotlyConfig,
+    );
+  } else {
+    document.getElementById("sentiment-liked-chart").innerHTML =
+      `<p style="text-align:center;color:var(--text-secondary);padding:2rem">No scored community reactions available yet.</p>`;
+  }
 
   // ──── 2) Most Controversial ────
   const controversial = [...sentimentData]
@@ -2913,45 +2918,48 @@ function renderSentimentCharts(sentimentData) {
     .sort((a, b) => b.mention_count - a.mention_count)
     .slice(0, MAX_MODELS);
 
-  Plotly.newPlot(
-    "sentiment-trending-chart",
-    [
-      {
-        type: "bar",
-        orientation: "h",
-        y: trending.map((s) => clipName(s.model_name)),
-        x: trending.map((s) => s.mention_count),
-        marker: {
-          color: trending.map(
-            (item) => modelColors.get(item.model_name) || theme.strong,
-          ),
-          line: { color: theme.text, width: 0.7 },
-          cornerradius: 4,
+  if (trending.length > 0) {
+    Plotly.newPlot(
+      "sentiment-trending-chart",
+      [
+        {
+          type: "bar",
+          orientation: "h",
+          y: trending.map((s) => clipName(s.model_name)),
+          x: trending.map((s) => s.mention_count),
+          marker: {
+            color: trending.map(
+              (item) => modelColors.get(item.model_name) || theme.strong,
+            ),
+            line: { color: theme.text, width: 0.7 },
+            cornerradius: 4,
+          },
+          width: 0.75,
+          text: trending.map((s) => " " + String(s.mention_count) + (s.mention_count === 1 ? " mention" : " mentions")),
+          textposition: "outside",
+          textfont: { color: theme.text, size: isMobile ? 9 : 12 },
+          hovertext: trending.map(buildHoverText),
+          hoverinfo: "text",
+          cliponaxis: false,
         },
-        width: 0.75,
-        text: trending.map((s) => " " + String(s.mention_count) + " mentions"),
-        textposition: "outside",
-        textfont: { color: theme.text, size: isMobile ? 9 : 12 },
-        hovertext: trending.map(buildHoverText),
-        hoverinfo: "text",
-        cliponaxis: false,
+      ],
+      {
+        ...baseLayout,
+        xaxis: {
+          ...baseLayout.xaxis,
+          title: { text: "Total Mentions", font: { color: theme.muted, size: 11 } },
+          range: [
+            0,
+            Math.max(...trending.map((s) => s.mention_count)) * 1.5,
+          ],
+        },
       },
-    ],
-    {
-      ...baseLayout,
-      xaxis: {
-        ...baseLayout.xaxis,
-        title: { text: "Total Mentions", font: { color: theme.muted, size: 11 } },
-        range: [
-          0,
-          (trending.length
-            ? Math.max(...trending.map((s) => s.mention_count))
-            : 10) * 1.5,
-        ],
-      },
-    },
-    plotlyConfig,
-  );
+      plotlyConfig,
+    );
+  } else {
+    document.getElementById("sentiment-trending-chart").innerHTML =
+      `<p style="text-align:center;color:var(--text-secondary);padding:2rem">No recent community discussions found yet.</p>`;
+  }
 }
 
 /**
@@ -3049,7 +3057,11 @@ function renderSentimentPanel(sentimentData) {
     const normalizedModel = normalizeQuoteText(s.model_name);
     const modelParts = normalizedModel.split(" ");
     const modelAliases = new Set([normalizedModel]);
-    if (["claude", "gpt", "gemini"].includes(modelParts[0])) {
+    if (
+      ["claude", "gpt", "gemini"].includes(modelParts[0]) &&
+      modelParts.length > 2 &&
+      !(modelParts[0] === "gemini" && /^\d+$/.test(modelParts[1]))
+    ) {
       modelAliases.add(modelParts.slice(1).join(" "));
     }
     const quoteNamesModel = (quote) => {
@@ -3162,7 +3174,7 @@ function renderSentimentPanel(sentimentData) {
       <div class="sentiment-metrics">
         <div class="sent-metric">
           <i class="fas fa-comment"></i>
-          <span>${mentions.toLocaleString()} mentions</span>
+          <span>${mentions.toLocaleString()} ${mentions === 1 ? "mention" : "mentions"}</span>
         </div>
         <div class="sent-metric">
           <i class="fas ${trendIcon}"></i>
@@ -3179,12 +3191,14 @@ function renderSentimentPanel(sentimentData) {
 
   grid.innerHTML = html;
 
-  // Add disclaimer below grid
-  const disclaimerEl = document.createElement("div");
-  disclaimerEl.className = "sentiment-disclaimer";
-  disclaimerEl.innerHTML =
-    '<i class="fas fa-flask"></i> Sentiment is AI-classified and experimental. It does not influence model rankings or scores.';
-  grid.parentNode.appendChild(disclaimerEl);
+  // Add disclaimer below grid (avoid duplicates on re-render)
+  if (!grid.parentNode.querySelector(".sentiment-disclaimer")) {
+    const disclaimerEl = document.createElement("div");
+    disclaimerEl.className = "sentiment-disclaimer";
+    disclaimerEl.innerHTML =
+      '<i class="fas fa-flask"></i> Sentiment is AI-classified and experimental. It does not influence model rankings or scores.';
+    grid.parentNode.appendChild(disclaimerEl);
+  }
 }
 
 // ══════════════════════════════════════════════════════════════

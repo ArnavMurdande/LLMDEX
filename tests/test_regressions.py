@@ -154,6 +154,90 @@ class SentimentPipelineRegressionTests(unittest.TestCase):
         self.assertEqual(len(examples), 1)
         self.assertEqual(examples[0]["source"], "Reddit")
 
+    def test_sentiment_strips_unparenthesized_and_fallback_suffixes(self):
+        rows = [
+            {"canonical_name": "Claude Fable 5.2 Max, Default Fallback", "performance_rank": 1},
+            {"canonical_name": "GPT-6.3 Astra Max", "performance_rank": 2},
+            {"canonical_name": "GPT-6.3 Astra High", "performance_rank": 3},
+            {"canonical_name": "Gemini 4 Neon Xhigh", "performance_rank": 4},
+            {"canonical_name": "Qwen4 Max", "performance_rank": 5},
+            {"canonical_name": "Mistral Medium", "performance_rank": 6},
+        ]
+        rows.extend(
+            {"canonical_name": f"Release {rank}", "performance_rank": rank}
+            for rank in range(7, 14)
+        )
+        with tempfile.TemporaryDirectory() as temp_dir:
+            index_path = Path(temp_dir) / "latest.json"
+            index_path.write_text(json.dumps(rows), encoding="utf-8")
+            selected = get_models_for_sentiment(str(index_path))
+
+        self.assertEqual(len(selected), 10)
+        self.assertEqual(selected[0], "Claude Fable 5.2")
+        self.assertEqual(selected[1], "GPT-6.3 Astra")
+        self.assertEqual(selected[2], "Gemini 4 Neon")
+        self.assertEqual(selected[3], "Qwen4 Max")
+        self.assertEqual(selected[4], "Mistral Medium")
+
+    def test_community_examples_center_window_on_punctuated_model_name(self):
+        prefix = "I use this every single day for coding and debugging tasks across multiple repos. " * 2
+        mentions = [
+            {
+                "source": "HackerNews",
+                "text": prefix + "Honestly Claude Fable 5.2 is much faster and more reliable for me.",
+                "score": 0,
+                "url": "https://news.ycombinator.com/item?id=1",
+            }
+        ]
+        examples = _extract_community_examples(
+            mentions,
+            max_quotes=1,
+            model_name="Claude Fable 5.2",
+        )
+        self.assertEqual(len(examples), 1)
+        self.assertEqual(examples[0]["source"], "Hacker News")
+        self.assertIn("Claude Fable 5.2", examples[0]["text"])
+
+    def test_hackernews_scraper_collects_comments_and_handles_null_points(self):
+        from unittest.mock import MagicMock
+        from pipeline.sentiment_pipeline import scrape_hackernews_mentions
+
+        def fake_get(url, params=None, timeout=15):
+            resp = MagicMock()
+            resp.status_code = 200
+            if params and params.get("tags") == "comment":
+                resp.json.return_value = {
+                    "hits": [
+                        {
+                            "objectID": "101",
+                            "comment_text": "GPT-6.3 Astra feels super fast for coding.<p>Much better than before.",
+                            "points": None,
+                            "created_at": "2026-12-12T00:00:00Z",
+                        }
+                    ]
+                }
+            else:
+                resp.json.return_value = {
+                    "hits": [
+                        {
+                            "objectID": "102",
+                            "title": "GPT-6.3 Astra launch benchmarks",
+                            "story_text": None,
+                            "points": 42,
+                            "created_at": "2026-12-12T00:00:00Z",
+                        }
+                    ]
+                }
+            return resp
+
+        with patch("pipeline.sentiment_pipeline.requests.get", side_effect=fake_get), patch("pipeline.sentiment_pipeline.time.sleep"):
+            mentions = scrape_hackernews_mentions("GPT-6.3 Astra", limit=20)
+
+        self.assertEqual(len(mentions), 2)
+        self.assertEqual(mentions[0]["score"], 0)
+        self.assertNotIn("<p>", mentions[0]["text"])
+        self.assertEqual(mentions[1]["score"], 42)
+
 
 class FamilyGrowthRegressionTests(unittest.TestCase):
     def test_fable_is_preserved_and_effort_variants_are_collapsed(self):

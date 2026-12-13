@@ -399,29 +399,52 @@ def scrape_reddit_mentions(model_name: str, limit: int = 40) -> List[dict]:
 
 
 def scrape_hackernews_mentions(model_name: str, limit: int = 75) -> List[dict]:
-    """Scrape Hacker News mentions via Algolia public search API. No authentication required."""
+    """Scrape Hacker News stories and comments via Algolia public search API. No authentication required."""
     if not REQUESTS_AVAILABLE:
         return []
     mentions = []
+    seen_ids = set()
+    per_tag_limit = max(15, min(limit, 40))
+
+    def _clean_hn_html(raw_html: str) -> str:
+        text = html.unescape(raw_html or "")
+        text = re.sub(r"</?(?:p|br|div|li)[^>]*>", " ", text, flags=re.IGNORECASE)
+        text = re.sub(r"<[^>]+>", " ", text)
+        return re.sub(r"\s+", " ", text).strip()
+
     try:
-        url = f"https://hn.algolia.com/api/v1/search_by_date?query={model_name}&tags=story&hitsPerPage={limit}"
-        resp = requests.get(url, timeout=15)
-        if resp.status_code == 200:
-            data = resp.json()
-            for hit in data.get("hits", []):
-                text = f"{hit.get('title', '')} {hit.get('story_text', '') or ''}"
-                if len(model_name) < 6 and "AI" not in text and "LLM" not in text and "model" not in text:
-                    continue
-                mentions.append({
-                    "source": "HackerNews",
-                    "text": text[:500],
-                    "score": hit.get("points", 0),
-                    "created": hit.get("created_at"),
-                    "url": f"https://news.ycombinator.com/item?id={hit.get('objectID', '')}",
-                })
-        else:
-            logger.warning(f"HN API returned {resp.status_code} for '{model_name}'")
-        time.sleep(0.5)
+        for tag in ("comment", "story"):
+            resp = requests.get(
+                "https://hn.algolia.com/api/v1/search_by_date",
+                params={"query": model_name, "tags": tag, "hitsPerPage": per_tag_limit},
+                timeout=15,
+            )
+            if resp.status_code == 200:
+                data = resp.json()
+                for hit in data.get("hits", []):
+                    object_id = str(hit.get("objectID", "") or "")
+                    if object_id and object_id in seen_ids:
+                        continue
+                    if object_id:
+                        seen_ids.add(object_id)
+                    if tag == "comment":
+                        text = _clean_hn_html(hit.get("comment_text") or "")
+                    else:
+                        text = _clean_hn_html(f"{hit.get('title', '')} {hit.get('story_text') or ''}")
+                    if not text:
+                        continue
+                    if len(model_name) < 6 and "AI" not in text and "LLM" not in text and "model" not in text:
+                        continue
+                    mentions.append({
+                        "source": "HackerNews",
+                        "text": text[:500],
+                        "score": int(hit.get("points") or 0),
+                        "created": hit.get("created_at"),
+                        "url": f"https://news.ycombinator.com/item?id={object_id}",
+                    })
+            else:
+                logger.warning(f"HN API ({tag}) returned {resp.status_code} for '{model_name}'")
+            time.sleep(0.25)
     except Exception as e:
         logger.warning(f"HN scrape failed for '{model_name}': {e}")
     return mentions
@@ -592,13 +615,16 @@ def _filter_model_relevance(model_name: str, mentions: List[dict]) -> List[dict]
     parts = full_name.split()
     aliases = {full_name}
     if parts and parts[0] in {"claude", "gpt", "gemini"} and len(parts) > 2:
-        aliases.add(" ".join(parts[1:]))
+        # Allow dropping brand prefix for sub-brands (e.g. "Sonnet 5", "6.3 Astra"),
+        # but never turn "Gemini 4 Neon" into bare "4 neon" which matches non-AI text.
+        if not (parts[0] == "gemini" and parts[1].isdigit()):
+            aliases.add(" ".join(parts[1:]))
 
     return [
         mention
         for mention in mentions
         if any(
-            alias and alias in normalize(mention.get("text", ""))
+            alias and re.search(rf"\b{re.escape(alias)}\b", normalize(mention.get("text", "")))
             for alias in aliases
         )
     ]
@@ -923,7 +949,27 @@ def _classify_with_gemini(model_name: str, mentions: List[dict]) -> Optional[Lis
 
         if batch_results is not None:
             any_success = True
-            all_results.extend(batch_results)
+            aligned: List[Optional[dict]] = [None] * len(batch)
+            for pos, item in enumerate(batch_results):
+                if not isinstance(item, dict):
+                    continue
+                item_idx = item.get("index")
+                if isinstance(item_idx, int) and 0 <= item_idx < len(batch) and aligned[item_idx] is None:
+                    aligned[item_idx] = item
+                elif pos < len(batch) and aligned[pos] is None:
+                    aligned[pos] = item
+            for item in aligned:
+                all_results.append(
+                    item
+                    if item is not None
+                    else {
+                        "is_relevant": True,
+                        "sentiment_score": None,
+                        "is_strong_praise": False,
+                        "is_strong_criticism": False,
+                        "_fallback": True,
+                    }
+                )
         else:
             # Graceful degradation: placeholder entries keep index alignment
             logger.warning(
@@ -1015,7 +1061,7 @@ def _compute_gemini_sentiment(mentions: List[dict], classifications: List[dict])
             continue
 
         sentiment_score = max(-1.0, min(1.0, float(raw_score)))
-        engagement = max(1, mentions[i].get("score", 1))
+        engagement = max(1, int(mentions[i].get("score") or 1))
 
         valid_scores.append({
             "score": sentiment_score,
@@ -1106,7 +1152,7 @@ def _analyze_sentiment_vader(mentions: List[dict]) -> dict:
             continue
         vs = analyzer.polarity_scores(text)
         compound = vs["compound"]
-        engagement = max(1, mention.get("score", 1))
+        engagement = max(1, int(mention.get("score") or 1))
         scores.append({
             "compound": compound,
             "source": mention.get("source", "unknown"),
@@ -1157,7 +1203,8 @@ def _analyze_sentiment_vader(mentions: List[dict]) -> dict:
 # ──────────────────────────────────────────────────────────────
 
 _PROFANITY_WORDS = {
-    "fuck", "shit", "damn", "ass", "bitch", "crap", "dick",
+    "fuck", "fucking", "fucked", "shit", "shitty", "bullshit",
+    "damn", "ass", "bitch", "crap", "dick",
     "bastard", "piss", "hell", "wtf", "stfu", "lmao",
 }
 
@@ -1227,7 +1274,11 @@ def _extract_community_examples(
         "good", "excellent", "weak", "strong",
         "latency", "speed", "coding", "reasoning",
         "use", "used", "using", "tried", "experience",
-        "reliable", "unreliable", "prefer", "switched"
+        "reliable", "unreliable", "prefer", "switched",
+        "love", "hate", "best", "worst", "smart",
+        "amazing", "awesome", "cheaper", "expensive",
+        "helpful", "capable", "solid", "disappointing",
+        "favorite", "favourite", "recommend", "upgrade", "downgrade",
     ]
     LOW_SIGNAL_PATTERNS = re.compile(
         r"(?:files changed|src/|pull request|issue template|"
@@ -1252,7 +1303,7 @@ def _extract_community_examples(
         quality_hits = sum(1 for kw in QUALITY_KEYWORDS if kw in text_lower)
 
         # Skip low-signal posts unless highly upvoted
-        if quality_hits == 0 and m.get("score", 0) < 5:
+        if quality_hits == 0 and (m.get("score") or 0) < 5:
             continue
 
         if len(text) < 20:
@@ -1274,7 +1325,7 @@ def _extract_community_examples(
             "text": text.replace("\n", " ").strip(),
             "source": source,
             "url": m.get("url", ""),
-            "engagement": max(1, m.get("score", 1)),
+            "engagement": max(1, int(m.get("score") or 1)),
             "sentiment": score,
             "source_priority": SOURCE_PRIORITY.get(source, 99),
         })
@@ -1334,18 +1385,26 @@ def _extract_community_examples(
             normalized_model = re.sub(r"[^a-z0-9]+", " ", model_name.lower()).strip()
             aliases = [normalized_model]
             parts = normalized_model.split()
-            if parts and parts[0] in {"claude", "gpt", "gemini"}:
-                aliases.append(" ".join(parts[1:]))
+            if parts and parts[0] in {"claude", "gpt", "gemini"} and len(parts) > 2:
+                if not (parts[0] == "gemini" and parts[1].isdigit()):
+                    aliases.append(" ".join(parts[1:]))
             normalized_text = re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
             matching_alias = next(
-                (alias for alias in aliases if alias and alias in normalized_text),
+                (
+                    alias
+                    for alias in aliases
+                    if alias and re.search(rf"\b{re.escape(alias)}\b", normalized_text)
+                ),
                 None,
             )
             if not matching_alias:
                 continue
-            raw_index = text.lower().find(matching_alias)
-            if raw_index > 90:
-                text = "…" + text[max(0, raw_index - 55):].lstrip()
+            alias_pattern = r"\b" + r"[^a-z0-9]+".join(
+                re.escape(part) for part in matching_alias.split()
+            ) + r"\b"
+            match = re.search(alias_pattern, text, re.IGNORECASE)
+            if match and match.start() > 90:
+                text = "…" + text[max(0, match.start() - 55):].lstrip()
         if len(text) > 220:
             text = text[:217].rsplit(" ", 1)[0] + "..."
         text = _basic_profanity_filter(text)
