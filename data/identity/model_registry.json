@@ -1335,14 +1335,14 @@
       }
     }
   },
-  "google/gemma-4-12b": {
-    "family_id": "google/gemma-4-12b",
-    "canonical_family_name": "Gemma 4 12B",
+  "google/gemma-4-12b-reasoning": {
+    "family_id": "google/gemma-4-12b-reasoning",
+    "canonical_family_name": "Gemma 4 12B Reasoning",
     "provider": "Google",
     "version": null,
     "source_aliases": {
       "artificial_analysis": [
-        "Gemma 4 12B Non-reasoning"
+        "Gemma 4 12B Reasoning"
       ],
       "llmstats": []
     },
@@ -1353,13 +1353,13 @@
       ]
     },
     "variants": {
-      "google/gemma-4-12b:non-reasoning": {
-        "variant_id": "google/gemma-4-12b:non-reasoning",
-        "deployment_profile_id": "google/gemma-4-12b:non-reasoning:deployment",
-        "source_name": "Gemma 4 12B Non-reasoning",
+      "google/gemma-4-12b-reasoning:reasoning": {
+        "variant_id": "google/gemma-4-12b-reasoning:reasoning",
+        "deployment_profile_id": "google/gemma-4-12b-reasoning:reasoning:deployment",
+        "source_name": "Gemma 4 12B Reasoning",
         "reasoning_effort": null,
         "deployment_profile": [
-          "non-reasoning"
+          "reasoning"
         ],
         "fallback_enabled": false,
         "parameter_count": {

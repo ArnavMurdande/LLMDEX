@@ -516,6 +516,20 @@
   },
   {
     "source": "llmstats",
+    "source_name": "SWE-2",
+    "source_model_id": "swe-2",
+    "source_model_url": "https://llm-stats.com/models/swe-2",
+    "provider": "Cognition",
+    "candidate_family_id": null,
+    "candidate_family_name": null,
+    "match_status": "source_missing",
+    "match_confidence": 0.0,
+    "match_method": "no_candidate",
+    "review_reason": "No corresponding family exists in the current AA population.",
+    "competing_candidates": []
+  },
+  {
+    "source": "llmstats",
     "source_name": "Qwen3.7 Max",
     "source_model_id": "qwen3.7-max",
     "source_model_url": "https://llm-stats.com/models/qwen3.7-max",
@@ -1721,6 +1735,20 @@
   },
   {
     "source": "llmstats",
+    "source_name": "Gemini 4 Hydrogen",
+    "source_model_id": "gemini-4-hydrogen",
+    "source_model_url": "https://llm-stats.com/models/gemini-4-hydrogen",
+    "provider": "Google",
+    "candidate_family_id": "google/gemini-4-hydrogen",
+    "candidate_family_name": "Gemini 4 Hydrogen",
+    "match_status": "matched_family",
+    "match_confidence": 0.95,
+    "match_method": "exact_provider_family_version",
+    "review_reason": null,
+    "competing_candidates": []
+  },
+  {
+    "source": "llmstats",
     "source_name": "Gemini 3.5 Flash",
     "source_model_id": "gemini-3.5-flash",
     "source_model_url": "https://llm-stats.com/models/gemini-3.5-flash",
@@ -1738,19 +1766,5 @@
         "similarity": 0.8649
       }
     ]
-  },
-  {
-    "source": "llmstats",
-    "source_name": "Gemini 4 Hydrogen",
-    "source_model_id": "gemini-4-hydrogen",
-    "source_model_url": "https://llm-stats.com/models/gemini-4-hydrogen",
-    "provider": "Google",
-    "candidate_family_id": "google/gemini-4-hydrogen",
-    "candidate_family_name": "Gemini 4 Hydrogen",
-    "match_status": "matched_family",
-    "match_confidence": 0.95,
-    "match_method": "exact_provider_family_version",
-    "review_reason": null,
-    "competing_candidates": []
   }
 ]
