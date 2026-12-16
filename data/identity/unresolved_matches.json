@@ -121,6 +121,31 @@
   },
   {
     "source": "llmstats",
+    "source_name": "DeepSeek-V4.1-Flash-1017",
+    "source_model_id": "deepseek-v4.1-flash-1017",
+    "source_model_url": "https://llm-stats.com/models/deepseek-v4.1-flash-1017",
+    "provider": "DeepSeek",
+    "candidate_family_id": "deepseek/deepseek-v4-1-flash-1214",
+    "candidate_family_name": "DeepSeek V4.1 Flash 1214",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "deepseek/deepseek-v4-1-flash-1214",
+        "family_name": "DeepSeek V4.1 Flash 1214",
+        "similarity": 0.9167
+      },
+      {
+        "family_id": "deepseek/deepseek-v4-flash-vision",
+        "family_name": "DeepSeek V4 Flash Vision",
+        "similarity": 0.75
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
     "source_name": "Qwen3.8 Max",
     "source_model_id": "qwen3.8-max",
     "source_model_url": "https://llm-stats.com/models/qwen3.8-max",
@@ -145,16 +170,16 @@
     "source_model_id": "deepseek-v4.1-flash",
     "source_model_url": "https://llm-stats.com/models/deepseek-v4.1-flash",
     "provider": "DeepSeek",
-    "candidate_family_id": "deepseek/deepseek-v4-1-flash-1017",
-    "candidate_family_name": "DeepSeek V4.1 Flash 1017",
+    "candidate_family_id": "deepseek/deepseek-v4-1-flash-1214",
+    "candidate_family_name": "DeepSeek V4.1 Flash 1214",
     "match_status": "identity_unresolved",
     "match_confidence": 0.8,
     "match_method": "fuzzy_review_candidate",
     "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
     "competing_candidates": [
       {
-        "family_id": "deepseek/deepseek-v4-1-flash-1017",
-        "family_name": "DeepSeek V4.1 Flash 1017",
+        "family_id": "deepseek/deepseek-v4-1-flash-1214",
+        "family_name": "DeepSeek V4.1 Flash 1214",
         "similarity": 0.8837
       },
       {
@@ -223,8 +248,8 @@
         "similarity": 0.8293
       },
       {
-        "family_id": "deepseek/deepseek-v4-1-flash-1017",
-        "family_name": "DeepSeek V4.1 Flash 1017",
+        "family_id": "deepseek/deepseek-v4-1-flash-1214",
+        "family_name": "DeepSeek V4.1 Flash 1214",
         "similarity": 0.8293
       }
     ]
