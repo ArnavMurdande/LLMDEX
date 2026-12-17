@@ -1,21 +1,24 @@
 {
-  "generated_at": "2026-12-16T20:01:09.511965+00:00",
+  "generated_at": "2026-12-17T16:50:58.844443+00:00",
   "methodology_version": "LLMStats source-native current",
-  "source_updated_at": "2026-12-16T20:01:36.549952+00:00",
+  "source_updated_at": "2026-12-17T16:51:58.175636+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 109,
+    "rows_scraped": 99,
     "expected_range": [
       20,
       250
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 27.033,
-    "timestamp": "2026-12-16T20:01:36.549952+00:00",
+    "duration_seconds": 59.325,
+    "timestamp": "2026-12-17T16:51:58.175636+00:00",
     "parse_warning_count": 0,
-    "warnings": [],
-    "last_successful_update": "2026-12-16T20:01:36.549952+00:00",
+    "warnings": [
+      "math rendered table unavailable: TimeoutException",
+      "Live extraction for math had insufficient benchmark data; preserving last-known-good math contract."
+    ],
+    "last_successful_update": "2026-12-17T16:51:58.175636+00:00",
     "schema_changes": []
   },
   "categories": {
@@ -45,7 +48,7 @@
           "version": null,
           "source_name": "LiveCodeBench",
           "source_url": "https://llm-stats.com/benchmarks/livecodebench",
-          "source_population": 76
+          "source_population": 77
         },
         {
           "benchmark_id": "llmstats__humaneval",
@@ -56,20 +59,20 @@
           "source_population": 66
         },
         {
+          "benchmark_id": "llmstats__deepswe-1-1",
+          "canonical_name": "DeepSWE 1.1",
+          "version": null,
+          "source_name": "DeepSWE 1.1",
+          "source_url": "https://llm-stats.com/benchmarks/deepswe-1.1",
+          "source_population": 65
+        },
+        {
           "benchmark_id": "llmstats__swe-bench-pro",
           "canonical_name": "SWE-Bench Pro",
           "version": null,
           "source_name": "SWE-Bench Pro",
           "source_url": "https://llm-stats.com/benchmarks/swe-bench-pro",
           "source_population": 65
-        },
-        {
-          "benchmark_id": "llmstats__deepswe-1-1",
-          "canonical_name": "DeepSWE 1.1",
-          "version": null,
-          "source_name": "DeepSWE 1.1",
-          "source_url": "https://llm-stats.com/benchmarks/deepswe-1.1",
-          "source_population": 64
         },
         {
           "benchmark_id": "llmstats__terminal-bench-2-1",
@@ -507,7 +510,7 @@
           "version": null,
           "source_name": "LongBench v2",
           "source_url": "https://llm-stats.com/benchmarks/longbench-v2",
-          "source_population": 20
+          "source_population": 21
         },
         {
           "benchmark_id": "llmstats__mrcr-v2-8-needle",

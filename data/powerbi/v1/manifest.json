@@ -1,31 +1,31 @@
 {
   "schema_version": "powerbi-v2-wide",
   "source_snapshot_dates": {
-    "artificial_analysis": "2026-12-16",
-    "llmstats": "2026-12-16"
+    "artificial_analysis": "2026-12-17",
+    "llmstats": "2026-12-17"
   },
   "earliest_catalog_event_date": "2026-03-16",
   "earliest_observed_snapshot_date": "2026-07-23",
-  "latest_observed_snapshot_date": "2026-12-16",
+  "latest_observed_snapshot_date": "2026-12-17",
   "catalog_event_row_count": 124,
-  "observed_snapshot_row_count": 38140,
+  "observed_snapshot_row_count": 38430,
   "historical_coverage_limitations": "Pre-LLMDEX historical rows represent repository-supported catalogue or release events and must not be interpreted as daily historical benchmark measurements.",
   "row_counts": {
     "artificial_analysis_benchmarks": 210,
-    "llmstats_benchmarks": 317,
+    "llmstats_benchmarks": 307,
     "combined_latest": 1,
-    "model_family_history": 38264,
-    "provider_metadata": 34,
-    "data_dictionary": 205
+    "model_family_history": 38554,
+    "provider_metadata": 33,
+    "data_dictionary": 203
   },
   "column_counts": {
     "artificial_analysis_benchmarks": 74,
-    "llmstats_benchmarks": 74,
+    "llmstats_benchmarks": 72,
     "model_family_history": 36,
     "provider_metadata": 21
   },
-  "providers_discovered": 34,
-  "providers_fully_enriched": 25,
+  "providers_discovered": 33,
+  "providers_fully_enriched": 24,
   "providers_requiring_metadata": 9,
   "unresolved_provider_ids": [
     "hy4",
@@ -38,14 +38,14 @@
     "reflection",
     "stepfun"
   ],
-  "number_of_benchmark_columns": 57,
-  "llmstats_general_row_count": 109,
-  "llmstats_general_missing_score_count": 79,
-  "llmstats_general_missing_rank_count": 79,
+  "number_of_benchmark_columns": 55,
+  "llmstats_general_row_count": 99,
+  "llmstats_general_missing_score_count": 69,
+  "llmstats_general_missing_rank_count": 69,
   "llmstats_general_missing_provider_count": 0,
-  "llmstats_provider_populated_count": 317,
+  "llmstats_provider_populated_count": 307,
   "llmstats_provider_missing_count": 0,
-  "llmstats_availability_unknown_count": 257,
+  "llmstats_availability_unknown_count": 249,
   "malformed_name_count_detected": 0,
   "malformed_name_count_corrected": 0,
   "unresolved_malformed_name_count": 0,
@@ -62,17 +62,17 @@
   ],
   "corrected_open_weight_inconsistency_count": 151,
   "sha256_hashes": {
-    "artificial_analysis_benchmarks.csv": "1f8a77c7c9904085e71b3ec1fea6a834abdb94992a372d9bd8bb5f5035916287",
-    "llmstats_benchmarks.csv": "20de7a0f3a4bba480ed2335a329404935a94a293ac14a45a7f422fd9fc739bf5",
-    "combined_latest.json": "38a213a796dfa66c87e94d4ca083288871a6f2feefadccb95572f9b936e40b9c",
-    "model_family_history.csv": "b713fb2dbb3281a3086792a5b7db63fdcd8c4a6d0cea0fcd745117fc2fedd60a",
-    "provider_metadata.csv": "ef0d3c1d48fe102615b245ee8d35dbf15e1a0a2ef857d3149ce454240e79b483",
-    "provider_metadata_validation.json": "d9b89ce759a52b85902addd0c9673892fe2ae11ca9b24ef9e4cf8fd3ab76e161",
-    "data_dictionary.csv": "b662a533a30555449677ea04e45bac5b9b37c18f23d59fdb5a9630100480e938"
+    "artificial_analysis_benchmarks.csv": "098c62bbfabb11feff51ad66a421257f4d8fb4426a03814e2857435ffa67240f",
+    "llmstats_benchmarks.csv": "91817505f4063a2ee9d272b035e4458d1e6a6d21e7444e65190bf4a18d1da58f",
+    "combined_latest.json": "986adab162c162f945081e796dfc7ded9909232988a30b756e051bf5eec7a586",
+    "model_family_history.csv": "727e207108fde7b417509c62dc8f9bfc3be2f2361ae06c6b0ffe751a9256d92a",
+    "provider_metadata.csv": "f3f0c42acf79d707c1d74571d829992c1af4a65305e10fd322b9ee881bc7a57d",
+    "provider_metadata_validation.json": "2209ee151a2e5d282334eaa0f2cd04ab84bd725445c03e266ec9f7805850cf30",
+    "data_dictionary.csv": "2f6a1ede04fb51d8df82ee051a69678ec84e89b3547dd91277b79d54b62a39a4"
   },
   "validation_status": "valid",
   "warnings": [
     "Provider metadata required: hy4, inception, inclusionai, institute-of-foundation-models, k2, liquid-ai, nous-research, reflection, stepfun"
   ],
-  "generated_from_commit": "77a382686800b1975324aeee2f1e29d86dfc2ad5"
+  "generated_from_commit": "604fac5303d447e9380f6687f9b72383ee6ac1c0"
 }

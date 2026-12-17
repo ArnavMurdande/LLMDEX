@@ -1,22 +1,25 @@
 {
-  "generated_at": "2026-12-16T20:01:09.511965+00:00",
+  "generated_at": "2026-12-17T16:50:58.844443+00:00",
   "methodology_version": "LLMStats source-native current",
   "source": "LLMStats",
-  "source_updated_at": "2026-12-16T20:01:36.549952+00:00",
+  "source_updated_at": "2026-12-17T16:51:58.175636+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 109,
+    "rows_scraped": 99,
     "expected_range": [
       20,
       250
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 27.033,
-    "timestamp": "2026-12-16T20:01:36.549952+00:00",
+    "duration_seconds": 59.325,
+    "timestamp": "2026-12-17T16:51:58.175636+00:00",
     "parse_warning_count": 0,
-    "warnings": [],
-    "last_successful_update": "2026-12-16T20:01:36.549952+00:00",
+    "warnings": [
+      "math rendered table unavailable: TimeoutException",
+      "Live extraction for math had insufficient benchmark data; preserving last-known-good math contract."
+    ],
+    "last_successful_update": "2026-12-17T16:51:58.175636+00:00",
     "schema_changes": []
   },
   "capability": "long_context",
@@ -35,7 +38,7 @@
       "version": null,
       "source_name": "LongBench v2",
       "source_url": "https://llm-stats.com/benchmarks/longbench-v2",
-      "source_population": 20
+      "source_population": 21
     },
     {
       "benchmark_id": "llmstats__mrcr-v2-8-needle",
@@ -222,7 +225,7 @@
     },
     {
       "category_rank": 4.0,
-      "category_score": 29.4,
+      "category_score": 29.5,
       "source_name": "Beam 1.0",
       "provider": "Reflection",
       "source_model_id": "beam-1.0-501b-a23b",
@@ -271,7 +274,7 @@
           "source_column_indices": {
             "long_context": 8
           },
-          "source_population": 20
+          "source_population": 21
         }
       },
       "source_updated_at": null
@@ -483,7 +486,7 @@
           "source_column_indices": {
             "long_context": 8
           },
-          "source_population": 20
+          "source_population": 21
         },
         "llmstats__mrcr-v2-8-needle": {
           "benchmark_id": "llmstats__mrcr-v2-8-needle",
@@ -811,7 +814,7 @@
           "source_column_indices": {
             "long_context": 8
           },
-          "source_population": 20
+          "source_population": 21
         },
         "llmstats__mrcr-v2-8-needle": {
           "benchmark_id": "llmstats__mrcr-v2-8-needle",
@@ -884,7 +887,7 @@
           "source_column_indices": {
             "long_context": 8
           },
-          "source_population": 20
+          "source_population": 21
         }
       },
       "source_updated_at": null
@@ -969,7 +972,7 @@
     },
     {
       "category_rank": 21.0,
-      "category_score": 22.9,
+      "category_score": 23.0,
       "source_name": "Kimi K2.5",
       "provider": "Moonshot AI",
       "source_model_id": "kimi-k2.5",
@@ -1018,7 +1021,7 @@
           "source_column_indices": {
             "long_context": 8
           },
-          "source_population": 20
+          "source_population": 21
         },
         "llmstats__lvbench": {
           "benchmark_id": "llmstats__lvbench",
@@ -1091,7 +1094,7 @@
           "source_column_indices": {
             "long_context": 8
           },
-          "source_population": 20
+          "source_population": 21
         }
       },
       "source_updated_at": null
@@ -1176,7 +1179,7 @@
     },
     {
       "category_rank": 25.0,
-      "category_score": 21.7,
+      "category_score": 21.8,
       "source_name": "MiniMax M1 40K",
       "provider": "MiniMax",
       "source_model_id": "minimax-m1-40k",
@@ -1208,7 +1211,7 @@
           "source_column_indices": {
             "long_context": 8
           },
-          "source_population": 20
+          "source_population": 21
         }
       },
       "source_updated_at": null
@@ -1264,7 +1267,7 @@
           "source_column_indices": {
             "long_context": 8
           },
-          "source_population": 20
+          "source_population": 21
         },
         "llmstats__lvbench": {
           "benchmark_id": "llmstats__lvbench",
@@ -1376,7 +1379,7 @@
           "source_column_indices": {
             "long_context": 8
           },
-          "source_population": 20
+          "source_population": 21
         },
         "llmstats__lvbench": {
           "benchmark_id": "llmstats__lvbench",

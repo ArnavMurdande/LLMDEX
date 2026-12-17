@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:01:09.511965+00:00",
+  "generated_at": "2026-12-17T16:50:58.844443+00:00",
   "methodology_version": "LLMDEX General Consensus v1",
   "status": "healthy",
   "sources": {
@@ -15,43 +15,46 @@
       "warnings": [
         "Health synthesized from the current validated publication."
       ],
-      "last_successful_update": "2026-12-16T20:01:09.511965+00:00",
+      "last_successful_update": "2026-12-17T16:50:58.844443+00:00",
       "schema_changes": [],
       "error_message": null,
-      "timestamp": "2026-12-16T20:01:09.511965+00:00",
+      "timestamp": "2026-12-17T16:50:58.844443+00:00",
       "snapshot_age_hours": 0.0
     },
     "llmstats": {
       "source": "LLMStats",
-      "rows_scraped": 109,
+      "rows_scraped": 99,
       "expected_range": [
         20,
         250
       ],
       "status": "healthy",
       "error_message": null,
-      "duration_seconds": 27.033,
-      "timestamp": "2026-12-16T20:01:36.549952+00:00",
+      "duration_seconds": 59.325,
+      "timestamp": "2026-12-17T16:51:58.175636+00:00",
       "parse_warning_count": 0,
-      "warnings": [],
-      "last_successful_update": "2026-12-16T20:01:36.549952+00:00",
+      "warnings": [
+        "math rendered table unavailable: TimeoutException",
+        "Live extraction for math had insufficient benchmark data; preserving last-known-good math contract."
+      ],
+      "last_successful_update": "2026-12-17T16:51:58.175636+00:00",
       "schema_changes": [],
       "snapshot_age_hours": 0.0
     }
   },
   "counts": {
     "matched_families": 7,
-    "aa_only_families": 186,
-    "llmstats_only_families": 61,
-    "identity_review_count": 45,
-    "ambiguous_match_count": 3,
+    "aa_only_families": 187,
+    "llmstats_only_families": 55,
+    "identity_review_count": 41,
+    "ambiguous_match_count": 2,
     "consensus_scored_families": 7
   },
   "missing_benchmark_counts": {
-    "aa_intelligence": 220,
-    "llmstats_general": 270,
-    "aa_official_coding_index": 222,
-    "llmstats_coding": 267
+    "aa_intelligence": 211,
+    "llmstats_general": 261,
+    "aa_official_coding_index": 213,
+    "llmstats_coding": 258
   },
   "warnings": []
 }
