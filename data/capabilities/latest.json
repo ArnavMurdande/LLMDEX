@@ -1,24 +1,21 @@
 {
-  "generated_at": "2026-12-17T16:50:58.844443+00:00",
+  "generated_at": "2026-12-18T16:28:09.655080+00:00",
   "methodology_version": "LLMStats source-native current",
-  "source_updated_at": "2026-12-17T16:51:58.175636+00:00",
+  "source_updated_at": "2026-12-18T16:28:35.401836+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 99,
+    "rows_scraped": 107,
     "expected_range": [
       20,
       250
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 59.325,
-    "timestamp": "2026-12-17T16:51:58.175636+00:00",
+    "duration_seconds": 25.741,
+    "timestamp": "2026-12-18T16:28:35.401836+00:00",
     "parse_warning_count": 0,
-    "warnings": [
-      "math rendered table unavailable: TimeoutException",
-      "Live extraction for math had insufficient benchmark data; preserving last-known-good math contract."
-    ],
-    "last_successful_update": "2026-12-17T16:51:58.175636+00:00",
+    "warnings": [],
+    "last_successful_update": "2026-12-18T16:28:35.401836+00:00",
     "schema_changes": []
   },
   "categories": {
@@ -182,7 +179,7 @@
           "version": null,
           "source_name": "MMLU-Pro",
           "source_url": "https://llm-stats.com/benchmarks/mmlu-pro",
-          "source_population": 143
+          "source_population": 144
         },
         {
           "benchmark_id": "llmstats__aime-2024",
@@ -209,20 +206,20 @@
           "source_population": 40
         },
         {
+          "benchmark_id": "llmstats__mmlu",
+          "canonical_name": "MMLU",
+          "version": null,
+          "source_name": "MMLU",
+          "source_url": "https://llm-stats.com/benchmarks/mmlu",
+          "source_population": 106
+        },
+        {
           "benchmark_id": "llmstats_math",
           "canonical_name": "LLMStats Math Index",
           "version": "current",
           "source_name": "MATH",
           "source_url": "https://llm-stats.com/benchmarks/math",
           "source_population": 71
-        },
-        {
-          "benchmark_id": "llmstats__mmlu",
-          "canonical_name": "MMLU",
-          "version": null,
-          "source_name": "MMLU",
-          "source_url": "https://llm-stats.com/benchmarks/mmlu",
-          "source_population": 105
         },
         {
           "benchmark_id": "llmstats__math-500",

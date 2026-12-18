@@ -1185,7 +1185,7 @@
     "version": null,
     "source_aliases": {
       "artificial_analysis": [
-        "Gemini 4 Argon High"
+        "Gemini 4 Argon Medium"
       ],
       "llmstats": [
         "Gemini 4 Argon"
@@ -1198,11 +1198,11 @@
       ]
     },
     "variants": {
-      "google/gemini-4-argon:high": {
-        "variant_id": "google/gemini-4-argon:high",
-        "deployment_profile_id": "google/gemini-4-argon:high:deployment",
-        "source_name": "Gemini 4 Argon High",
-        "reasoning_effort": "high",
+      "google/gemini-4-argon:medium": {
+        "variant_id": "google/gemini-4-argon:medium",
+        "deployment_profile_id": "google/gemini-4-argon:medium:deployment",
+        "source_name": "Gemini 4 Argon Medium",
+        "reasoning_effort": "medium",
         "deployment_profile": [],
         "fallback_enabled": false,
         "parameter_count": null
@@ -1331,14 +1331,14 @@
       }
     }
   },
-  "google/gemma-4-12b-reasoning": {
-    "family_id": "google/gemma-4-12b-reasoning",
-    "canonical_family_name": "Gemma 4 12B Reasoning",
+  "google/gemma-4-12b": {
+    "family_id": "google/gemma-4-12b",
+    "canonical_family_name": "Gemma 4 12B",
     "provider": "Google",
     "version": null,
     "source_aliases": {
       "artificial_analysis": [
-        "Gemma 4 12B Reasoning"
+        "Gemma 4 12B Non-reasoning"
       ],
       "llmstats": []
     },
@@ -1349,13 +1349,13 @@
       ]
     },
     "variants": {
-      "google/gemma-4-12b-reasoning:reasoning": {
-        "variant_id": "google/gemma-4-12b-reasoning:reasoning",
-        "deployment_profile_id": "google/gemma-4-12b-reasoning:reasoning:deployment",
-        "source_name": "Gemma 4 12B Reasoning",
+      "google/gemma-4-12b:non-reasoning": {
+        "variant_id": "google/gemma-4-12b:non-reasoning",
+        "deployment_profile_id": "google/gemma-4-12b:non-reasoning:deployment",
+        "source_name": "Gemma 4 12B Non-reasoning",
         "reasoning_effort": null,
         "deployment_profile": [
-          "reasoning"
+          "non-reasoning"
         ],
         "fallback_enabled": false,
         "parameter_count": {
@@ -1464,14 +1464,14 @@
       }
     }
   },
-  "google/gemma-4-e4b-reasoning": {
-    "family_id": "google/gemma-4-e4b-reasoning",
-    "canonical_family_name": "Gemma 4 E4B Reasoning",
+  "google/gemma-4-e4b": {
+    "family_id": "google/gemma-4-e4b",
+    "canonical_family_name": "Gemma 4 E4B",
     "provider": "Google",
     "version": null,
     "source_aliases": {
       "artificial_analysis": [
-        "Gemma 4 E4B Reasoning"
+        "Gemma 4 E4B Non-reasoning"
       ],
       "llmstats": []
     },
@@ -1482,13 +1482,13 @@
       ]
     },
     "variants": {
-      "google/gemma-4-e4b-reasoning:reasoning": {
-        "variant_id": "google/gemma-4-e4b-reasoning:reasoning",
-        "deployment_profile_id": "google/gemma-4-e4b-reasoning:reasoning:deployment",
-        "source_name": "Gemma 4 E4B Reasoning",
+      "google/gemma-4-e4b:non-reasoning": {
+        "variant_id": "google/gemma-4-e4b:non-reasoning",
+        "deployment_profile_id": "google/gemma-4-e4b:non-reasoning:deployment",
+        "source_name": "Gemma 4 E4B Non-reasoning",
         "reasoning_effort": null,
         "deployment_profile": [
-          "reasoning"
+          "non-reasoning"
         ],
         "fallback_enabled": false,
         "parameter_count": null
@@ -1998,6 +1998,64 @@
       }
     }
   },
+  "mistral-ai/mistral-5-flash": {
+    "family_id": "mistral-ai/mistral-5-flash",
+    "canonical_family_name": "Mistral 5 Flash",
+    "provider": "Mistral AI",
+    "version": null,
+    "source_aliases": {
+      "artificial_analysis": [
+        "Mistral 5 Flash Max"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/mistral-5-0-flash"
+      ]
+    },
+    "variants": {
+      "mistral-ai/mistral-5-flash:max": {
+        "variant_id": "mistral-ai/mistral-5-flash:max",
+        "deployment_profile_id": "mistral-ai/mistral-5-flash:max:deployment",
+        "source_name": "Mistral 5 Flash Max",
+        "reasoning_effort": "max",
+        "deployment_profile": [],
+        "fallback_enabled": false,
+        "parameter_count": null
+      }
+    }
+  },
+  "mistral-ai/mistral-5-nano": {
+    "family_id": "mistral-ai/mistral-5-nano",
+    "canonical_family_name": "Mistral 5 Nano",
+    "provider": "Mistral AI",
+    "version": null,
+    "source_aliases": {
+      "artificial_analysis": [
+        "Mistral 5 Nano Max"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/mistral-5-0-nano"
+      ]
+    },
+    "variants": {
+      "mistral-ai/mistral-5-nano:max": {
+        "variant_id": "mistral-ai/mistral-5-nano:max",
+        "deployment_profile_id": "mistral-ai/mistral-5-nano:max:deployment",
+        "source_name": "Mistral 5 Nano Max",
+        "reasoning_effort": "max",
+        "deployment_profile": [],
+        "fallback_enabled": false,
+        "parameter_count": null
+      }
+    }
+  },
   "mistral-ai/mistral-large-4": {
     "family_id": "mistral-ai/mistral-large-4",
     "canonical_family_name": "Mistral Large 4",
@@ -2058,14 +2116,14 @@
       }
     }
   },
-  "mistral-ai/mistral-small-4-reasoning": {
-    "family_id": "mistral-ai/mistral-small-4-reasoning",
-    "canonical_family_name": "Mistral Small 4 Reasoning",
+  "mistral-ai/mistral-small-4": {
+    "family_id": "mistral-ai/mistral-small-4",
+    "canonical_family_name": "Mistral Small 4",
     "provider": "Mistral AI",
     "version": null,
     "source_aliases": {
       "artificial_analysis": [
-        "Mistral Small 4 Reasoning"
+        "Mistral Small 4 Non-reasoning"
       ],
       "llmstats": []
     },
@@ -2076,13 +2134,13 @@
       ]
     },
     "variants": {
-      "mistral-ai/mistral-small-4-reasoning:reasoning": {
-        "variant_id": "mistral-ai/mistral-small-4-reasoning:reasoning",
-        "deployment_profile_id": "mistral-ai/mistral-small-4-reasoning:reasoning:deployment",
-        "source_name": "Mistral Small 4 Reasoning",
+      "mistral-ai/mistral-small-4:non-reasoning": {
+        "variant_id": "mistral-ai/mistral-small-4:non-reasoning",
+        "deployment_profile_id": "mistral-ai/mistral-small-4:non-reasoning:deployment",
+        "source_name": "Mistral Small 4 Non-reasoning",
         "reasoning_effort": null,
         "deployment_profile": [
-          "reasoning"
+          "non-reasoning"
         ],
         "fallback_enabled": false,
         "parameter_count": null
@@ -2428,7 +2486,7 @@
     "version": null,
     "source_aliases": {
       "artificial_analysis": [
-        "gpt-oss-120b High"
+        "gpt-oss-120b Low"
       ],
       "llmstats": []
     },
@@ -2439,11 +2497,11 @@
       ]
     },
     "variants": {
-      "openai/gpt-oss-120b:high": {
-        "variant_id": "openai/gpt-oss-120b:high",
-        "deployment_profile_id": "openai/gpt-oss-120b:high:deployment",
-        "source_name": "gpt-oss-120b High",
-        "reasoning_effort": "high",
+      "openai/gpt-oss-120b:low": {
+        "variant_id": "openai/gpt-oss-120b:low",
+        "deployment_profile_id": "openai/gpt-oss-120b:low:deployment",
+        "source_name": "gpt-oss-120b Low",
+        "reasoning_effort": "low",
         "deployment_profile": [],
         "fallback_enabled": false,
         "parameter_count": {
@@ -3459,6 +3517,35 @@
         "variant_id": "unknown/inkling-2-small:default",
         "deployment_profile_id": "unknown/inkling-2-small:default:deployment",
         "source_name": "Inkling 2 Small",
+        "reasoning_effort": null,
+        "deployment_profile": [],
+        "fallback_enabled": false,
+        "parameter_count": null
+      }
+    }
+  },
+  "unknown/inkling-interaction": {
+    "family_id": "unknown/inkling-interaction",
+    "canonical_family_name": "Inkling Interaction",
+    "provider": null,
+    "version": null,
+    "source_aliases": {
+      "artificial_analysis": [
+        "Inkling Interaction"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/inkling-interaction"
+      ]
+    },
+    "variants": {
+      "unknown/inkling-interaction:default": {
+        "variant_id": "unknown/inkling-interaction:default",
+        "deployment_profile_id": "unknown/inkling-interaction:default:deployment",
+        "source_name": "Inkling Interaction",
         "reasoning_effort": null,
         "deployment_profile": [],
         "fallback_enabled": false,

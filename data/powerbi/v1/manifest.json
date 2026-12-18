@@ -1,26 +1,26 @@
 {
   "schema_version": "powerbi-v2-wide",
   "source_snapshot_dates": {
-    "artificial_analysis": "2026-12-17",
-    "llmstats": "2026-12-17"
+    "artificial_analysis": "2026-12-18",
+    "llmstats": "2026-12-18"
   },
   "earliest_catalog_event_date": "2026-03-16",
   "earliest_observed_snapshot_date": "2026-07-23",
-  "latest_observed_snapshot_date": "2026-12-17",
-  "catalog_event_row_count": 124,
-  "observed_snapshot_row_count": 38430,
+  "latest_observed_snapshot_date": "2026-12-18",
+  "catalog_event_row_count": 125,
+  "observed_snapshot_row_count": 38731,
   "historical_coverage_limitations": "Pre-LLMDEX historical rows represent repository-supported catalogue or release events and must not be interpreted as daily historical benchmark measurements.",
   "row_counts": {
-    "artificial_analysis_benchmarks": 210,
-    "llmstats_benchmarks": 307,
+    "artificial_analysis_benchmarks": 213,
+    "llmstats_benchmarks": 315,
     "combined_latest": 1,
-    "model_family_history": 38554,
+    "model_family_history": 38856,
     "provider_metadata": 33,
-    "data_dictionary": 203
+    "data_dictionary": 205
   },
   "column_counts": {
     "artificial_analysis_benchmarks": 74,
-    "llmstats_benchmarks": 72,
+    "llmstats_benchmarks": 74,
     "model_family_history": 36,
     "provider_metadata": 21
   },
@@ -38,18 +38,18 @@
     "reflection",
     "stepfun"
   ],
-  "number_of_benchmark_columns": 55,
-  "llmstats_general_row_count": 99,
-  "llmstats_general_missing_score_count": 69,
-  "llmstats_general_missing_rank_count": 69,
+  "number_of_benchmark_columns": 57,
+  "llmstats_general_row_count": 107,
+  "llmstats_general_missing_score_count": 77,
+  "llmstats_general_missing_rank_count": 77,
   "llmstats_general_missing_provider_count": 0,
-  "llmstats_provider_populated_count": 307,
+  "llmstats_provider_populated_count": 315,
   "llmstats_provider_missing_count": 0,
-  "llmstats_availability_unknown_count": 249,
+  "llmstats_availability_unknown_count": 257,
   "malformed_name_count_detected": 0,
   "malformed_name_count_corrected": 0,
   "unresolved_malformed_name_count": 0,
-  "consensus_family_count": 7,
+  "consensus_family_count": 6,
   "empty_reserved_columns": [
     "aa_aime25",
     "aa_livecodebench",
@@ -60,19 +60,19 @@
     "aa_cache_read_cost_usd_per_1m",
     "aa_cache_write_cost_usd_per_1m"
   ],
-  "corrected_open_weight_inconsistency_count": 151,
+  "corrected_open_weight_inconsistency_count": 153,
   "sha256_hashes": {
-    "artificial_analysis_benchmarks.csv": "098c62bbfabb11feff51ad66a421257f4d8fb4426a03814e2857435ffa67240f",
-    "llmstats_benchmarks.csv": "91817505f4063a2ee9d272b035e4458d1e6a6d21e7444e65190bf4a18d1da58f",
-    "combined_latest.json": "986adab162c162f945081e796dfc7ded9909232988a30b756e051bf5eec7a586",
-    "model_family_history.csv": "727e207108fde7b417509c62dc8f9bfc3be2f2361ae06c6b0ffe751a9256d92a",
-    "provider_metadata.csv": "f3f0c42acf79d707c1d74571d829992c1af4a65305e10fd322b9ee881bc7a57d",
-    "provider_metadata_validation.json": "2209ee151a2e5d282334eaa0f2cd04ab84bd725445c03e266ec9f7805850cf30",
-    "data_dictionary.csv": "2f6a1ede04fb51d8df82ee051a69678ec84e89b3547dd91277b79d54b62a39a4"
+    "artificial_analysis_benchmarks.csv": "36f576ce3d9e4b60e484a1de71eab436c88b91c03dac500fd9003f80c267b3a9",
+    "llmstats_benchmarks.csv": "c6e02a218926a0f20659571435d2f7723e914517bef2643783ab2a0b7afc09a1",
+    "combined_latest.json": "e1c2a83fd999aa8604854909a87b5726a256b45a01b9e9aa8a2810bb1e7d4239",
+    "model_family_history.csv": "f3f5517c87493e30fb1e5c80fb033b2438b7ed16b55b78e9883edca815617b57",
+    "provider_metadata.csv": "4ab022b382bc828361b4bb429747895cf536c9ccac8813649db1be9d95e6d445",
+    "provider_metadata_validation.json": "f61e3414f101db75249712eb85874bea028159793bdaca7b4ea59d2c56b5b8b5",
+    "data_dictionary.csv": "9ed0dcef4acced695cab29c6dbdb7ea7054bb6eb332f774404cb693b4e5bb762"
   },
   "validation_status": "valid",
   "warnings": [
     "Provider metadata required: hy4, inception, inclusionai, institute-of-foundation-models, k2, liquid-ai, nous-research, reflection, stepfun"
   ],
-  "generated_from_commit": "604fac5303d447e9380f6687f9b72383ee6ac1c0"
+  "generated_from_commit": "26179d55f7463ffd988bca9b3359fb5d74369857"
 }

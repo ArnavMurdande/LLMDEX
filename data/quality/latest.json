@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T16:50:58.844443+00:00",
+  "generated_at": "2026-12-18T16:28:09.655080+00:00",
   "methodology_version": "LLMDEX General Consensus v1",
   "status": "healthy",
   "sources": {
     "artificial_analysis": {
       "source": "Artificial Analysis",
       "status": "healthy",
-      "rows_scraped": 210,
+      "rows_scraped": 213,
       "expected_range": [
         150,
         500
@@ -15,46 +15,43 @@
       "warnings": [
         "Health synthesized from the current validated publication."
       ],
-      "last_successful_update": "2026-12-17T16:50:58.844443+00:00",
+      "last_successful_update": "2026-12-18T16:28:09.655080+00:00",
       "schema_changes": [],
       "error_message": null,
-      "timestamp": "2026-12-17T16:50:58.844443+00:00",
+      "timestamp": "2026-12-18T16:28:09.655080+00:00",
       "snapshot_age_hours": 0.0
     },
     "llmstats": {
       "source": "LLMStats",
-      "rows_scraped": 99,
+      "rows_scraped": 107,
       "expected_range": [
         20,
         250
       ],
       "status": "healthy",
       "error_message": null,
-      "duration_seconds": 59.325,
-      "timestamp": "2026-12-17T16:51:58.175636+00:00",
+      "duration_seconds": 25.741,
+      "timestamp": "2026-12-18T16:28:35.401836+00:00",
       "parse_warning_count": 0,
-      "warnings": [
-        "math rendered table unavailable: TimeoutException",
-        "Live extraction for math had insufficient benchmark data; preserving last-known-good math contract."
-      ],
-      "last_successful_update": "2026-12-17T16:51:58.175636+00:00",
+      "warnings": [],
+      "last_successful_update": "2026-12-18T16:28:35.401836+00:00",
       "schema_changes": [],
       "snapshot_age_hours": 0.0
     }
   },
   "counts": {
-    "matched_families": 7,
-    "aa_only_families": 187,
-    "llmstats_only_families": 55,
-    "identity_review_count": 41,
-    "ambiguous_match_count": 2,
-    "consensus_scored_families": 7
+    "matched_families": 6,
+    "aa_only_families": 190,
+    "llmstats_only_families": 60,
+    "identity_review_count": 45,
+    "ambiguous_match_count": 3,
+    "consensus_scored_families": 6
   },
   "missing_benchmark_counts": {
-    "aa_intelligence": 211,
-    "llmstats_general": 261,
-    "aa_official_coding_index": 213,
-    "llmstats_coding": 258
+    "aa_intelligence": 263,
+    "llmstats_general": 272,
+    "aa_official_coding_index": 227,
+    "llmstats_coding": 269
   },
   "warnings": []
 }
