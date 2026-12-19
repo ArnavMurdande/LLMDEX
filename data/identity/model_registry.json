@@ -1302,6 +1302,35 @@
       }
     }
   },
+  "google/gemini-helium": {
+    "family_id": "google/gemini-helium",
+    "canonical_family_name": "Gemini Helium",
+    "provider": "Google",
+    "version": null,
+    "source_aliases": {
+      "artificial_analysis": [
+        "Gemini Helium Xhigh"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/gemini-helium"
+      ]
+    },
+    "variants": {
+      "google/gemini-helium:xhigh": {
+        "variant_id": "google/gemini-helium:xhigh",
+        "deployment_profile_id": "google/gemini-helium:xhigh:deployment",
+        "source_name": "Gemini Helium Xhigh",
+        "reasoning_effort": "xhigh",
+        "deployment_profile": [],
+        "fallback_enabled": false,
+        "parameter_count": null
+      }
+    }
+  },
   "google/gemma-3-270m": {
     "family_id": "google/gemma-3-270m",
     "canonical_family_name": "Gemma 3 270M",
@@ -5125,29 +5154,29 @@
       }
     }
   },
-  "unknown/muse-glimmer": {
-    "family_id": "unknown/muse-glimmer",
-    "canonical_family_name": "Muse Glimmer",
+  "unknown/muse-glimmer-1-5": {
+    "family_id": "unknown/muse-glimmer-1-5",
+    "canonical_family_name": "Muse Glimmer 1.5",
     "provider": null,
-    "version": null,
+    "version": "1.5",
     "source_aliases": {
       "artificial_analysis": [
-        "Muse Glimmer High"
+        "Muse Glimmer 1.5 Xhigh"
       ],
       "llmstats": []
     },
     "source_ids": {},
     "source_urls": {
       "artificial_analysis": [
-        "https://artificialanalysis.ai/models/muse-glimmer"
+        "https://artificialanalysis.ai/models/muse-glimmer-1-5"
       ]
     },
     "variants": {
-      "unknown/muse-glimmer:high": {
-        "variant_id": "unknown/muse-glimmer:high",
-        "deployment_profile_id": "unknown/muse-glimmer:high:deployment",
-        "source_name": "Muse Glimmer High",
-        "reasoning_effort": "high",
+      "unknown/muse-glimmer-1-5:xhigh": {
+        "variant_id": "unknown/muse-glimmer-1-5:xhigh",
+        "deployment_profile_id": "unknown/muse-glimmer-1-5:xhigh:deployment",
+        "source_name": "Muse Glimmer 1.5 Xhigh",
+        "reasoning_effort": "xhigh",
         "deployment_profile": [],
         "fallback_enabled": false,
         "parameter_count": null
