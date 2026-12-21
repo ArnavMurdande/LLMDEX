@@ -826,7 +826,9 @@
       "artificial_analysis": [
         "Claude Haiku 5.5 Max"
       ],
-      "llmstats": []
+      "llmstats": [
+        "Claude Haiku 5.5"
+      ]
     },
     "source_ids": {},
     "source_urls": {
@@ -877,6 +879,37 @@
       }
     }
   },
+  "anthropic/claude-opus-5-6-max-default-fallback": {
+    "family_id": "anthropic/claude-opus-5-6-max-default-fallback",
+    "canonical_family_name": "Claude Opus 5.6 Max, Default Fallback",
+    "provider": "Anthropic",
+    "version": "5.6",
+    "source_aliases": {
+      "artificial_analysis": [
+        "Claude Opus 5.6 Max, Default Fallback"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/claude-opus-5-6"
+      ]
+    },
+    "variants": {
+      "anthropic/claude-opus-5-6-max-default-fallback:max-fallback": {
+        "variant_id": "anthropic/claude-opus-5-6-max-default-fallback:max-fallback",
+        "deployment_profile_id": "anthropic/claude-opus-5-6-max-default-fallback:max-fallback:deployment",
+        "source_name": "Claude Opus 5.6 Max, Default Fallback",
+        "reasoning_effort": "max",
+        "deployment_profile": [
+          "fallback"
+        ],
+        "fallback_enabled": true,
+        "parameter_count": null
+      }
+    }
+  },
   "anthropic/claude-sonnet-5-5-max-default-fallback": {
     "family_id": "anthropic/claude-sonnet-5-5-max-default-fallback",
     "canonical_family_name": "Claude Sonnet 5.5 Max, Default Fallback",
@@ -899,6 +932,37 @@
         "variant_id": "anthropic/claude-sonnet-5-5-max-default-fallback:max-fallback",
         "deployment_profile_id": "anthropic/claude-sonnet-5-5-max-default-fallback:max-fallback:deployment",
         "source_name": "Claude Sonnet 5.5 Max, Default Fallback",
+        "reasoning_effort": "max",
+        "deployment_profile": [
+          "fallback"
+        ],
+        "fallback_enabled": true,
+        "parameter_count": null
+      }
+    }
+  },
+  "anthropic/claude-sonnet-5-6-max-default-fallback": {
+    "family_id": "anthropic/claude-sonnet-5-6-max-default-fallback",
+    "canonical_family_name": "Claude Sonnet 5.6 Max, Default Fallback",
+    "provider": "Anthropic",
+    "version": "5.6",
+    "source_aliases": {
+      "artificial_analysis": [
+        "Claude Sonnet 5.6 Max, Default Fallback"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+      ]
+    },
+    "variants": {
+      "anthropic/claude-sonnet-5-6-max-default-fallback:max-fallback": {
+        "variant_id": "anthropic/claude-sonnet-5-6-max-default-fallback:max-fallback",
+        "deployment_profile_id": "anthropic/claude-sonnet-5-6-max-default-fallback:max-fallback:deployment",
+        "source_name": "Claude Sonnet 5.6 Max, Default Fallback",
         "reasoning_effort": "max",
         "deployment_profile": [
           "fallback"
@@ -6268,6 +6332,35 @@
           "total_billions": 10.0,
           "active_billions": null
         }
+      }
+    }
+  },
+  "unknown/subq-savant-1-5": {
+    "family_id": "unknown/subq-savant-1-5",
+    "canonical_family_name": "SubQ Savant 1.5",
+    "provider": null,
+    "version": "1.5",
+    "source_aliases": {
+      "artificial_analysis": [
+        "SubQ Savant 1.5"
+      ],
+      "llmstats": []
+    },
+    "source_ids": {},
+    "source_urls": {
+      "artificial_analysis": [
+        "https://artificialanalysis.ai/models/subq-savant-1-5"
+      ]
+    },
+    "variants": {
+      "unknown/subq-savant-1-5:default": {
+        "variant_id": "unknown/subq-savant-1-5:default",
+        "deployment_profile_id": "unknown/subq-savant-1-5:default:deployment",
+        "source_name": "SubQ Savant 1.5",
+        "reasoning_effort": null,
+        "deployment_profile": [],
+        "fallback_enabled": false,
+        "parameter_count": null
       }
     }
   },

@@ -1,6 +1,37 @@
 [
   {
-    "community_sentiment": 0.287,
+    "community_sentiment": 0.5,
+    "mention_count": 10,
+    "controversy_index": 0.0,
+    "sentiment_trend": "positive",
+    "confidence_score": 0.03,
+    "sentiment_method": "gemini",
+    "valid_posts": 1,
+    "strong_praise_count": 0,
+    "strong_criticism_count": 0,
+    "model_name": "Claude Opus 5.6",
+    "scraped_at": "2026-12-21T19:57:41.544931+00:00",
+    "_experimental": true,
+    "source_counts": {
+      "HackerNews": 10
+    },
+    "community_examples": [
+      {
+        "source": "Hacker News",
+        "text": "> Opus 5.6 has the strongest cyber capabilities of any model we have released. Sonnet 5.6\u2019s cyber capabilities are broadly comparable to Claude Mythos 5.2\u2019s Having used Mythos 5.2 red team extensively... Wow that's...",
+        "url": "https://news.ycombinator.com/item?id=50995764"
+      }
+    ],
+    "top_quotes": [
+      {
+        "source": "Hacker News",
+        "text": "> Opus 5.6 has the strongest cyber capabilities of any model we have released. Sonnet 5.6\u2019s cyber capabilities are broadly comparable to Claude Mythos 5.2\u2019s Having used Mythos 5.2 red team extensively... Wow that's...",
+        "url": "https://news.ycombinator.com/item?id=50995764"
+      }
+    ]
+  },
+  {
+    "community_sentiment": 0.3787,
     "mention_count": 21,
     "controversy_index": 0.1429,
     "sentiment_trend": "positive",
@@ -10,7 +41,7 @@
     "strong_praise_count": 0,
     "strong_criticism_count": 1,
     "model_name": "Claude Fable 5.2",
-    "scraped_at": "2026-12-20T15:49:22.339406+00:00",
+    "scraped_at": "2026-12-21T19:58:03.137526+00:00",
     "_experimental": true,
     "source_counts": {
       "HackerNews": 21
@@ -51,20 +82,20 @@
     ]
   },
   {
-    "community_sentiment": 0.6304,
-    "mention_count": 25,
-    "controversy_index": 0.5333,
+    "community_sentiment": 0.6357,
+    "mention_count": 21,
+    "controversy_index": 0.6364,
     "sentiment_trend": "positive",
-    "confidence_score": 0.5,
+    "confidence_score": 0.37,
     "sentiment_method": "gemini",
-    "valid_posts": 15,
-    "strong_praise_count": 7,
-    "strong_criticism_count": 1,
+    "valid_posts": 11,
+    "strong_praise_count": 5,
+    "strong_criticism_count": 2,
     "model_name": "GPT-6.3 Astra",
-    "scraped_at": "2026-12-20T15:49:26.645136+00:00",
+    "scraped_at": "2026-12-21T19:59:07.540614+00:00",
     "_experimental": true,
     "source_counts": {
-      "HackerNews": 25
+      "HackerNews": 21
     },
     "community_examples": [
       {
@@ -79,8 +110,8 @@
       },
       {
         "source": "Hacker News",
-        "text": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-        "url": "https://news.ycombinator.com/item?id=50859326"
+        "text": "GPT-6.3 Astra First model to get all of the hardest radiology images right",
+        "url": "https://news.ycombinator.com/item?id=50872622"
       }
     ],
     "top_quotes": [
@@ -96,83 +127,114 @@
       },
       {
         "source": "Hacker News",
-        "text": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-        "url": "https://news.ycombinator.com/item?id=50859326"
+        "text": "GPT-6.3 Astra First model to get all of the hardest radiology images right",
+        "url": "https://news.ycombinator.com/item?id=50872622"
       }
     ]
   },
   {
-    "community_sentiment": 0.375,
-    "mention_count": 16,
-    "controversy_index": 0.5,
+    "community_sentiment": 0.2,
+    "mention_count": 6,
+    "controversy_index": 0.0,
     "sentiment_trend": "positive",
-    "confidence_score": 0.13,
+    "confidence_score": 0.03,
     "sentiment_method": "gemini",
-    "valid_posts": 4,
-    "strong_praise_count": 2,
+    "valid_posts": 1,
+    "strong_praise_count": 0,
     "strong_criticism_count": 0,
-    "model_name": "Gemini 4 Neon",
-    "scraped_at": "2026-12-20T15:49:29.703892+00:00",
+    "model_name": "Claude Sonnet 5.6",
+    "scraped_at": "2026-12-21T19:59:36.581826+00:00",
     "_experimental": true,
     "source_counts": {
-      "HackerNews": 16
+      "HackerNews": 6
     },
     "community_examples": [
       {
         "source": "Hacker News",
-        "text": "If you haven't tried Gemini 4 Neon or Carbon, they're so smart. Neon is equivalent to Opus 5.5, but better in many ways and so much cheaper. Carbon is equivalentish to Fable 5.2, though Fable 5.2 is still better but...",
-        "url": "https://news.ycombinator.com/item?id=50870664"
-      },
-      {
-        "source": "Hacker News",
-        "text": "I had Gemini 4 Neon refuse to grab a JWT from a service, cause it's \"not a public API\". Had to first write a bad implementation myself, then ask to do a refactoring. It immediately made all the stuff I wanted it to do.",
-        "url": "https://news.ycombinator.com/item?id=50934161"
-      },
-      {
-        "source": "Hacker News",
-        "text": "\u2026t prices. Model Score Pass Cost Avg time Tokens/answer Gemini 4 Neon 99.9 100% $5.25 36.5s 4,008 GPT-6.2 Sol 98.5 97% $0.73 10.5s 592 DeepSeek V4.1 Flash 87.5 75% $0.64 33.3s 6,727 DeepSeek V4.1 Fl",
-        "url": "https://news.ycombinator.com/item?id=50898647"
+        "text": "> Opus 5.6 has the strongest cyber capabilities of any model we have released. Sonnet 5.6\u2019s cyber capabilities are broadly comparable to Claude Mythos 5.2\u2019s Having used Mythos 5.2 red team extensively... Wow that's...",
+        "url": "https://news.ycombinator.com/item?id=50995764"
       }
     ],
     "top_quotes": [
       {
         "source": "Hacker News",
-        "text": "If you haven't tried Gemini 4 Neon or Carbon, they're so smart. Neon is equivalent to Opus 5.5, but better in many ways and so much cheaper. Carbon is equivalentish to Fable 5.2, though Fable 5.2 is still better but...",
-        "url": "https://news.ycombinator.com/item?id=50870664"
-      },
-      {
-        "source": "Hacker News",
-        "text": "I had Gemini 4 Neon refuse to grab a JWT from a service, cause it's \"not a public API\". Had to first write a bad implementation myself, then ask to do a refactoring. It immediately made all the stuff I wanted it to do.",
-        "url": "https://news.ycombinator.com/item?id=50934161"
-      },
-      {
-        "source": "Hacker News",
-        "text": "\u2026t prices. Model Score Pass Cost Avg time Tokens/answer Gemini 4 Neon 99.9 100% $5.25 36.5s 4,008 GPT-6.2 Sol 98.5 97% $0.73 10.5s 592 DeepSeek V4.1 Flash 87.5 75% $0.64 33.3s 6,727 DeepSeek V4.1 Fl",
-        "url": "https://news.ycombinator.com/item?id=50898647"
+        "text": "> Opus 5.6 has the strongest cyber capabilities of any model we have released. Sonnet 5.6\u2019s cyber capabilities are broadly comparable to Claude Mythos 5.2\u2019s Having used Mythos 5.2 red team extensively... Wow that's...",
+        "url": "https://news.ycombinator.com/item?id=50995764"
       }
     ]
   },
   {
-    "community_sentiment": -0.5098,
-    "mention_count": 19,
+    "community_sentiment": 0.1875,
+    "mention_count": 15,
     "controversy_index": 0.25,
-    "sentiment_trend": "negative",
+    "sentiment_trend": "positive",
     "confidence_score": 0.25,
     "sentiment_method": "gemini",
     "valid_posts": 8,
-    "strong_praise_count": 1,
-    "strong_criticism_count": 1,
-    "model_name": "Claude Opus 5.5",
-    "scraped_at": "2026-12-20T15:49:32.535525+00:00",
+    "strong_praise_count": 2,
+    "strong_criticism_count": 0,
+    "model_name": "Gemini 4 Neon",
+    "scraped_at": "2026-12-21T19:59:50.109350+00:00",
     "_experimental": true,
     "source_counts": {
-      "HackerNews": 19
+      "HackerNews": 15
     },
     "community_examples": [
       {
         "source": "Hacker News",
-        "text": "\u2026ation is that the tiers release at different times. So Opus 5.5 was much better than Fable 5.1 in my opinion.",
-        "url": "https://news.ycombinator.com/item?id=50954163"
+        "text": "I cancelled Claude Max subscription. I am having very good results with Gemini 4 Neon. The Neon model is actually better than Claude. Plus, I am using DeepSeek V4.1-Flash 1214 API. I heard good things about GPT 6.3...",
+        "url": "https://news.ycombinator.com/item?id=50984129"
+      },
+      {
+        "source": "Hacker News",
+        "text": "I had Gemini 4 Neon refuse to grab a JWT from a service, cause it's \"not a public API\". Had to first write a bad implementation myself, then ask to do a refactoring. It immediately made all the stuff I wanted it to do.",
+        "url": "https://news.ycombinator.com/item?id=50934161"
+      },
+      {
+        "source": "Hacker News",
+        "text": "\u2026t prices. Model Score Pass Cost Avg time Tokens/answer Gemini 4 Neon 99.9 100% $5.25 36.5s 4,008 GPT-6.2 Sol 98.5 97% $0.73 10.5s 592 DeepSeek V4.1 Flash 87.5 75% $0.64 33.3s 6,727 DeepSeek V4.1 Fl",
+        "url": "https://news.ycombinator.com/item?id=50898647"
+      }
+    ],
+    "top_quotes": [
+      {
+        "source": "Hacker News",
+        "text": "I cancelled Claude Max subscription. I am having very good results with Gemini 4 Neon. The Neon model is actually better than Claude. Plus, I am using DeepSeek V4.1-Flash 1214 API. I heard good things about GPT 6.3...",
+        "url": "https://news.ycombinator.com/item?id=50984129"
+      },
+      {
+        "source": "Hacker News",
+        "text": "I had Gemini 4 Neon refuse to grab a JWT from a service, cause it's \"not a public API\". Had to first write a bad implementation myself, then ask to do a refactoring. It immediately made all the stuff I wanted it to do.",
+        "url": "https://news.ycombinator.com/item?id=50934161"
+      },
+      {
+        "source": "Hacker News",
+        "text": "\u2026t prices. Model Score Pass Cost Avg time Tokens/answer Gemini 4 Neon 99.9 100% $5.25 36.5s 4,008 GPT-6.2 Sol 98.5 97% $0.73 10.5s 592 DeepSeek V4.1 Flash 87.5 75% $0.64 33.3s 6,727 DeepSeek V4.1 Fl",
+        "url": "https://news.ycombinator.com/item?id=50898647"
+      }
+    ]
+  },
+  {
+    "community_sentiment": -0.5127,
+    "mention_count": 20,
+    "controversy_index": 0.3333,
+    "sentiment_trend": "negative",
+    "confidence_score": 0.2,
+    "sentiment_method": "gemini",
+    "valid_posts": 6,
+    "strong_praise_count": 0,
+    "strong_criticism_count": 2,
+    "model_name": "Claude Opus 5.5",
+    "scraped_at": "2026-12-21T20:00:00.516007+00:00",
+    "_experimental": true,
+    "source_counts": {
+      "HackerNews": 20
+    },
+    "community_examples": [
+      {
+        "source": "Hacker News",
+        "text": "Claude Opus 5.5 Beats GPT-6 Astra in the Newest EDA Benchmark Leaderboard",
+        "url": "https://news.ycombinator.com/item?id=50422896"
       },
       {
         "source": "Hacker News",
@@ -188,8 +250,8 @@
     "top_quotes": [
       {
         "source": "Hacker News",
-        "text": "\u2026ation is that the tiers release at different times. So Opus 5.5 was much better than Fable 5.1 in my opinion.",
-        "url": "https://news.ycombinator.com/item?id=50954163"
+        "text": "Claude Opus 5.5 Beats GPT-6 Astra in the Newest EDA Benchmark Leaderboard",
+        "url": "https://news.ycombinator.com/item?id=50422896"
       },
       {
         "source": "Hacker News",
@@ -206,15 +268,15 @@
   {
     "community_sentiment": 0.7,
     "mention_count": 12,
-    "controversy_index": 0.6667,
+    "controversy_index": 0.3333,
     "sentiment_trend": "positive",
     "confidence_score": 0.1,
     "sentiment_method": "gemini",
     "valid_posts": 3,
-    "strong_praise_count": 2,
+    "strong_praise_count": 1,
     "strong_criticism_count": 0,
     "model_name": "Gemini 4 Carbon",
-    "scraped_at": "2026-12-20T15:49:33.981572+00:00",
+    "scraped_at": "2026-12-21T20:00:03.573169+00:00",
     "_experimental": true,
     "source_counts": {
       "HackerNews": 12
@@ -235,150 +297,113 @@
     ]
   },
   {
-    "community_sentiment": -0.2667,
+    "community_sentiment": 0.1954,
     "mention_count": 12,
     "controversy_index": 0.0,
-    "sentiment_trend": "negative",
-    "confidence_score": 0.1,
-    "sentiment_method": "gemini",
-    "valid_posts": 3,
-    "strong_praise_count": 0,
-    "strong_criticism_count": 0,
+    "sentiment_trend": "positive",
+    "confidence_score": 0.4,
+    "sentiment_method": "vader_fallback",
     "model_name": "Gemini Helium",
-    "scraped_at": "2026-12-20T15:49:35.475902+00:00",
+    "scraped_at": "2026-12-21T20:01:33.586737+00:00",
     "_experimental": true,
     "source_counts": {
       "HackerNews": 12
     },
     "community_examples": [
       {
-        "source": "System",
-        "text": "No relevant AI-specific discussions found in last 30 days.",
-        "url": ""
-      }
-    ],
-    "top_quotes": [
-      {
-        "source": "System",
-        "text": "No relevant AI-specific discussions found in last 30 days.",
-        "url": ""
-      }
-    ]
-  },
-  {
-    "community_sentiment": -0.3667,
-    "mention_count": 16,
-    "controversy_index": 0.5,
-    "sentiment_trend": "negative",
-    "confidence_score": 0.2,
-    "sentiment_method": "gemini",
-    "valid_posts": 6,
-    "strong_praise_count": 0,
-    "strong_criticism_count": 3,
-    "model_name": "GPT-6.2 Sol",
-    "scraped_at": "2026-12-20T15:49:38.193040+00:00",
-    "_experimental": true,
-    "source_counts": {
-      "HackerNews": 16
-    },
-    "community_examples": [
-      {
         "source": "Hacker News",
-        "text": "\u2026roduce more slop than the competition. Gemini Neon and GPT-6.2 Sol produce somewhat better texts for my UI, but obviously also those often need some work.",
-        "url": "https://news.ycombinator.com/item?id=50778524"
+        "text": "Been using Gemini Helium lately and it's honestly been great \u2014 super easy on quota too.",
+        "url": "https://news.ycombinator.com/item?id=50964412"
       },
       {
         "source": "Hacker News",
-        "text": "In my experience working on enterprise applications, GPT-6.2 Sol is absolutely unusable dogshit, yet in your benchmark, it is above Neon. And Claude Opus is #44. Opus, Neon and Deepseek are the only usable models,...",
-        "url": "https://news.ycombinator.com/item?id=50950625"
+        "text": "\u2026aragraphs of this blog post I still have no idea what \u201cGemini Helium\u201d is. Is it an LLM? If so, what kind of LLM \u2014 text, decision, something else? Is it a harness or framework? Is it an agent? Is it a consumer AI...",
+        "url": "https://news.ycombinator.com/item?id=50957569"
       },
       {
         "source": "Hacker News",
-        "text": "\u2026okens/answer Gemini 4 Neon 99.9 100% $5.25 36.5s 4,008 GPT-6.2 Sol 98.5 97% $0.73 10.5s 592 DeepSeek V4.1 Flash 87.5 75% $0.64 33.3s 6,727 DeepSeek V4.1 Fl",
-        "url": "https://news.ycombinator.com/item?id=50898647"
+        "text": "Gemini Helium coding demo, disco edition",
+        "url": "https://news.ycombinator.com/item?id=50961391"
       }
     ],
     "top_quotes": [
       {
         "source": "Hacker News",
-        "text": "\u2026roduce more slop than the competition. Gemini Neon and GPT-6.2 Sol produce somewhat better texts for my UI, but obviously also those often need some work.",
-        "url": "https://news.ycombinator.com/item?id=50778524"
+        "text": "Been using Gemini Helium lately and it's honestly been great \u2014 super easy on quota too.",
+        "url": "https://news.ycombinator.com/item?id=50964412"
       },
       {
         "source": "Hacker News",
-        "text": "In my experience working on enterprise applications, GPT-6.2 Sol is absolutely unusable dogshit, yet in your benchmark, it is above Neon. And Claude Opus is #44. Opus, Neon and Deepseek are the only usable models,...",
-        "url": "https://news.ycombinator.com/item?id=50950625"
+        "text": "\u2026aragraphs of this blog post I still have no idea what \u201cGemini Helium\u201d is. Is it an LLM? If so, what kind of LLM \u2014 text, decision, something else? Is it a harness or framework? Is it an agent? Is it a consumer AI...",
+        "url": "https://news.ycombinator.com/item?id=50957569"
       },
       {
         "source": "Hacker News",
-        "text": "\u2026okens/answer Gemini 4 Neon 99.9 100% $5.25 36.5s 4,008 GPT-6.2 Sol 98.5 97% $0.73 10.5s 592 DeepSeek V4.1 Flash 87.5 75% $0.64 33.3s 6,727 DeepSeek V4.1 Fl",
-        "url": "https://news.ycombinator.com/item?id=50898647"
+        "text": "Gemini Helium coding demo, disco edition",
+        "url": "https://news.ycombinator.com/item?id=50961391"
       }
     ]
   },
   {
-    "community_sentiment": 0.2835,
-    "mention_count": 12,
+    "community_sentiment": -0.42,
+    "mention_count": 15,
     "controversy_index": 0.4,
-    "sentiment_trend": "positive",
+    "sentiment_trend": "negative",
     "confidence_score": 0.17,
     "sentiment_method": "gemini",
     "valid_posts": 5,
-    "strong_praise_count": 1,
-    "strong_criticism_count": 1,
-    "model_name": "Claude Sonnet 5.5",
-    "scraped_at": "2026-12-20T15:49:40.114798+00:00",
+    "strong_praise_count": 0,
+    "strong_criticism_count": 2,
+    "model_name": "GPT-6.2 Sol",
+    "scraped_at": "2026-12-21T20:02:05.140939+00:00",
     "_experimental": true,
     "source_counts": {
-      "HackerNews": 12
+      "HackerNews": 15
     },
     "community_examples": [
       {
         "source": "Hacker News",
-        "text": "\u2026ude Everyone is making videos with Opus 5.5 right now (Sonnet 5.5 is also good at it), so I built a small open source kit to give you a head start. Just point Claude or Codex at the repo and say what the video...",
-        "url": "https://news.ycombinator.com/item?id=49908484"
+        "text": "\u2026roduce more slop than the competition. Gemini Neon and GPT-6.2 Sol produce somewhat better texts for my UI, but obviously also those often need some work.",
+        "url": "https://news.ycombinator.com/item?id=50778524"
       },
       {
         "source": "Hacker News",
-        "text": "I was trying to build a skill to download from archive.org into my media server. Sonnet 5.5 being the default in Claude. It refused - \"piracy\". It wouldn't do much of anything. But, it happily set up Zeroclaw and...",
-        "url": "https://news.ycombinator.com/item?id=50629746"
+        "text": "In my experience working on enterprise applications, GPT-6.2 Sol is absolutely unusable dogshit, yet in your benchmark, it is above Neon. And Claude Opus is #44. Opus, Neon and Deepseek are the only usable models,...",
+        "url": "https://news.ycombinator.com/item?id=50950625"
       },
       {
         "source": "Hacker News",
-        "text": "\u2026wise its instruction following is slightly worse than sonnet 5.5. The speed is really nice though, much faster than claude or chatgpt (all on bedrock).",
-        "url": "https://news.ycombinator.com/item?id=50724183"
+        "text": "\u2026okens/answer Gemini 4 Neon 99.9 100% $5.25 36.5s 4,008 GPT-6.2 Sol 98.5 97% $0.73 10.5s 592 DeepSeek V4.1 Flash 87.5 75% $0.64 33.3s 6,727 DeepSeek V4.1 Fl",
+        "url": "https://news.ycombinator.com/item?id=50898647"
       }
     ],
     "top_quotes": [
       {
         "source": "Hacker News",
-        "text": "\u2026ude Everyone is making videos with Opus 5.5 right now (Sonnet 5.5 is also good at it), so I built a small open source kit to give you a head start. Just point Claude or Codex at the repo and say what the video...",
-        "url": "https://news.ycombinator.com/item?id=49908484"
+        "text": "\u2026roduce more slop than the competition. Gemini Neon and GPT-6.2 Sol produce somewhat better texts for my UI, but obviously also those often need some work.",
+        "url": "https://news.ycombinator.com/item?id=50778524"
       },
       {
         "source": "Hacker News",
-        "text": "I was trying to build a skill to download from archive.org into my media server. Sonnet 5.5 being the default in Claude. It refused - \"piracy\". It wouldn't do much of anything. But, it happily set up Zeroclaw and...",
-        "url": "https://news.ycombinator.com/item?id=50629746"
+        "text": "In my experience working on enterprise applications, GPT-6.2 Sol is absolutely unusable dogshit, yet in your benchmark, it is above Neon. And Claude Opus is #44. Opus, Neon and Deepseek are the only usable models,...",
+        "url": "https://news.ycombinator.com/item?id=50950625"
       },
       {
         "source": "Hacker News",
-        "text": "\u2026wise its instruction following is slightly worse than sonnet 5.5. The speed is really nice though, much faster than claude or chatgpt (all on bedrock).",
-        "url": "https://news.ycombinator.com/item?id=50724183"
+        "text": "\u2026okens/answer Gemini 4 Neon 99.9 100% $5.25 36.5s 4,008 GPT-6.2 Sol 98.5 97% $0.73 10.5s 592 DeepSeek V4.1 Flash 87.5 75% $0.64 33.3s 6,727 DeepSeek V4.1 Fl",
+        "url": "https://news.ycombinator.com/item?id=50898647"
       }
     ]
   },
   {
-    "community_sentiment": 0.2,
+    "community_sentiment": 0.4656,
     "mention_count": 12,
     "controversy_index": 0.0,
     "sentiment_trend": "positive",
-    "confidence_score": 0.1,
-    "sentiment_method": "gemini",
-    "valid_posts": 3,
-    "strong_praise_count": 0,
-    "strong_criticism_count": 0,
-    "model_name": "Gemini 4 Hydrogen",
-    "scraped_at": "2026-12-20T15:49:41.522913+00:00",
+    "confidence_score": 0.4,
+    "sentiment_method": "vader_fallback",
+    "model_name": "Claude Sonnet 5.5",
+    "scraped_at": "2026-12-21T20:02:20.230060+00:00",
     "_experimental": true,
     "source_counts": {
       "HackerNews": 12
@@ -386,76 +411,35 @@
     "community_examples": [
       {
         "source": "Hacker News",
-        "text": "\u2026t model and version, the good one identifies itself as Gemini 4 Hydrogen, the other just as Gemini. The latter is trash, the former tends to be reasonably reliable. I haven't quite figured out the exact conditions,...",
-        "url": "https://news.ycombinator.com/item?id=50859821"
+        "text": "\u2026pipe the tokens in and out of CLI and MCP anyway. But Claude Sonnet 5.5 is about competitive with Kimi K3.1 Pro, which is wild. Maybe less intelligence, but a lot better at tool use, good at persistent...",
+        "url": "https://news.ycombinator.com/item?id=50855080"
       },
       {
         "source": "Hacker News",
-        "text": "Gemini 4 Hydrogen is the first Google model that has lived up to its benchmarks for me. I'd rather use and trust Opus 5.5 more for planning, but Google's latest models seem fine for implementing, debugging issues,...",
-        "url": "https://news.ycombinator.com/item?id=50569551"
+        "text": "\u2026m 48s 68 #2 Gemini 4 Hydrogen 131.5 / 135 9m 19s 80 #2 Claude Sonnet 5.5 131.5 / 135 16m 23s 58 #4 GPT-6.3 Astra 129.5 / 135 17m 22s 32 #5 Claude Opus 5.5 (medium) 129.0 / 135 19m 35s 69 #5 GPT-6.2 Sol 129.0 / 135...",
+        "url": "https://news.ycombinator.com/item?id=50895315"
+      },
+      {
+        "source": "Hacker News",
+        "text": "Sonnet 5.5 scores just behind Opus 5.5 on Artificial Analysis Intelligence Index",
+        "url": "https://news.ycombinator.com/item?id=49885725"
       }
     ],
     "top_quotes": [
       {
         "source": "Hacker News",
-        "text": "\u2026t model and version, the good one identifies itself as Gemini 4 Hydrogen, the other just as Gemini. The latter is trash, the former tends to be reasonably reliable. I haven't quite figured out the exact conditions,...",
-        "url": "https://news.ycombinator.com/item?id=50859821"
+        "text": "\u2026pipe the tokens in and out of CLI and MCP anyway. But Claude Sonnet 5.5 is about competitive with Kimi K3.1 Pro, which is wild. Maybe less intelligence, but a lot better at tool use, good at persistent...",
+        "url": "https://news.ycombinator.com/item?id=50855080"
       },
       {
         "source": "Hacker News",
-        "text": "Gemini 4 Hydrogen is the first Google model that has lived up to its benchmarks for me. I'd rather use and trust Opus 5.5 more for planning, but Google's latest models seem fine for implementing, debugging issues,...",
-        "url": "https://news.ycombinator.com/item?id=50569551"
-      }
-    ]
-  },
-  {
-    "community_sentiment": 0.42,
-    "mention_count": 14,
-    "controversy_index": 0.0,
-    "sentiment_trend": "positive",
-    "confidence_score": 0.17,
-    "sentiment_method": "gemini",
-    "valid_posts": 5,
-    "strong_praise_count": 0,
-    "strong_criticism_count": 0,
-    "model_name": "GPT-6.1 Terra",
-    "scraped_at": "2026-12-20T15:49:44.076248+00:00",
-    "_experimental": true,
-    "source_counts": {
-      "HackerNews": 14
-    },
-    "community_examples": [
-      {
-        "source": "Hacker News",
-        "text": "PacBench results. GPT-6.1 Terra scored 84, one point over Grok 4.7 (83), in 5.4 min for $0.19 vs Grok\u2019s 36.5 min and $1.69. The cheap models keep getting better. GPT-6.1 Terra: Closest competitor (Grok 4.7):",
-        "url": "https://news.ycombinator.com/item?id=50254188"
+        "text": "\u2026m 48s 68 #2 Gemini 4 Hydrogen 131.5 / 135 9m 19s 80 #2 Claude Sonnet 5.5 131.5 / 135 16m 23s 58 #4 GPT-6.3 Astra 129.5 / 135 17m 22s 32 #5 Claude Opus 5.5 (medium) 129.0 / 135 19m 35s 69 #5 GPT-6.2 Sol 129.0 / 135...",
+        "url": "https://news.ycombinator.com/item?id=50895315"
       },
       {
         "source": "Hacker News",
-        "text": "\u2026han a cheap locally-run model. Talking about that btw, gpt-6.1-terra scored substantially worse on fixing punctuation in our tests than gpt-6.1-sol. Didn't expect that really.",
-        "url": "https://news.ycombinator.com/item?id=50311609"
-      },
-      {
-        "source": "Hacker News",
-        "text": "GPT-6.1 Terra vs. Claude Opus 5.5: Cheaper and faster in three tests at max",
-        "url": "https://news.ycombinator.com/item?id=50333289"
-      }
-    ],
-    "top_quotes": [
-      {
-        "source": "Hacker News",
-        "text": "PacBench results. GPT-6.1 Terra scored 84, one point over Grok 4.7 (83), in 5.4 min for $0.19 vs Grok\u2019s 36.5 min and $1.69. The cheap models keep getting better. GPT-6.1 Terra: Closest competitor (Grok 4.7):",
-        "url": "https://news.ycombinator.com/item?id=50254188"
-      },
-      {
-        "source": "Hacker News",
-        "text": "\u2026han a cheap locally-run model. Talking about that btw, gpt-6.1-terra scored substantially worse on fixing punctuation in our tests than gpt-6.1-sol. Didn't expect that really.",
-        "url": "https://news.ycombinator.com/item?id=50311609"
-      },
-      {
-        "source": "Hacker News",
-        "text": "GPT-6.1 Terra vs. Claude Opus 5.5: Cheaper and faster in three tests at max",
-        "url": "https://news.ycombinator.com/item?id=50333289"
+        "text": "Sonnet 5.5 scores just behind Opus 5.5 on Artificial Analysis Intelligence Index",
+        "url": "https://news.ycombinator.com/item?id=49885725"
       }
     ]
   }

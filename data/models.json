@@ -1,6 +1,157 @@
 [
   {
     "model_id":null,
+    "model_slug":"claude-opus-5-6-max-default-fallback",
+    "canonical_name":"Claude Opus 5.6 Max, Default Fallback",
+    "model_name":"Claude Opus 5.6 Max, Default Fallback",
+    "aliases":[
+      "Claude Opus 5.6 Max, Default Fallback"
+    ],
+    "provider":"Anthropic",
+    "context_window":1000000,
+    "open_source":false,
+    "arena_votes":null,
+    "license_type":"Proprietary",
+    "creator":null,
+    "source_rank":1,
+    "model_url":"https:\/\/artificialanalysis.ai\/models\/claude-opus-5-6",
+    "providers_url":"https:\/\/artificialanalysis.ai\/models\/claude-opus-5-6\/providers",
+    "source_details":{
+      "Model":"Claude Opus 5.6 Max, Default Fallback",
+      "Artificial Analysis Intelligence Index":"65",
+      "AA-Omniscience Net Score":"69",
+      "AA-Briefcase v1.1 Agentic knowledge work, Elo":"1758",
+      "AA-Omniscience v1.1 Accuracy Knowledge":"76.20%",
+      "AA-Omniscience v1.1 Non-Hallucination Rate 1 - hallucination rate":"69.05%",
+      "AutomationBench-AA v1.5 Agentic SaaS workflows":"91.8%",
+      "Terminal-Bench-Science 0.1 Agentic scientific research workflows in a terminal":"77.6%",
+      "FrontierCode-AA 2.0 Agentic software engineering in open-source repositories":"50.9%",
+      "FrontierPhysics Agentic physics research, Score":"34.4%",
+      "HLE-Diamond Reasoning & knowledge":"75.9%",
+      "GDP.pdf v1.1 Professional document reasoning, All-pass":"42.0%",
+      "Terminal-Bench 4.1 Agentic coding & terminal use":"73.2%",
+      "AA-AnalystAgent Quantitative analysis on spreadsheets & documents":"--",
+      "Harvey LAB-AA v1.1 Legal agentic work, Hallucination-Gated All-Pass Rate":"6.7%",
+      "VIALS-AA Scientific image reasoning, pass^3":"--",
+      "MKA Multimodal agentic knowledge work, Climb WSR":"57%",
+      "ATLAS-Finance-AA Agentic financial modeling, Pass Rate":"30.7%",
+      "GDPval-AA v2.1 Agentic real-world work tasks, Elo":"1766",
+      "AA-3D v2 Agentic interactive 3D experiences, Elo":"--",
+      "Code2Video-AA Product and brand videos designed in code, Elo":"--",
+      "CritPt v2 (Hard Subset) Physics reasoning":"70.5%",
+      "MLCR-AA Medical long context reasoning":"--",
+      "MMMU-Pro Visual reasoning":"--",
+      "FrontierCode 1.1 Agentic software engineering in open-source repositories":"--",
+      "HealthBench Health conversations, length-adjusted":"64.1%",
+      "HealthBench Professional Clinician conversations, length-adjusted":"73.9%",
+      "AA-CalendarBench Agentic calendar assistant, pass^5":"--",
+      "TinkerBench-AA Agentic model fine-tuning, Pareto Lift Score":"--",
+      "EnterpriseOps-Gym-AA Agentic business operations":"--",
+      "Humanity's Last Exam Reasoning & knowledge":"--",
+      "AA-LCR v1.1 Long context reasoning":"--",
+      "SciCode Coding":"--",
+      "CritPt Physics reasoning":"--",
+      "ITBench-AA Kubernetes incident root-cause analysis":"--",
+      "Terminal-Bench Hard Agentic coding & terminal use":"--",
+      "Terminal-Bench 2.1 Agentic coding & terminal use":"--",
+      "Terminal-Bench 4.0 Agentic coding & terminal use":"--",
+      "\ud835\udf0f\u00b2-Bench Telecom Agentic tool use":"--",
+      "GPQA Diamond Scientific reasoning":"--",
+      "IFBench Instruction following":"--",
+      "\ud835\udf0f\u00b3-Banking Agentic tool use":"--",
+      "APEX-Agents-AA Long-horizon agentic tasks":"--",
+      "LiveCodeBench Coding":"--",
+      "AIME 2025 Competition math":"--",
+      "Cost per Task USD":"$11.37",
+      "Input Price USD\/1M Tokens":"$4.00",
+      "Output Price USD\/1M Tokens":"$20.00",
+      "Cache Hit Price USD\/1M Tokens":"$0.20",
+      "Cache Write Price USD\/1M Tokens":"$5.00",
+      "Time per Task Minutes":"--",
+      "Average tok\/s":"--",
+      "First Answer Token (s)":"--",
+      "First Token (s)":"--",
+      "Context Window":"1M",
+      "License":"Proprietary",
+      "Further Analysis":"Model Providers"
+    },
+    "input_cost_per_1m":4.0,
+    "output_cost_per_1m":20.0,
+    "blended_cost_per_1m":10.4,
+    "latency_seconds":null,
+    "latency_first_token":null,
+    "latency_p5":null,
+    "latency_p25":null,
+    "latency_p75":null,
+    "latency_p95":null,
+    "total_response_time":null,
+    "reasoning_time":null,
+    "tokens_per_second":null,
+    "speed_p5":null,
+    "speed_p25":null,
+    "speed_p75":null,
+    "speed_p95":null,
+    "cache_read_cost_per_1m":null,
+    "cache_write_cost_per_1m":null,
+    "intelligence_score":65.0,
+    "coding_score":null,
+    "aa_official_coding_index":null,
+    "reasoning_score":null,
+    "multimodal_score":null,
+    "arena_elo":null,
+    "gdpval":1766.0,
+    "terminalbench_hard":null,
+    "tau2":null,
+    "lcr":null,
+    "omniscience":null,
+    "omniscience_hallucination":null,
+    "hle":null,
+    "gpqa":null,
+    "scicode":null,
+    "ifbench":null,
+    "aime25":null,
+    "critpt":70.5,
+    "mmmu_pro":null,
+    "livecodebench":null,
+    "omniscience_index":null,
+    "terminalbench_v21":null,
+    "tau3_banking":null,
+    "apex_agents":null,
+    "itbench":null,
+    "sources":[
+      "Artificial Analysis"
+    ],
+    "source_count":1,
+    "data_tier":1,
+    "aggregation_method":"single_source",
+    "benchmark_breakdown":{
+      "Artificial Analysis":{
+        "intelligence_score":65.0,
+        "gdpval":1766.0,
+        "critpt":70.5
+      }
+    },
+    "confidence_score":0.713,
+    "performance_index":65.0,
+    "cost_index":89.6,
+    "speed_index":null,
+    "coverage_score":18.8,
+    "perf_source_count":3,
+    "confidence_factor":0.75,
+    "adjusted_performance":65.0,
+    "composite_index":74.22,
+    "raw_efficiency":6.25,
+    "efficiency_score":16.13,
+    "performance_rank":1.0,
+    "value_rank":1.0,
+    "efficiency_rank":27.0,
+    "global_rank":1.0,
+    "model_family":"Claude Opus",
+    "family_order":50006,
+    "last_updated":"2026-12-21"
+  },
+  {
+    "model_id":null,
     "model_slug":"claude-fable-5-2-max-default-fallback",
     "canonical_name":"Claude Fable 5.2 Max, Default Fallback",
     "model_name":"Claude Fable 5.2 Max, Default Fallback",
@@ -13,7 +164,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":1,
+    "source_rank":2,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/claude-fable-5-2",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/claude-fable-5-2\/providers",
     "source_details":{
@@ -67,10 +218,10 @@
       "Output Price USD\/1M Tokens":"$40.00",
       "Cache Hit Price USD\/1M Tokens":"$0.20",
       "Cache Write Price USD\/1M Tokens":"$10.00",
-      "Time per Task Minutes":"50.8",
-      "Average tok\/s":"109",
-      "First Answer Token (s)":"258.58",
-      "First Token (s)":"258.58",
+      "Time per Task Minutes":"50.6",
+      "Average tok\/s":"110",
+      "First Answer Token (s)":"230.85",
+      "First Token (s)":"230.85",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -145,14 +296,14 @@
     "adjusted_performance":62.0,
     "composite_index":68.45,
     "raw_efficiency":2.9807692308,
-    "efficiency_score":3.57,
-    "performance_rank":1.0,
-    "value_rank":4.0,
-    "efficiency_rank":28.0,
-    "global_rank":4.0,
+    "efficiency_score":3.23,
+    "performance_rank":2.0,
+    "value_rank":6.0,
+    "efficiency_rank":31.0,
+    "global_rank":6.0,
     "model_family":"Claude Fable",
     "family_order":50002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -168,7 +319,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":2,
+    "source_rank":3,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gpt-6-3-astra",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gpt-6-3-astra\/providers",
     "source_details":{
@@ -222,10 +373,10 @@
       "Output Price USD\/1M Tokens":"$40.00",
       "Cache Hit Price USD\/1M Tokens":"$0.40",
       "Cache Write Price USD\/1M Tokens":"$10.00",
-      "Time per Task Minutes":"16.4",
-      "Average tok\/s":"53",
-      "First Answer Token (s)":"170.47",
-      "First Token (s)":"170.47",
+      "Time per Task Minutes":"16.0",
+      "Average tok\/s":"55",
+      "First Answer Token (s)":"151.18",
+      "First Token (s)":"151.18",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -296,13 +447,164 @@
     "composite_index":67.82,
     "raw_efficiency":2.9326923077,
     "efficiency_score":0.0,
-    "performance_rank":2.0,
-    "value_rank":8.0,
-    "efficiency_rank":29.0,
-    "global_rank":8.0,
+    "performance_rank":3.0,
+    "value_rank":10.0,
+    "efficiency_rank":32.0,
+    "global_rank":10.0,
     "model_family":"GPT",
     "family_order":60003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
+  },
+  {
+    "model_id":null,
+    "model_slug":"claude-sonnet-5-6-max-default-fallback",
+    "canonical_name":"Claude Sonnet 5.6 Max, Default Fallback",
+    "model_name":"Claude Sonnet 5.6 Max, Default Fallback",
+    "aliases":[
+      "Claude Sonnet 5.6 Max, Default Fallback"
+    ],
+    "provider":"Anthropic",
+    "context_window":1000000,
+    "open_source":false,
+    "arena_votes":null,
+    "license_type":"Proprietary",
+    "creator":null,
+    "source_rank":4,
+    "model_url":"https:\/\/artificialanalysis.ai\/models\/claude-sonnet-5-6",
+    "providers_url":"https:\/\/artificialanalysis.ai\/models\/claude-sonnet-5-6\/providers",
+    "source_details":{
+      "Model":"Claude Sonnet 5.6 Max, Default Fallback",
+      "Artificial Analysis Intelligence Index":"59",
+      "AA-Omniscience Net Score":"62",
+      "AA-Briefcase v1.1 Agentic knowledge work, Elo":"1732",
+      "AA-Omniscience v1.1 Accuracy Knowledge":"71.60%",
+      "AA-Omniscience v1.1 Non-Hallucination Rate 1 - hallucination rate":"65.38%",
+      "AutomationBench-AA v1.5 Agentic SaaS workflows":"83.4%",
+      "Terminal-Bench-Science 0.1 Agentic scientific research workflows in a terminal":"70.5%",
+      "FrontierCode-AA 2.0 Agentic software engineering in open-source repositories":"48.9%",
+      "FrontierPhysics Agentic physics research, Score":"26.0%",
+      "HLE-Diamond Reasoning & knowledge":"65.7%",
+      "GDP.pdf v1.1 Professional document reasoning, All-pass":"39.2%",
+      "Terminal-Bench 4.1 Agentic coding & terminal use":"62.6%",
+      "AA-AnalystAgent Quantitative analysis on spreadsheets & documents":"--",
+      "Harvey LAB-AA v1.1 Legal agentic work, Hallucination-Gated All-Pass Rate":"6.4%",
+      "VIALS-AA Scientific image reasoning, pass^3":"--",
+      "MKA Multimodal agentic knowledge work, Climb WSR":"54%",
+      "ATLAS-Finance-AA Agentic financial modeling, Pass Rate":"28.7%",
+      "GDPval-AA v2.1 Agentic real-world work tasks, Elo":"1801",
+      "AA-3D v2 Agentic interactive 3D experiences, Elo":"--",
+      "Code2Video-AA Product and brand videos designed in code, Elo":"--",
+      "CritPt v2 (Hard Subset) Physics reasoning":"66.0%",
+      "MLCR-AA Medical long context reasoning":"--",
+      "MMMU-Pro Visual reasoning":"--",
+      "FrontierCode 1.1 Agentic software engineering in open-source repositories":"--",
+      "HealthBench Health conversations, length-adjusted":"62.7%",
+      "HealthBench Professional Clinician conversations, length-adjusted":"73.6%",
+      "AA-CalendarBench Agentic calendar assistant, pass^5":"--",
+      "TinkerBench-AA Agentic model fine-tuning, Pareto Lift Score":"--",
+      "EnterpriseOps-Gym-AA Agentic business operations":"--",
+      "Humanity's Last Exam Reasoning & knowledge":"--",
+      "AA-LCR v1.1 Long context reasoning":"--",
+      "SciCode Coding":"--",
+      "CritPt Physics reasoning":"--",
+      "ITBench-AA Kubernetes incident root-cause analysis":"--",
+      "Terminal-Bench Hard Agentic coding & terminal use":"--",
+      "Terminal-Bench 2.1 Agentic coding & terminal use":"--",
+      "Terminal-Bench 4.0 Agentic coding & terminal use":"--",
+      "\ud835\udf0f\u00b2-Bench Telecom Agentic tool use":"--",
+      "GPQA Diamond Scientific reasoning":"--",
+      "IFBench Instruction following":"--",
+      "\ud835\udf0f\u00b3-Banking Agentic tool use":"--",
+      "APEX-Agents-AA Long-horizon agentic tasks":"--",
+      "LiveCodeBench Coding":"--",
+      "AIME 2025 Competition math":"--",
+      "Cost per Task USD":"$7.82",
+      "Input Price USD\/1M Tokens":"$2.00",
+      "Output Price USD\/1M Tokens":"$10.00",
+      "Cache Hit Price USD\/1M Tokens":"$0.10",
+      "Cache Write Price USD\/1M Tokens":"$2.50",
+      "Time per Task Minutes":"--",
+      "Average tok\/s":"--",
+      "First Answer Token (s)":"--",
+      "First Token (s)":"--",
+      "Context Window":"1M",
+      "License":"Proprietary",
+      "Further Analysis":"Model Providers"
+    },
+    "input_cost_per_1m":2.0,
+    "output_cost_per_1m":10.0,
+    "blended_cost_per_1m":5.2,
+    "latency_seconds":null,
+    "latency_first_token":null,
+    "latency_p5":null,
+    "latency_p25":null,
+    "latency_p75":null,
+    "latency_p95":null,
+    "total_response_time":null,
+    "reasoning_time":null,
+    "tokens_per_second":null,
+    "speed_p5":null,
+    "speed_p25":null,
+    "speed_p75":null,
+    "speed_p95":null,
+    "cache_read_cost_per_1m":null,
+    "cache_write_cost_per_1m":null,
+    "intelligence_score":59.0,
+    "coding_score":null,
+    "aa_official_coding_index":null,
+    "reasoning_score":null,
+    "multimodal_score":null,
+    "arena_elo":null,
+    "gdpval":1801.0,
+    "terminalbench_hard":null,
+    "tau2":null,
+    "lcr":null,
+    "omniscience":null,
+    "omniscience_hallucination":null,
+    "hle":null,
+    "gpqa":null,
+    "scicode":null,
+    "ifbench":null,
+    "aime25":null,
+    "critpt":66.0,
+    "mmmu_pro":null,
+    "livecodebench":null,
+    "omniscience_index":null,
+    "terminalbench_v21":null,
+    "tau3_banking":null,
+    "apex_agents":null,
+    "itbench":null,
+    "sources":[
+      "Artificial Analysis"
+    ],
+    "source_count":1,
+    "data_tier":1,
+    "aggregation_method":"single_source",
+    "benchmark_breakdown":{
+      "Artificial Analysis":{
+        "intelligence_score":59.0,
+        "gdpval":1801.0,
+        "critpt":66.0
+      }
+    },
+    "confidence_score":0.713,
+    "performance_index":59.0,
+    "cost_index":94.8,
+    "speed_index":null,
+    "coverage_score":18.8,
+    "perf_source_count":3,
+    "confidence_factor":0.75,
+    "adjusted_performance":59.0,
+    "composite_index":72.42,
+    "raw_efficiency":11.3461538462,
+    "efficiency_score":35.48,
+    "performance_rank":4.0,
+    "value_rank":2.0,
+    "efficiency_rank":21.0,
+    "global_rank":2.0,
+    "model_family":"Claude Sonnet",
+    "family_order":50006,
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -318,7 +620,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":3,
+    "source_rank":5,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemini-4-neon",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemini-4-neon\/providers",
     "source_details":{
@@ -372,10 +674,10 @@
       "Output Price USD\/1M Tokens":"$15.00",
       "Cache Hit Price USD\/1M Tokens":"$0.15",
       "Cache Write Price USD\/1M Tokens":"$3.00",
-      "Time per Task Minutes":"20.3",
-      "Average tok\/s":"130",
-      "First Answer Token (s)":"56.96",
-      "First Token (s)":"56.96",
+      "Time per Task Minutes":"20.0",
+      "Average tok\/s":"131",
+      "First Answer Token (s)":"54.08",
+      "First Token (s)":"54.08",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -445,14 +747,14 @@
     "adjusted_performance":59.0,
     "composite_index":71.45,
     "raw_efficiency":7.5641025641,
-    "efficiency_score":17.86,
-    "performance_rank":3.0,
-    "value_rank":1.0,
-    "efficiency_rank":24.0,
-    "global_rank":1.0,
+    "efficiency_score":19.35,
+    "performance_rank":5.0,
+    "value_rank":3.0,
+    "efficiency_rank":26.0,
+    "global_rank":3.0,
     "model_family":"Gemini",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -468,7 +770,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":4,
+    "source_rank":6,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/claude-opus-5-5",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/claude-opus-5-5\/providers",
     "source_details":{
@@ -522,10 +824,10 @@
       "Output Price USD\/1M Tokens":"$20.00",
       "Cache Hit Price USD\/1M Tokens":"$0.20",
       "Cache Write Price USD\/1M Tokens":"$5.00",
-      "Time per Task Minutes":"28.6",
-      "Average tok\/s":"118",
-      "First Answer Token (s)":"371.48",
-      "First Token (s)":"371.48",
+      "Time per Task Minutes":"28.2",
+      "Average tok\/s":"119",
+      "First Answer Token (s)":"335.27",
+      "First Token (s)":"335.27",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -601,14 +903,14 @@
     "adjusted_performance":55.0,
     "composite_index":67.97,
     "raw_efficiency":5.2884615385,
-    "efficiency_score":12.5,
-    "performance_rank":4.0,
-    "value_rank":6.0,
-    "efficiency_rank":25.0,
-    "global_rank":6.0,
+    "efficiency_score":11.29,
+    "performance_rank":6.0,
+    "value_rank":8.0,
+    "efficiency_rank":28.0,
+    "global_rank":8.0,
     "model_family":"Claude Opus",
     "family_order":50005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -624,7 +926,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":5,
+    "source_rank":7,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemini-4-carbon",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemini-4-carbon\/providers",
     "source_details":{
@@ -678,10 +980,10 @@
       "Output Price USD\/1M Tokens":"$20.00",
       "Cache Hit Price USD\/1M Tokens":"$0.20",
       "Cache Write Price USD\/1M Tokens":"$4.00",
-      "Time per Task Minutes":"24.5",
-      "Average tok\/s":"91",
-      "First Answer Token (s)":"65.56",
-      "First Token (s)":"65.56",
+      "Time per Task Minutes":"23.9",
+      "Average tok\/s":"93",
+      "First Answer Token (s)":"63.08",
+      "First Token (s)":"63.08",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -752,14 +1054,14 @@
     "adjusted_performance":55.0,
     "composite_index":67.97,
     "raw_efficiency":5.2884615385,
-    "efficiency_score":12.5,
-    "performance_rank":5.0,
-    "value_rank":7.0,
-    "efficiency_rank":26.0,
-    "global_rank":7.0,
+    "efficiency_score":11.29,
+    "performance_rank":7.0,
+    "value_rank":9.0,
+    "efficiency_rank":29.0,
+    "global_rank":9.0,
     "model_family":"Gemini",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -775,7 +1077,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":6,
+    "source_rank":8,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemini-helium",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemini-helium\/providers",
     "source_details":{
@@ -829,10 +1131,10 @@
       "Output Price USD\/1M Tokens":"$7.50",
       "Cache Hit Price USD\/1M Tokens":"$0.075",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"11.3",
-      "Average tok\/s":"245",
-      "First Answer Token (s)":"27.68",
-      "First Token (s)":"27.68",
+      "Time per Task Minutes":"11.4",
+      "Average tok\/s":"243",
+      "First Answer Token (s)":"25.39",
+      "First Token (s)":"25.39",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -902,14 +1204,14 @@
     "adjusted_performance":55.0,
     "composite_index":70.41,
     "raw_efficiency":14.1025641026,
-    "efficiency_score":39.29,
-    "performance_rank":6.0,
-    "value_rank":2.0,
-    "efficiency_rank":18.0,
-    "global_rank":2.0,
+    "efficiency_score":41.94,
+    "performance_rank":8.0,
+    "value_rank":4.0,
+    "efficiency_rank":19.0,
+    "global_rank":4.0,
     "model_family":"Gemini",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -925,7 +1227,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":7,
+    "source_rank":9,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gpt-6-2-sol",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gpt-6-2-sol\/providers",
     "source_details":{
@@ -979,10 +1281,10 @@
       "Output Price USD\/1M Tokens":"$10.00",
       "Cache Hit Price USD\/1M Tokens":"$0.10",
       "Cache Write Price USD\/1M Tokens":"$2.50",
-      "Time per Task Minutes":"11.4",
-      "Average tok\/s":"66",
-      "First Answer Token (s)":"108.31",
-      "First Token (s)":"108.31",
+      "Time per Task Minutes":"11.1",
+      "Average tok\/s":"68",
+      "First Answer Token (s)":"93.83",
+      "First Token (s)":"93.83",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -1053,14 +1355,14 @@
     "adjusted_performance":54.0,
     "composite_index":69.3,
     "raw_efficiency":10.3846153846,
-    "efficiency_score":32.14,
-    "performance_rank":7.0,
-    "value_rank":3.0,
-    "efficiency_rank":20.0,
-    "global_rank":3.0,
+    "efficiency_score":32.26,
+    "performance_rank":9.0,
+    "value_rank":5.0,
+    "efficiency_rank":22.0,
+    "global_rank":5.0,
     "model_family":"GPT Sol",
     "family_order":60002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -1076,7 +1378,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":8,
+    "source_rank":10,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/claude-sonnet-5-5",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/claude-sonnet-5-5\/providers",
     "source_details":{
@@ -1130,10 +1432,10 @@
       "Output Price USD\/1M Tokens":"$10.00",
       "Cache Hit Price USD\/1M Tokens":"$0.10",
       "Cache Write Price USD\/1M Tokens":"$2.50",
-      "Time per Task Minutes":"38.0",
-      "Average tok\/s":"152",
-      "First Answer Token (s)":"259.14",
-      "First Token (s)":"259.14",
+      "Time per Task Minutes":"37.8",
+      "Average tok\/s":"153",
+      "First Answer Token (s)":"238.44",
+      "First Token (s)":"238.44",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -1208,14 +1510,14 @@
     "adjusted_performance":52.0,
     "composite_index":68.05,
     "raw_efficiency":10.0,
-    "efficiency_score":28.57,
-    "performance_rank":8.0,
-    "value_rank":5.0,
-    "efficiency_rank":21.0,
-    "global_rank":5.0,
+    "efficiency_score":29.03,
+    "performance_rank":10.0,
+    "value_rank":7.0,
+    "efficiency_rank":23.0,
+    "global_rank":7.0,
     "model_family":"Claude Sonnet",
     "family_order":50005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -1231,7 +1533,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":9,
+    "source_rank":11,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemini-4-hydrogen",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemini-4-hydrogen\/providers",
     "source_details":{
@@ -1285,10 +1587,10 @@
       "Output Price USD\/1M Tokens":"$7.50",
       "Cache Hit Price USD\/1M Tokens":"$0.075",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"14.1",
-      "Average tok\/s":"200",
-      "First Answer Token (s)":"38.88",
-      "First Token (s)":"38.88",
+      "Time per Task Minutes":"13.2",
+      "Average tok\/s":"214",
+      "First Answer Token (s)":"36.01",
+      "First Token (s)":"36.01",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -1358,14 +1660,14 @@
     "adjusted_performance":50.0,
     "composite_index":67.29,
     "raw_efficiency":12.8205128205,
-    "efficiency_score":35.71,
-    "performance_rank":9.0,
-    "value_rank":9.0,
-    "efficiency_rank":19.0,
-    "global_rank":9.0,
+    "efficiency_score":38.71,
+    "performance_rank":11.0,
+    "value_rank":11.0,
+    "efficiency_rank":20.0,
+    "global_rank":11.0,
     "model_family":"Gemini",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -1381,7 +1683,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":10,
+    "source_rank":12,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gpt-6-1-terra",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gpt-6-1-terra\/providers",
     "source_details":{
@@ -1435,10 +1737,10 @@
       "Output Price USD\/1M Tokens":"$5.00",
       "Cache Hit Price USD\/1M Tokens":"$0.05",
       "Cache Write Price USD\/1M Tokens":"$1.25",
-      "Time per Task Minutes":"20.8",
-      "Average tok\/s":"53",
-      "First Answer Token (s)":"258.14",
-      "First Token (s)":"258.14",
+      "Time per Task Minutes":"18.4",
+      "Average tok\/s":"60",
+      "First Answer Token (s)":"200.41",
+      "First Token (s)":"200.41",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -1513,14 +1815,14 @@
     "adjusted_performance":47.0,
     "composite_index":65.9,
     "raw_efficiency":18.0769230769,
-    "efficiency_score":50.0,
-    "performance_rank":10.0,
-    "value_rank":10.0,
-    "efficiency_rank":15.0,
-    "global_rank":10.0,
+    "efficiency_score":51.61,
+    "performance_rank":12.0,
+    "value_rank":12.0,
+    "efficiency_rank":16.0,
+    "global_rank":12.0,
     "model_family":"GPT Terra",
     "family_order":60001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -1536,7 +1838,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":11,
+    "source_rank":13,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/muse-wonder-full",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/muse-wonder-full\/providers",
     "source_details":{
@@ -1669,13 +1971,13 @@
     "composite_index":null,
     "raw_efficiency":null,
     "efficiency_score":null,
-    "performance_rank":11.0,
+    "performance_rank":13.0,
     "value_rank":null,
     "efficiency_rank":null,
     "global_rank":null,
     "model_family":"Muse",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -1691,7 +1993,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":12,
+    "source_rank":14,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/kimi-k3-1-pro",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/kimi-k3-1-pro\/providers",
     "source_details":{
@@ -1745,10 +2047,10 @@
       "Output Price USD\/1M Tokens":"$10.00",
       "Cache Hit Price USD\/1M Tokens":"$0.20",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"38.0",
+      "Time per Task Minutes":"37.2",
       "Average tok\/s":"36",
-      "First Answer Token (s)":"156.20",
-      "First Token (s)":"3.70",
+      "First Answer Token (s)":"139.94",
+      "First Token (s)":"3.66",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -1823,14 +2125,14 @@
     "adjusted_performance":43.0,
     "composite_index":62.42,
     "raw_efficiency":8.2692307692,
-    "efficiency_score":21.43,
-    "performance_rank":12.0,
-    "value_rank":12.0,
-    "efficiency_rank":23.0,
-    "global_rank":12.0,
+    "efficiency_score":22.58,
+    "performance_rank":14.0,
+    "value_rank":14.0,
+    "efficiency_rank":25.0,
+    "global_rank":14.0,
     "model_family":"Kimi",
     "family_order":30001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -1846,14 +2148,14 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":13,
+    "source_rank":15,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/minimax-m4",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/minimax-m4\/providers",
     "source_details":{
       "Model":"MiniMax-M4 Max",
       "Artificial Analysis Intelligence Index":"43",
       "AA-Omniscience Net Score":"16",
-      "AA-Briefcase v1.1 Agentic knowledge work, Elo":"1625",
+      "AA-Briefcase v1.1 Agentic knowledge work, Elo":"1623",
       "AA-Omniscience v1.1 Accuracy Knowledge":"40.97%",
       "AA-Omniscience v1.1 Non-Hallucination Rate 1 - hallucination rate":"58.39%",
       "AutomationBench-AA v1.5 Agentic SaaS workflows":"71.4%",
@@ -1900,10 +2202,10 @@
       "Output Price USD\/1M Tokens":"$3.10",
       "Cache Hit Price USD\/1M Tokens":"$0.05",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"37.2",
-      "Average tok\/s":"78",
-      "First Answer Token (s)":"123.50",
-      "First Token (s)":"1.53",
+      "Time per Task Minutes":"34.4",
+      "Average tok\/s":"85",
+      "First Answer Token (s)":"111.85",
+      "First Token (s)":"1.34",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -1973,14 +2275,14 @@
     "adjusted_performance":43.0,
     "composite_index":63.73,
     "raw_efficiency":25.0,
-    "efficiency_score":64.29,
-    "performance_rank":13.0,
-    "value_rank":11.0,
-    "efficiency_rank":11.0,
-    "global_rank":11.0,
+    "efficiency_score":64.52,
+    "performance_rank":15.0,
+    "value_rank":13.0,
+    "efficiency_rank":12.0,
+    "global_rank":13.0,
     "model_family":"MiniMax",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -1996,7 +2298,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":14,
+    "source_rank":16,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/muse-wonder",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/muse-wonder\/providers",
     "source_details":{
@@ -2050,10 +2352,10 @@
       "Output Price USD\/1M Tokens":"$20.00",
       "Cache Hit Price USD\/1M Tokens":"$0.20",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"16.8",
+      "Time per Task Minutes":"16.9",
       "Average tok\/s":"107",
-      "First Answer Token (s)":"26.01",
-      "First Token (s)":"26.01",
+      "First Answer Token (s)":"24.14",
+      "First Token (s)":"24.14",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -2128,14 +2430,14 @@
     "adjusted_performance":40.0,
     "composite_index":58.6,
     "raw_efficiency":3.8461538462,
-    "efficiency_score":7.14,
-    "performance_rank":14.0,
-    "value_rank":21.0,
-    "efficiency_rank":27.0,
-    "global_rank":21.0,
+    "efficiency_score":6.45,
+    "performance_rank":16.0,
+    "value_rank":24.0,
+    "efficiency_rank":30.0,
+    "global_rank":24.0,
     "model_family":"Muse",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -2151,7 +2453,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":15,
+    "source_rank":17,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen4-max",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen4-max\/providers",
     "source_details":{
@@ -2205,10 +2507,10 @@
       "Output Price USD\/1M Tokens":"$4.50",
       "Cache Hit Price USD\/1M Tokens":"$0.075",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"23.8",
-      "Average tok\/s":"84",
-      "First Answer Token (s)":"76.37",
-      "First Token (s)":"5.71",
+      "Time per Task Minutes":"22.7",
+      "Average tok\/s":"88",
+      "First Answer Token (s)":"70.89",
+      "First Token (s)":"3.71",
       "Context Window":"984k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -2280,14 +2582,14 @@
     "adjusted_performance":39.0,
     "composite_index":60.86,
     "raw_efficiency":14.4444444444,
-    "efficiency_score":46.43,
-    "performance_rank":15.0,
-    "value_rank":14.0,
-    "efficiency_rank":16.0,
-    "global_rank":14.0,
+    "efficiency_score":48.39,
+    "performance_rank":17.0,
+    "value_rank":16.0,
+    "efficiency_rank":17.0,
+    "global_rank":16.0,
     "model_family":"Qwen",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -2303,7 +2605,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":16,
+    "source_rank":18,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/deepseek-v4-1-flash",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/deepseek-v4-1-flash\/providers",
     "source_details":{
@@ -2358,9 +2660,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.006",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"16.4",
-      "Average tok\/s":"238",
-      "First Answer Token (s)":"28.62",
-      "First Token (s)":"0.97",
+      "Average tok\/s":"240",
+      "First Answer Token (s)":"27.10",
+      "First Token (s)":"1.19",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -2430,14 +2732,163 @@
     "adjusted_performance":38.0,
     "composite_index":61.0,
     "raw_efficiency":57.5757575758,
-    "efficiency_score":78.57,
-    "performance_rank":16.0,
-    "value_rank":13.0,
-    "efficiency_rank":7.0,
-    "global_rank":13.0,
+    "efficiency_score":77.42,
+    "performance_rank":18.0,
+    "value_rank":15.0,
+    "efficiency_rank":8.0,
+    "global_rank":15.0,
     "model_family":"DeepSeek",
     "family_order":400011214,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
+  },
+  {
+    "model_id":null,
+    "model_slug":"subq-savant-1-5",
+    "canonical_name":"SubQ Savant 1.5",
+    "model_name":"SubQ Savant 1.5",
+    "aliases":[
+      "SubQ Savant 1.5"
+    ],
+    "provider":null,
+    "context_window":4000000,
+    "open_source":false,
+    "arena_votes":null,
+    "license_type":"Proprietary",
+    "creator":null,
+    "source_rank":19,
+    "model_url":"https:\/\/artificialanalysis.ai\/models\/subq-savant-1-5",
+    "providers_url":"https:\/\/artificialanalysis.ai\/models\/subq-savant-1-5\/providers",
+    "source_details":{
+      "Model":"SubQ Savant 1.5",
+      "Artificial Analysis Intelligence Index":"37",
+      "AA-Omniscience Net Score":"1",
+      "AA-Briefcase v1.1 Agentic knowledge work, Elo":"1606",
+      "AA-Omniscience v1.1 Accuracy Knowledge":"39.77%",
+      "AA-Omniscience v1.1 Non-Hallucination Rate 1 - hallucination rate":"36.25%",
+      "AutomationBench-AA v1.5 Agentic SaaS workflows":"76.1%",
+      "Terminal-Bench-Science 0.1 Agentic scientific research workflows in a terminal":"32.9%",
+      "FrontierCode-AA 2.0 Agentic software engineering in open-source repositories":"31.9%",
+      "FrontierPhysics Agentic physics research, Score":"3.0%",
+      "HLE-Diamond Reasoning & knowledge":"30.6%",
+      "GDP.pdf v1.1 Professional document reasoning, All-pass":"37.2%",
+      "Terminal-Bench 4.1 Agentic coding & terminal use":"46.0%",
+      "AA-AnalystAgent Quantitative analysis on spreadsheets & documents":"--",
+      "Harvey LAB-AA v1.1 Legal agentic work, Hallucination-Gated All-Pass Rate":"--",
+      "VIALS-AA Scientific image reasoning, pass^3":"--",
+      "MKA Multimodal agentic knowledge work, Climb WSR":"--",
+      "ATLAS-Finance-AA Agentic financial modeling, Pass Rate":"--",
+      "GDPval-AA v2.1 Agentic real-world work tasks, Elo":"--",
+      "AA-3D v2 Agentic interactive 3D experiences, Elo":"--",
+      "Code2Video-AA Product and brand videos designed in code, Elo":"--",
+      "CritPt v2 (Hard Subset) Physics reasoning":"--",
+      "MLCR-AA Medical long context reasoning":"--",
+      "MMMU-Pro Visual reasoning":"--",
+      "FrontierCode 1.1 Agentic software engineering in open-source repositories":"--",
+      "HealthBench Health conversations, length-adjusted":"--",
+      "HealthBench Professional Clinician conversations, length-adjusted":"--",
+      "AA-CalendarBench Agentic calendar assistant, pass^5":"--",
+      "TinkerBench-AA Agentic model fine-tuning, Pareto Lift Score":"--",
+      "EnterpriseOps-Gym-AA Agentic business operations":"--",
+      "Humanity's Last Exam Reasoning & knowledge":"--",
+      "AA-LCR v1.1 Long context reasoning":"--",
+      "SciCode Coding":"--",
+      "CritPt Physics reasoning":"--",
+      "ITBench-AA Kubernetes incident root-cause analysis":"--",
+      "Terminal-Bench Hard Agentic coding & terminal use":"--",
+      "Terminal-Bench 2.1 Agentic coding & terminal use":"--",
+      "Terminal-Bench 4.0 Agentic coding & terminal use":"--",
+      "\ud835\udf0f\u00b2-Bench Telecom Agentic tool use":"--",
+      "GPQA Diamond Scientific reasoning":"--",
+      "IFBench Instruction following":"--",
+      "\ud835\udf0f\u00b3-Banking Agentic tool use":"--",
+      "APEX-Agents-AA Long-horizon agentic tasks":"--",
+      "LiveCodeBench Coding":"--",
+      "AIME 2025 Competition math":"--",
+      "Cost per Task USD":"$0.91",
+      "Input Price USD\/1M Tokens":"$0.10",
+      "Output Price USD\/1M Tokens":"$0.50",
+      "Cache Hit Price USD\/1M Tokens":"$0.01",
+      "Cache Write Price USD\/1M Tokens":"--",
+      "Time per Task Minutes":"17.2",
+      "Average tok\/s":"267",
+      "First Answer Token (s)":"32.04",
+      "First Token (s)":"32.04",
+      "Context Window":"4M",
+      "License":"Proprietary",
+      "Further Analysis":"Model Providers"
+    },
+    "input_cost_per_1m":0.1,
+    "output_cost_per_1m":0.5,
+    "blended_cost_per_1m":0.26,
+    "latency_seconds":null,
+    "latency_first_token":null,
+    "latency_p5":null,
+    "latency_p25":null,
+    "latency_p75":null,
+    "latency_p95":null,
+    "total_response_time":null,
+    "reasoning_time":null,
+    "tokens_per_second":null,
+    "speed_p5":null,
+    "speed_p25":null,
+    "speed_p75":null,
+    "speed_p95":null,
+    "cache_read_cost_per_1m":null,
+    "cache_write_cost_per_1m":null,
+    "intelligence_score":37.0,
+    "coding_score":null,
+    "aa_official_coding_index":null,
+    "reasoning_score":null,
+    "multimodal_score":null,
+    "arena_elo":null,
+    "gdpval":null,
+    "terminalbench_hard":null,
+    "tau2":null,
+    "lcr":null,
+    "omniscience":null,
+    "omniscience_hallucination":null,
+    "hle":null,
+    "gpqa":null,
+    "scicode":null,
+    "ifbench":null,
+    "aime25":null,
+    "critpt":null,
+    "mmmu_pro":null,
+    "livecodebench":null,
+    "omniscience_index":null,
+    "terminalbench_v21":null,
+    "tau3_banking":null,
+    "apex_agents":null,
+    "itbench":null,
+    "sources":[
+      "Artificial Analysis"
+    ],
+    "source_count":1,
+    "data_tier":1,
+    "aggregation_method":"single_source",
+    "benchmark_breakdown":{
+      "Artificial Analysis":{
+        "intelligence_score":37.0
+      }
+    },
+    "confidence_score":0.688,
+    "performance_index":37.0,
+    "cost_index":99.74,
+    "speed_index":null,
+    "coverage_score":12.5,
+    "perf_source_count":2,
+    "confidence_factor":0.5,
+    "adjusted_performance":37.0,
+    "composite_index":60.53,
+    "raw_efficiency":142.3076923077,
+    "efficiency_score":90.32,
+    "performance_rank":19.0,
+    "value_rank":18.0,
+    "efficiency_rank":4.0,
+    "global_rank":18.0,
+    "model_family":"SubQ",
+    "family_order":10005,
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -2453,7 +2904,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":17,
+    "source_rank":20,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/glm-5-4",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/glm-5-4\/providers",
     "source_details":{
@@ -2507,10 +2958,10 @@
       "Output Price USD\/1M Tokens":"$4.40",
       "Cache Hit Price USD\/1M Tokens":"$0.26",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"14.8",
-      "Average tok\/s":"98",
-      "First Answer Token (s)":"40.20",
-      "First Token (s)":"2.86",
+      "Time per Task Minutes":"14.3",
+      "Average tok\/s":"102",
+      "First Answer Token (s)":"37.13",
+      "First Token (s)":"2.74",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -2580,14 +3031,14 @@
     "adjusted_performance":37.0,
     "composite_index":59.65,
     "raw_efficiency":14.2307692308,
-    "efficiency_score":42.86,
-    "performance_rank":17.0,
-    "value_rank":17.0,
-    "efficiency_rank":17.0,
-    "global_rank":17.0,
+    "efficiency_score":45.16,
+    "performance_rank":20.0,
+    "value_rank":20.0,
+    "efficiency_rank":18.0,
+    "global_rank":20.0,
     "model_family":"GLM",
     "family_order":50004,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -2603,7 +3054,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":18,
+    "source_rank":21,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/muse-ember-1-1",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/muse-ember-1-1\/providers",
     "source_details":{
@@ -2657,10 +3108,10 @@
       "Output Price USD\/1M Tokens":"$0.35",
       "Cache Hit Price USD\/1M Tokens":"$0.002",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"6.6",
-      "Average tok\/s":"273",
-      "First Answer Token (s)":"12.42",
-      "First Token (s)":"12.42",
+      "Time per Task Minutes":"6.3",
+      "Average tok\/s":"288",
+      "First Answer Token (s)":"11.07",
+      "First Token (s)":"11.07",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -2730,14 +3181,14 @@
     "adjusted_performance":37.0,
     "composite_index":60.56,
     "raw_efficiency":203.2967032967,
-    "efficiency_score":96.43,
-    "performance_rank":18.0,
-    "value_rank":15.0,
+    "efficiency_score":96.77,
+    "performance_rank":21.0,
+    "value_rank":17.0,
     "efficiency_rank":2.0,
-    "global_rank":15.0,
+    "global_rank":17.0,
     "model_family":"Muse",
     "family_order":10001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -2753,7 +3204,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":19,
+    "source_rank":22,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/mistral-5-0-flash",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/mistral-5-0-flash\/providers",
     "source_details":{
@@ -2807,9 +3258,9 @@
       "Output Price USD\/1M Tokens":"$0.60",
       "Cache Hit Price USD\/1M Tokens":"$0.025",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"12.0",
-      "Average tok\/s":"188",
-      "First Answer Token (s)":"45.91",
+      "Time per Task Minutes":"13.0",
+      "Average tok\/s":"173",
+      "First Answer Token (s)":"44.88",
       "First Token (s)":"1.20",
       "Context Window":"1M",
       "License":"Open",
@@ -2880,14 +3331,14 @@
     "adjusted_performance":37.0,
     "composite_index":60.49,
     "raw_efficiency":101.0928961749,
-    "efficiency_score":85.71,
-    "performance_rank":19.0,
-    "value_rank":16.0,
-    "efficiency_rank":5.0,
-    "global_rank":16.0,
+    "efficiency_score":83.87,
+    "performance_rank":22.0,
+    "value_rank":19.0,
+    "efficiency_rank":6.0,
+    "global_rank":19.0,
     "model_family":"Mistral",
     "family_order":5,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -2903,7 +3354,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":20,
+    "source_rank":23,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/step-5",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/step-5\/providers",
     "source_details":{
@@ -2957,10 +3408,10 @@
       "Output Price USD\/1M Tokens":"$2.70",
       "Cache Hit Price USD\/1M Tokens":"$0.10",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"7.0",
-      "Average tok\/s":"148",
-      "First Answer Token (s)":"29.52",
-      "First Token (s)":"0.81",
+      "Time per Task Minutes":"6.5",
+      "Average tok\/s":"158",
+      "First Answer Token (s)":"24.20",
+      "First Token (s)":"0.76",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -3030,14 +3481,14 @@
     "adjusted_performance":36.0,
     "composite_index":59.37,
     "raw_efficiency":21.4285714286,
-    "efficiency_score":60.71,
-    "performance_rank":20.0,
-    "value_rank":18.0,
-    "efficiency_rank":12.0,
-    "global_rank":18.0,
+    "efficiency_score":61.29,
+    "performance_rank":23.0,
+    "value_rank":21.0,
+    "efficiency_rank":13.0,
+    "global_rank":21.0,
     "model_family":"Step",
     "family_order":5,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -3053,7 +3504,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":21,
+    "source_rank":24,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/amazon-ergo",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/amazon-ergo\/providers",
     "source_details":{
@@ -3108,9 +3559,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.03",
       "Cache Write Price USD\/1M Tokens":"$1.25",
       "Time per Task Minutes":"8.9",
-      "Average tok\/s":"349",
-      "First Answer Token (s)":"18.39",
-      "First Token (s)":"18.39",
+      "Average tok\/s":"348",
+      "First Answer Token (s)":"17.18",
+      "First Token (s)":"17.18",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -3180,14 +3631,14 @@
     "adjusted_performance":35.0,
     "composite_index":58.7,
     "raw_efficiency":19.4444444444,
-    "efficiency_score":53.57,
-    "performance_rank":21.0,
-    "value_rank":19.0,
-    "efficiency_rank":14.0,
-    "global_rank":19.0,
+    "efficiency_score":54.84,
+    "performance_rank":24.0,
+    "value_rank":22.0,
+    "efficiency_rank":15.0,
+    "global_rank":22.0,
     "model_family":"Amazon",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -3203,7 +3654,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":22,
+    "source_rank":25,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/claude-haiku-5-5",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/claude-haiku-5-5\/providers",
     "source_details":{
@@ -3257,10 +3708,10 @@
       "Output Price USD\/1M Tokens":"$0.50",
       "Cache Hit Price USD\/1M Tokens":"$0.01",
       "Cache Write Price USD\/1M Tokens":"$0.13",
-      "Time per Task Minutes":"18.1",
-      "Average tok\/s":"259",
-      "First Answer Token (s)":"166.18",
-      "First Token (s)":"166.18",
+      "Time per Task Minutes":"18.0",
+      "Average tok\/s":"260",
+      "First Answer Token (s)":"167.09",
+      "First Token (s)":"167.09",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -3335,14 +3786,14 @@
     "adjusted_performance":34.0,
     "composite_index":58.65,
     "raw_efficiency":130.7692307692,
-    "efficiency_score":89.29,
-    "performance_rank":22.0,
-    "value_rank":20.0,
-    "efficiency_rank":4.0,
-    "global_rank":20.0,
+    "efficiency_score":87.1,
+    "performance_rank":25.0,
+    "value_rank":23.0,
+    "efficiency_rank":5.0,
+    "global_rank":23.0,
     "model_family":"Claude Haiku",
     "family_order":50005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -3358,7 +3809,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":23,
+    "source_rank":26,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/grok-4-7",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/grok-4-7\/providers",
     "source_details":{
@@ -3412,10 +3863,10 @@
       "Output Price USD\/1M Tokens":"$6.00",
       "Cache Hit Price USD\/1M Tokens":"$0.50",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"23.2",
-      "Average tok\/s":"85",
-      "First Answer Token (s)":"58.56",
-      "First Token (s)":"58.56",
+      "Time per Task Minutes":"25.3",
+      "Average tok\/s":"78",
+      "First Answer Token (s)":"54.72",
+      "First Token (s)":"54.72",
       "Context Window":"500k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -3491,14 +3942,14 @@
     "adjusted_performance":34.0,
     "composite_index":57.4,
     "raw_efficiency":9.4444444444,
-    "efficiency_score":25.0,
-    "performance_rank":23.0,
-    "value_rank":23.0,
-    "efficiency_rank":22.0,
-    "global_rank":23.0,
+    "efficiency_score":25.81,
+    "performance_rank":26.0,
+    "value_rank":26.0,
+    "efficiency_rank":24.0,
+    "global_rank":26.0,
     "model_family":"Grok",
     "family_order":40007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -3514,7 +3965,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":24,
+    "source_rank":27,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/mistral-5-0-nano",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/mistral-5-0-nano\/providers",
     "source_details":{
@@ -3563,15 +4014,15 @@
       "APEX-Agents-AA Long-horizon agentic tasks":"--",
       "LiveCodeBench Coding":"--",
       "AIME 2025 Competition math":"--",
-      "Cost per Task USD":"$0.56",
+      "Cost per Task USD":"$0.58",
       "Input Price USD\/1M Tokens":"$0.10",
       "Output Price USD\/1M Tokens":"$0.30",
       "Cache Hit Price USD\/1M Tokens":"$0.0125",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"6.8",
-      "Average tok\/s":"331",
-      "First Answer Token (s)":"25.49",
-      "First Token (s)":"1.05",
+      "Time per Task Minutes":"7.2",
+      "Average tok\/s":"316",
+      "First Answer Token (s)":"24.02",
+      "First Token (s)":"1.03",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -3641,14 +4092,14 @@
     "adjusted_performance":33.0,
     "composite_index":58.06,
     "raw_efficiency":183.3333333333,
-    "efficiency_score":92.86,
-    "performance_rank":24.0,
-    "value_rank":22.0,
+    "efficiency_score":93.55,
+    "performance_rank":27.0,
+    "value_rank":25.0,
     "efficiency_rank":3.0,
-    "global_rank":22.0,
+    "global_rank":25.0,
     "model_family":"Mistral",
     "family_order":5,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -3664,7 +4115,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":25,
+    "source_rank":28,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/tencent-hy4",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/tencent-hy4\/providers",
     "source_details":{
@@ -3720,8 +4171,8 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"14.6",
       "Average tok\/s":"98",
-      "First Answer Token (s)":"69.01",
-      "First Token (s)":"2.50",
+      "First Answer Token (s)":"61.04",
+      "First Token (s)":"2.64",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -3791,14 +4242,14 @@
     "adjusted_performance":32.0,
     "composite_index":56.94,
     "raw_efficiency":21.3618157543,
-    "efficiency_score":57.14,
-    "performance_rank":25.0,
-    "value_rank":24.0,
-    "efficiency_rank":13.0,
-    "global_rank":24.0,
+    "efficiency_score":58.06,
+    "performance_rank":28.0,
+    "value_rank":27.0,
+    "efficiency_rank":14.0,
+    "global_rank":27.0,
     "model_family":"Tencent",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -3814,7 +4265,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":26,
+    "source_rank":29,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/muse-glimmer-1-5",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/muse-glimmer-1-5\/providers",
     "source_details":{
@@ -3942,13 +4393,13 @@
     "composite_index":null,
     "raw_efficiency":null,
     "efficiency_score":null,
-    "performance_rank":26.0,
+    "performance_rank":29.0,
     "value_rank":null,
     "efficiency_rank":null,
     "global_rank":null,
     "model_family":"Muse",
     "family_order":10005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -3964,7 +4415,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":27,
+    "source_rank":30,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ling-3-2-flash",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ling-3-2-flash\/providers",
     "source_details":{
@@ -4018,10 +4469,10 @@
       "Output Price USD\/1M Tokens":"$0.22",
       "Cache Hit Price USD\/1M Tokens":"$0.015",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"42.9",
-      "Average tok\/s":"104",
-      "First Answer Token (s)":"26.82",
-      "First Token (s)":"3.20",
+      "Time per Task Minutes":"40.0",
+      "Average tok\/s":"112",
+      "First Answer Token (s)":"27.07",
+      "First Token (s)":"3.44",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -4092,13 +4543,13 @@
     "composite_index":55.58,
     "raw_efficiency":218.045112782,
     "efficiency_score":100.0,
-    "performance_rank":27.0,
-    "value_rank":25.0,
+    "performance_rank":30.0,
+    "value_rank":28.0,
     "efficiency_rank":1.0,
-    "global_rank":25.0,
+    "global_rank":28.0,
     "model_family":"Ling",
     "family_order":30002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -4114,7 +4565,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":28,
+    "source_rank":31,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ernie-5-5-flash",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ernie-5-5-flash\/providers",
     "source_details":{
@@ -4168,10 +4619,10 @@
       "Output Price USD\/1M Tokens":"$1.13",
       "Cache Hit Price USD\/1M Tokens":"$0.028",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"14.9",
-      "Average tok\/s":"167",
-      "First Answer Token (s)":"9.33",
-      "First Token (s)":"4.80",
+      "Time per Task Minutes":"13.9",
+      "Average tok\/s":"179",
+      "First Answer Token (s)":"10.77",
+      "First Token (s)":"6.08",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -4244,14 +4695,14 @@
     "adjusted_performance":29.0,
     "composite_index":55.39,
     "raw_efficiency":46.7741935484,
-    "efficiency_score":71.43,
-    "performance_rank":28.0,
-    "value_rank":26.0,
-    "efficiency_rank":9.0,
-    "global_rank":26.0,
+    "efficiency_score":70.97,
+    "performance_rank":31.0,
+    "value_rank":29.0,
+    "efficiency_rank":10.0,
+    "global_rank":29.0,
     "model_family":"ERNIE",
     "family_order":50005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -4267,7 +4718,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":29,
+    "source_rank":32,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/inkling-2-small",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/inkling-2-small\/providers",
     "source_details":{
@@ -4321,10 +4772,10 @@
       "Output Price USD\/1M Tokens":"$1.00",
       "Cache Hit Price USD\/1M Tokens":"$0.03",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"24.0",
-      "Average tok\/s":"138",
-      "First Answer Token (s)":"33.21",
-      "First Token (s)":"0.82",
+      "Time per Task Minutes":"22.7",
+      "Average tok\/s":"146",
+      "First Answer Token (s)":"31.31",
+      "First Token (s)":"0.78",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -4400,14 +4851,14 @@
     "adjusted_performance":28.0,
     "composite_index":54.78,
     "raw_efficiency":48.275862069,
-    "efficiency_score":75.0,
-    "performance_rank":29.0,
-    "value_rank":27.0,
-    "efficiency_rank":8.0,
-    "global_rank":27.0,
+    "efficiency_score":74.19,
+    "performance_rank":32.0,
+    "value_rank":30.0,
+    "efficiency_rank":9.0,
+    "global_rank":30.0,
     "model_family":"Inkling",
     "family_order":2,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -4423,7 +4874,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":30,
+    "source_rank":33,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/mimo-v2-6-pro",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/mimo-v2-6-pro\/providers",
     "source_details":{
@@ -4477,10 +4928,10 @@
       "Output Price USD\/1M Tokens":"$0.87",
       "Cache Hit Price USD\/1M Tokens":"$0.0036",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"50.8",
-      "Average tok\/s":"48",
-      "First Answer Token (s)":"35.31",
-      "First Token (s)":"4.20",
+      "Time per Task Minutes":"48.3",
+      "Average tok\/s":"50",
+      "First Answer Token (s)":"30.23",
+      "First Token (s)":"5.69",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -4555,14 +5006,14 @@
     "adjusted_performance":27.0,
     "composite_index":54.15,
     "raw_efficiency":44.5544554455,
-    "efficiency_score":67.86,
-    "performance_rank":30.0,
-    "value_rank":28.0,
-    "efficiency_rank":10.0,
-    "global_rank":28.0,
+    "efficiency_score":67.74,
+    "performance_rank":33.0,
+    "value_rank":31.0,
+    "efficiency_rank":11.0,
+    "global_rank":31.0,
     "model_family":"MiMo-V2.6-Pro",
     "family_order":20006,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -4578,7 +5029,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":31,
+    "source_rank":34,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/glm-5-3-flash",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/glm-5-3-flash\/providers",
     "source_details":{
@@ -4632,10 +5083,10 @@
       "Output Price USD\/1M Tokens":"$0.50",
       "Cache Hit Price USD\/1M Tokens":"$0.03",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"36.3",
-      "Average tok\/s":"61",
-      "First Answer Token (s)":"80.80",
-      "First Token (s)":"2.00",
+      "Time per Task Minutes":"34.6",
+      "Average tok\/s":"64",
+      "First Answer Token (s)":"81.82",
+      "First Token (s)":"1.99",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -4713,14 +5164,14 @@
     "adjusted_performance":26.0,
     "composite_index":53.64,
     "raw_efficiency":89.6551724138,
-    "efficiency_score":82.14,
-    "performance_rank":31.0,
-    "value_rank":29.0,
-    "efficiency_rank":6.0,
-    "global_rank":29.0,
+    "efficiency_score":80.65,
+    "performance_rank":34.0,
+    "value_rank":32.0,
+    "efficiency_rank":7.0,
+    "global_rank":32.0,
     "model_family":"GLM",
     "family_order":50003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -4736,7 +5187,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":32,
+    "source_rank":35,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/mistral-large-4",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/mistral-large-4\/providers",
     "source_details":{
@@ -4790,10 +5241,10 @@
       "Output Price USD\/1M Tokens":"$2.10",
       "Cache Hit Price USD\/1M Tokens":"$0.07",
       "Cache Write Price USD\/1M Tokens":"$0.70",
-      "Time per Task Minutes":"15.2",
-      "Average tok\/s":"110",
-      "First Answer Token (s)":"34.12",
-      "First Token (s)":"1.88",
+      "Time per Task Minutes":"14.8",
+      "Average tok\/s":"113",
+      "First Answer Token (s)":"34.52",
+      "First Token (s)":"2.21",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -4864,13 +5315,13 @@
     "composite_index":52.03,
     "raw_efficiency":19.0476190476,
     "efficiency_score":null,
-    "performance_rank":32.0,
-    "value_rank":32.0,
+    "performance_rank":35.0,
+    "value_rank":35.0,
     "efficiency_rank":null,
-    "global_rank":32.0,
+    "global_rank":35.0,
     "model_family":"Mistral",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -4886,7 +5337,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":33,
+    "source_rank":36,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gpt-6-luna",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gpt-6-luna\/providers",
     "source_details":{
@@ -4940,10 +5391,10 @@
       "Output Price USD\/1M Tokens":"$0.50",
       "Cache Hit Price USD\/1M Tokens":"$0.01",
       "Cache Write Price USD\/1M Tokens":"$0.13",
-      "Time per Task Minutes":"10.8",
-      "Average tok\/s":"139",
-      "First Answer Token (s)":"69.72",
-      "First Token (s)":"69.72",
+      "Time per Task Minutes":"10.4",
+      "Average tok\/s":"144",
+      "First Answer Token (s)":"58.00",
+      "First Token (s)":"58.00",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -5019,13 +5470,13 @@
     "composite_index":52.4,
     "raw_efficiency":92.3076923077,
     "efficiency_score":null,
-    "performance_rank":33.0,
-    "value_rank":31.0,
+    "performance_rank":36.0,
+    "value_rank":34.0,
     "efficiency_rank":null,
-    "global_rank":31.0,
+    "global_rank":34.0,
     "model_family":"GPT Luna",
     "family_order":6,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -5041,7 +5492,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":34,
+    "source_rank":37,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen4-35b-a3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen4-35b-a3b\/providers",
     "source_details":{
@@ -5095,10 +5546,10 @@
       "Output Price USD\/1M Tokens":"$0.36",
       "Cache Hit Price USD\/1M Tokens":"$0.003",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"46.4",
-      "Average tok\/s":"100",
-      "First Answer Token (s)":"43.84",
-      "First Token (s)":"2.66",
+      "Time per Task Minutes":"46.0",
+      "Average tok\/s":"101",
+      "First Answer Token (s)":"39.14",
+      "First Token (s)":"2.65",
       "Context Window":"984k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -5169,13 +5620,13 @@
     "composite_index":52.43,
     "raw_efficiency":133.3333333333,
     "efficiency_score":null,
-    "performance_rank":34.0,
-    "value_rank":30.0,
+    "performance_rank":37.0,
+    "value_rank":33.0,
     "efficiency_rank":null,
-    "global_rank":30.0,
+    "global_rank":33.0,
     "model_family":"Qwen",
     "family_order":400350003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -5191,7 +5642,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":35,
+    "source_rank":38,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/solar-mini-4-5",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/solar-mini-4-5\/providers",
     "source_details":{
@@ -5245,10 +5696,10 @@
       "Output Price USD\/1M Tokens":"$0.40",
       "Cache Hit Price USD\/1M Tokens":"$0.01",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"15.3",
-      "Average tok\/s":"246",
-      "First Answer Token (s)":"22.74",
-      "First Token (s)":"1.86",
+      "Time per Task Minutes":"15.4",
+      "Average tok\/s":"244",
+      "First Answer Token (s)":"21.55",
+      "First Token (s)":"1.89",
       "Context Window":"524k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -5319,13 +5770,13 @@
     "composite_index":51.79,
     "raw_efficiency":104.5454545455,
     "efficiency_score":null,
-    "performance_rank":35.0,
-    "value_rank":33.0,
+    "performance_rank":38.0,
+    "value_rank":36.0,
     "efficiency_rank":null,
-    "global_rank":33.0,
+    "global_rank":36.0,
     "model_family":"Solar",
     "family_order":40005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -5341,7 +5792,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":36,
+    "source_rank":39,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/tencent-hy4-flash",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/tencent-hy4-flash\/providers",
     "source_details":{
@@ -5395,10 +5846,10 @@
       "Output Price USD\/1M Tokens":"$0.28",
       "Cache Hit Price USD\/1M Tokens":"$0.003",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"6.5",
-      "Average tok\/s":"121",
-      "First Answer Token (s)":"35.42",
-      "First Token (s)":"3.68",
+      "Time per Task Minutes":"6.4",
+      "Average tok\/s":"123",
+      "First Answer Token (s)":"32.42",
+      "First Token (s)":"3.65",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -5469,13 +5920,13 @@
     "composite_index":51.19,
     "raw_efficiency":142.8571428571,
     "efficiency_score":null,
-    "performance_rank":36.0,
-    "value_rank":34.0,
+    "performance_rank":39.0,
+    "value_rank":37.0,
     "efficiency_rank":null,
-    "global_rank":34.0,
+    "global_rank":37.0,
     "model_family":"Tencent",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -5491,7 +5942,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":37,
+    "source_rank":40,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/inkling-2-mini",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/inkling-2-mini\/providers",
     "source_details":{
@@ -5545,10 +5996,10 @@
       "Output Price USD\/1M Tokens":"$0.50",
       "Cache Hit Price USD\/1M Tokens":"$0.015",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"39.4",
-      "Average tok\/s":"94",
-      "First Answer Token (s)":"68.06",
-      "First Token (s)":"2.70",
+      "Time per Task Minutes":"38.3",
+      "Average tok\/s":"96",
+      "First Answer Token (s)":"56.49",
+      "First Token (s)":"3.95",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -5620,13 +6071,13 @@
     "composite_index":49.27,
     "raw_efficiency":65.5172413793,
     "efficiency_score":null,
-    "performance_rank":37.0,
-    "value_rank":35.0,
+    "performance_rank":40.0,
+    "value_rank":38.0,
     "efficiency_rank":null,
-    "global_rank":35.0,
+    "global_rank":38.0,
     "model_family":"Inkling",
     "family_order":2,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -5642,7 +6093,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":38,
+    "source_rank":41,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/reflection-beam",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/reflection-beam\/providers",
     "source_details":{
@@ -5691,22 +6142,22 @@
       "APEX-Agents-AA Long-horizon agentic tasks":"--",
       "LiveCodeBench Coding":"--",
       "AIME 2025 Competition math":"--",
-      "Cost per Task USD":"$0.41",
-      "Input Price USD\/1M Tokens":"$0.40",
-      "Output Price USD\/1M Tokens":"$1.20",
+      "Cost per Task USD":"$0.50",
+      "Input Price USD\/1M Tokens":"$0.35",
+      "Output Price USD\/1M Tokens":"$1.10",
       "Cache Hit Price USD\/1M Tokens":"$0.04",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"1.7",
-      "Average tok\/s":"377",
-      "First Answer Token (s)":"6.11",
-      "First Token (s)":"0.74",
+      "Time per Task Minutes":"1.6",
+      "Average tok\/s":"399",
+      "First Answer Token (s)":"4.42",
+      "First Token (s)":"0.72",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
     },
-    "input_cost_per_1m":0.4,
-    "output_cost_per_1m":1.2,
-    "blended_cost_per_1m":0.72,
+    "input_cost_per_1m":0.35,
+    "output_cost_per_1m":1.1,
+    "blended_cost_per_1m":0.65,
     "latency_seconds":null,
     "latency_first_token":null,
     "latency_p5":null,
@@ -5766,22 +6217,22 @@
     },
     "confidence_score":0.75,
     "performance_index":15.0,
-    "cost_index":99.28,
+    "cost_index":99.35,
     "speed_index":null,
     "coverage_score":31.2,
     "perf_source_count":3,
     "confidence_factor":0.75,
     "adjusted_performance":15.0,
-    "composite_index":46.6,
-    "raw_efficiency":20.8333333333,
+    "composite_index":46.63,
+    "raw_efficiency":23.0769230769,
     "efficiency_score":null,
-    "performance_rank":38.0,
-    "value_rank":36.0,
+    "performance_rank":41.0,
+    "value_rank":39.0,
     "efficiency_rank":null,
-    "global_rank":36.0,
+    "global_rank":39.0,
     "model_family":"Beam",
     "family_order":10000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -5797,7 +6248,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":39,
+    "source_rank":42,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-5-super-vl",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-5-super-vl\/providers",
     "source_details":{
@@ -5851,10 +6302,10 @@
       "Output Price USD\/1M Tokens":"$0.50",
       "Cache Hit Price USD\/1M Tokens":"$0.04",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"4.9",
-      "Average tok\/s":"376",
-      "First Answer Token (s)":"9.00",
-      "First Token (s)":"0.78",
+      "Time per Task Minutes":"4.8",
+      "Average tok\/s":"381",
+      "First Answer Token (s)":"7.38",
+      "First Token (s)":"0.69",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -5930,13 +6381,13 @@
     "composite_index":45.52,
     "raw_efficiency":44.8275862069,
     "efficiency_score":null,
-    "performance_rank":39.0,
-    "value_rank":37.0,
+    "performance_rank":42.0,
+    "value_rank":40.0,
     "efficiency_rank":null,
-    "global_rank":37.0,
+    "global_rank":40.0,
     "model_family":"Nemotron",
     "family_order":30005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -5952,7 +6403,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":40,
+    "source_rank":43,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/command-a-plus",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/command-a-plus\/providers",
     "source_details":{
@@ -6006,9 +6457,9 @@
       "Output Price USD\/1M Tokens":"$0.00",
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"3.4",
-      "Average tok\/s":"172",
-      "First Answer Token (s)":"16.39",
+      "Time per Task Minutes":"3.3",
+      "Average tok\/s":"180",
+      "First Answer Token (s)":"12.40",
       "First Token (s)":"0.95",
       "Context Window":"192k",
       "License":"Open",
@@ -6089,13 +6540,13 @@
     "composite_index":41.25,
     "raw_efficiency":9999.0,
     "efficiency_score":null,
-    "performance_rank":40.0,
-    "value_rank":38.0,
+    "performance_rank":43.0,
+    "value_rank":41.0,
     "efficiency_rank":null,
-    "global_rank":38.0,
+    "global_rank":41.0,
     "model_family":"Cohere Command",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -6111,7 +6562,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":41,
+    "source_rank":44,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/north-mini-code",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/north-mini-code\/providers",
     "source_details":{
@@ -6165,10 +6616,10 @@
       "Output Price USD\/1M Tokens":"$0.00",
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
-      "Time per Task Minutes":"2.5",
-      "Average tok\/s":"205",
-      "First Answer Token (s)":"50.88",
-      "First Token (s)":"2.56",
+      "Time per Task Minutes":"2.4",
+      "Average tok\/s":"215",
+      "First Answer Token (s)":"48.31",
+      "First Token (s)":"2.60",
       "Context Window":"256k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -6248,13 +6699,13 @@
     "composite_index":39.37,
     "raw_efficiency":9999.0,
     "efficiency_score":null,
-    "performance_rank":41.0,
-    "value_rank":39.0,
+    "performance_rank":44.0,
+    "value_rank":42.0,
     "efficiency_rank":null,
-    "global_rank":39.0,
+    "global_rank":42.0,
     "model_family":"North",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -6270,7 +6721,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":141,
+    "source_rank":144,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/a-x-k2",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/a-x-k2\/providers",
     "source_details":{
@@ -6410,7 +6861,7 @@
     "global_rank":null,
     "model_family":"A.X-K2",
     "family_order":2,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -6426,7 +6877,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":197,
+    "source_rank":200,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/agnes-2-5-pro-theta",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/agnes-2-5-pro-theta\/providers",
     "source_details":{
@@ -6481,9 +6932,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.01",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"144",
-      "First Answer Token (s)":"11.37",
-      "First Token (s)":"4.61",
+      "Average tok\/s":"147",
+      "First Answer Token (s)":"9.25",
+      "First Token (s)":"3.85",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -6564,7 +7015,7 @@
     "global_rank":null,
     "model_family":"Agnes",
     "family_order":20005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -6580,7 +7031,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":101,
+    "source_rank":104,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/apertus-70b-instruct",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/apertus-70b-instruct\/providers",
     "source_details":{
@@ -6718,7 +7169,7 @@
     "global_rank":null,
     "model_family":"Apertus",
     "family_order":70,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -6734,7 +7185,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":148,
+    "source_rank":151,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/apertus-8b-instruct",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/apertus-8b-instruct\/providers",
     "source_details":{
@@ -6872,7 +7323,7 @@
     "global_rank":null,
     "model_family":"Apertus",
     "family_order":8,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -6888,7 +7339,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":48,
+    "source_rank":51,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/apodex-1-1",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/apodex-1-1\/providers",
     "source_details":{
@@ -6943,9 +7394,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.03",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"127",
-      "First Answer Token (s)":"20.41",
-      "First Token (s)":"2.30",
+      "Average tok\/s":"116",
+      "First Answer Token (s)":"20.24",
+      "First Token (s)":"2.36",
       "Context Window":"256k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -7029,7 +7480,7 @@
     "global_rank":null,
     "model_family":"Apodex",
     "family_order":10001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -7045,7 +7496,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":171,
+    "source_rank":174,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/apriel-v1-6-15b-thinker",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/apriel-v1-6-15b-thinker\/providers",
     "source_details":{
@@ -7182,7 +7633,7 @@
     "global_rank":null,
     "model_family":"Apriel-v1.6-15B-Thinker",
     "family_order":100060015,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -7198,7 +7649,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":106,
+    "source_rank":109,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/astra-for-law-6-2",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/astra-for-law-6-2\/providers",
     "source_details":{
@@ -7329,7 +7780,7 @@
     "global_rank":null,
     "model_family":"Astra",
     "family_order":60002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -7345,7 +7796,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":207,
+    "source_rank":210,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/reflection-beam-2-0-pre-rl-checkpoint",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/reflection-beam-2-0-pre-rl-checkpoint\/providers",
     "source_details":{
@@ -7478,7 +7929,7 @@
     "global_rank":null,
     "model_family":"Beam",
     "family_order":20000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -7494,7 +7945,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":139,
+    "source_rank":142,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/celeris-1",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/celeris-1\/providers",
     "source_details":{
@@ -7549,9 +8000,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.02",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"741",
-      "First Answer Token (s)":"1.27",
-      "First Token (s)":"1.27",
+      "Average tok\/s":"748",
+      "First Answer Token (s)":"1.15",
+      "First Token (s)":"1.15",
       "Context Window":"131k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -7633,7 +8084,7 @@
     "global_rank":null,
     "model_family":"Celeris-1",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -7649,7 +8100,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":205,
+    "source_rank":208,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/cogito-v2-1",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/cogito-v2-1\/providers",
     "source_details":{
@@ -7787,7 +8238,7 @@
     "global_rank":null,
     "model_family":"Cogito",
     "family_order":20001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -7803,7 +8254,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":183,
+    "source_rank":186,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/deephermes-3-llama-3-1-8b-preview",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/deephermes-3-llama-3-1-8b-preview\/providers",
     "source_details":{
@@ -7937,7 +8388,7 @@
     "global_rank":null,
     "model_family":"Llama",
     "family_order":3000300010008,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -7953,7 +8404,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":173,
+    "source_rank":176,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/deephermes-3-mistral-24b-preview",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/deephermes-3-mistral-24b-preview\/providers",
     "source_details":{
@@ -8087,7 +8538,7 @@
     "global_rank":null,
     "model_family":"Mistral",
     "family_order":30024,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -8103,7 +8554,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":133,
+    "source_rank":136,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/deepseek-v4-flash-vision",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/deepseek-v4-flash-vision\/providers",
     "source_details":{
@@ -8158,9 +8609,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.014",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"214",
-      "First Answer Token (s)":"33.62",
-      "First Token (s)":"1.89",
+      "Average tok\/s":"218",
+      "First Answer Token (s)":"29.32",
+      "First Token (s)":"1.94",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -8242,7 +8693,7 @@
     "global_rank":null,
     "model_family":"DeepSeek",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -8258,7 +8709,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":144,
+    "source_rank":147,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/deepseek-v4-pro",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/deepseek-v4-pro\/providers",
     "source_details":{
@@ -8313,9 +8764,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.044",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"94",
-      "First Answer Token (s)":"43.46",
-      "First Token (s)":"2.57",
+      "Average tok\/s":"97",
+      "First Answer Token (s)":"42.33",
+      "First Token (s)":"2.67",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -8398,7 +8849,7 @@
     "global_rank":null,
     "model_family":"DeepSeek",
     "family_order":40813,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -8414,7 +8865,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":188,
+    "source_rank":191,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/diffusiongemma-26b-a4b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/diffusiongemma-26b-a4b\/providers",
     "source_details":{
@@ -8551,7 +9002,7 @@
     "global_rank":null,
     "model_family":"Gemini",
     "family_order":260004,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -8567,7 +9018,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":177,
+    "source_rank":180,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ernie-4-5-300b-a47b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ernie-4-5-300b-a47b\/providers",
     "source_details":{
@@ -8704,7 +9155,7 @@
     "global_rank":null,
     "model_family":"ERNIE",
     "family_order":4000503000047,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -8720,7 +9171,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":169,
+    "source_rank":172,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ernie-5-0-thinking-preview",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ernie-5-0-thinking-preview\/providers",
     "source_details":{
@@ -8857,7 +9308,7 @@
     "global_rank":null,
     "model_family":"ERNIE",
     "family_order":50000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -8873,7 +9324,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":84,
+    "source_rank":87,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/exaone-4-5-33b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/exaone-4-5-33b\/providers",
     "source_details":{
@@ -9004,7 +9455,7 @@
     "global_rank":null,
     "model_family":"EXAONE",
     "family_order":400050033,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -9020,7 +9471,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":142,
+    "source_rank":145,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/exaone-4-0-1-2b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/exaone-4-0-1-2b\/providers",
     "source_details":{
@@ -9158,7 +9609,7 @@
     "global_rank":null,
     "model_family":"Exaone",
     "family_order":4000000010002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -9174,7 +9625,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":190,
+    "source_rank":193,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/falcon-h1r-7b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/falcon-h1r-7b\/providers",
     "source_details":{
@@ -9312,7 +9763,7 @@
     "global_rank":null,
     "model_family":"Falcon-H1R-7B",
     "family_order":10007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -9328,7 +9779,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":187,
+    "source_rank":190,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/g9v3-39a5b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/g9v3-39a5b\/providers",
     "source_details":{
@@ -9467,7 +9918,7 @@
     "global_rank":null,
     "model_family":"G9v3-39A5B",
     "family_order":9000300390005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -9483,7 +9934,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":76,
+    "source_rank":79,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/g9v3-3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/g9v3-3b\/providers",
     "source_details":{
@@ -9618,7 +10069,7 @@
     "global_rank":null,
     "model_family":"G9v3-3B",
     "family_order":900030003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -9634,7 +10085,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":109,
+    "source_rank":112,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gpt-5-3-codex",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gpt-5-3-codex\/providers",
     "source_details":{
@@ -9689,9 +10140,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.17",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"90",
-      "First Answer Token (s)":"38.76",
-      "First Token (s)":"38.76",
+      "Average tok\/s":"97",
+      "First Answer Token (s)":"36.29",
+      "First Token (s)":"36.29",
       "Context Window":"400k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -9772,7 +10223,7 @@
     "global_rank":null,
     "model_family":"GPT Codex",
     "family_order":50003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -9788,7 +10239,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":189,
+    "source_rank":192,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gpt-5-5-instant-06-26",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gpt-5-5-instant-06-26\/providers",
     "source_details":{
@@ -9843,9 +10294,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.50",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"144",
-      "First Answer Token (s)":"1.44",
-      "First Token (s)":"1.44",
+      "Average tok\/s":"145",
+      "First Answer Token (s)":"1.33",
+      "First Token (s)":"1.33",
       "Context Window":"400k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -9927,7 +10378,7 @@
     "global_rank":null,
     "model_family":"GPT",
     "family_order":500052026,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -9943,7 +10394,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":203,
+    "source_rank":206,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gpt-5-5-pro",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gpt-5-5-pro\/providers",
     "source_details":{
@@ -10074,7 +10525,7 @@
     "global_rank":null,
     "model_family":"GPT",
     "family_order":50005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -10090,7 +10541,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":157,
+    "source_rank":160,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gpt-6-sol-daybreak-blue",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gpt-6-sol-daybreak-blue\/providers",
     "source_details":{
@@ -10221,7 +10672,7 @@
     "global_rank":null,
     "model_family":"GPT Sol",
     "family_order":6,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -10237,7 +10688,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":168,
+    "source_rank":171,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemini-3-deep-think",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemini-3-deep-think\/providers",
     "source_details":{
@@ -10368,7 +10819,7 @@
     "global_rank":null,
     "model_family":"Gemini",
     "family_order":3,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -10384,7 +10835,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":186,
+    "source_rank":189,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemini-3-1-pro-preview",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemini-3-1-pro-preview\/providers",
     "source_details":{
@@ -10439,9 +10890,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.20",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"121",
-      "First Answer Token (s)":"13.75",
-      "First Token (s)":"13.75",
+      "Average tok\/s":"124",
+      "First Answer Token (s)":"13.93",
+      "First Token (s)":"13.93",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -10527,7 +10978,7 @@
     "global_rank":null,
     "model_family":"Gemini Pro",
     "family_order":30001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -10543,7 +10994,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":49,
+    "source_rank":52,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemini-3-5-flash-lite",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemini-3-5-flash-lite\/providers",
     "source_details":{
@@ -10598,9 +11049,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.03",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"324",
-      "First Answer Token (s)":"4.36",
-      "First Token (s)":"4.36",
+      "Average tok\/s":"330",
+      "First Answer Token (s)":"4.49",
+      "First Token (s)":"4.49",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -10683,7 +11134,7 @@
     "global_rank":null,
     "model_family":"Gemini Flash",
     "family_order":30005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -10699,7 +11150,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":100,
+    "source_rank":103,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemini-4-argon",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemini-4-argon\/providers",
     "source_details":{
@@ -10754,9 +11205,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.20",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"93",
-      "First Answer Token (s)":"27.33",
-      "First Token (s)":"27.33",
+      "Average tok\/s":"91",
+      "First Answer Token (s)":"26.04",
+      "First Token (s)":"26.04",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -10837,7 +11288,7 @@
     "global_rank":null,
     "model_family":"Gemini",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -10853,7 +11304,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":47,
+    "source_rank":50,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemma-3-270m",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemma-3-270m\/providers",
     "source_details":{
@@ -10991,7 +11442,7 @@
     "global_rank":null,
     "model_family":"Gemini",
     "family_order":30270,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -11007,7 +11458,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":46,
+    "source_rank":49,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemma-4-12b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemma-4-12b\/providers",
     "source_details":{
@@ -11145,7 +11596,7 @@
     "global_rank":null,
     "model_family":"Gemini",
     "family_order":40012,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -11161,7 +11612,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":125,
+    "source_rank":128,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemma-4-26b-a4b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemma-4-26b-a4b\/providers",
     "source_details":{
@@ -11216,9 +11667,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.05",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"124",
-      "First Answer Token (s)":"21.60",
-      "First Token (s)":"0.97",
+      "Average tok\/s":"118",
+      "First Answer Token (s)":"24.30",
+      "First Token (s)":"0.86",
       "Context Window":"256k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -11304,7 +11755,7 @@
     "global_rank":null,
     "model_family":"Gemini",
     "family_order":400260004,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -11320,7 +11771,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":194,
+    "source_rank":197,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemma-4-31b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemma-4-31b\/providers",
     "source_details":{
@@ -11376,8 +11827,8 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"35",
-      "First Answer Token (s)":"22.67",
-      "First Token (s)":"1.14",
+      "First Answer Token (s)":"28.05",
+      "First Token (s)":"1.38",
       "Context Window":"256k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -11463,7 +11914,7 @@
     "global_rank":null,
     "model_family":"Gemini",
     "family_order":40031,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -11479,7 +11930,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":130,
+    "source_rank":133,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemma-4-e2b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemma-4-e2b\/providers",
     "source_details":{
@@ -11617,7 +12068,7 @@
     "global_rank":null,
     "model_family":"Gemini",
     "family_order":40002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -11633,7 +12084,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":103,
+    "source_rank":106,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gemma-4-e4b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gemma-4-e4b\/providers",
     "source_details":{
@@ -11771,7 +12222,7 @@
     "global_rank":null,
     "model_family":"Gemini",
     "family_order":40004,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -11787,7 +12238,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":105,
+    "source_rank":108,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-0-350m",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-0-350m\/providers",
     "source_details":{
@@ -11925,7 +12376,7 @@
     "global_rank":null,
     "model_family":"Granite",
     "family_order":400000350,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -11941,7 +12392,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":198,
+    "source_rank":201,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-0-h-nano-1b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-0-h-nano-1b\/providers",
     "source_details":{
@@ -12079,7 +12530,7 @@
     "global_rank":null,
     "model_family":"Granite",
     "family_order":400000001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -12095,7 +12546,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":170,
+    "source_rank":173,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-0-h-350m",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-0-h-350m\/providers",
     "source_details":{
@@ -12233,7 +12684,7 @@
     "global_rank":null,
     "model_family":"Granite",
     "family_order":400000350,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -12249,7 +12700,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":115,
+    "source_rank":118,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-0-h-small",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-0-h-small\/providers",
     "source_details":{
@@ -12387,7 +12838,7 @@
     "global_rank":null,
     "model_family":"Granite",
     "family_order":40000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -12403,7 +12854,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":67,
+    "source_rank":70,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-0-micro",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-0-micro\/providers",
     "source_details":{
@@ -12541,7 +12992,7 @@
     "global_rank":null,
     "model_family":"Granite",
     "family_order":40000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -12557,7 +13008,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":57,
+    "source_rank":60,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-2-30b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-2-30b\/providers",
     "source_details":{
@@ -12697,7 +13148,7 @@
     "global_rank":null,
     "model_family":"Granite",
     "family_order":400020030,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -12713,7 +13164,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":53,
+    "source_rank":56,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-2-3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-2-3b\/providers",
     "source_details":{
@@ -12853,7 +13304,7 @@
     "global_rank":null,
     "model_family":"Granite",
     "family_order":400020003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -12869,7 +13320,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":176,
+    "source_rank":179,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-2-8b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/granite-4-2-8b\/providers",
     "source_details":{
@@ -12924,9 +13375,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.015",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"44",
-      "First Answer Token (s)":"62.94",
-      "First Token (s)":"7.88",
+      "Average tok\/s":"55",
+      "First Answer Token (s)":"53.21",
+      "First Token (s)":"6.53",
       "Context Window":"131k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -13009,7 +13460,7 @@
     "global_rank":null,
     "model_family":"Granite",
     "family_order":400020008,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -13025,7 +13476,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":143,
+    "source_rank":146,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/hermes-4-llama-3-1-405b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/hermes-4-llama-3-1-405b\/providers",
     "source_details":{
@@ -13081,7 +13532,7 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"35",
-      "First Answer Token (s)":"21.97",
+      "First Answer Token (s)":"22.78",
       "First Token (s)":"5.10",
       "Context Window":"128k",
       "License":"Open",
@@ -13163,7 +13614,7 @@
     "global_rank":null,
     "model_family":"Llama",
     "family_order":4000300010405,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -13179,7 +13630,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":69,
+    "source_rank":72,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/hermes-4-llama-3-1-70b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/hermes-4-llama-3-1-70b\/providers",
     "source_details":{
@@ -13317,7 +13768,7 @@
     "global_rank":null,
     "model_family":"Llama",
     "family_order":4000300010070,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -13333,7 +13784,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":81,
+    "source_rank":84,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/hyperclova-x-seed-think-32b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/hyperclova-x-seed-think-32b\/providers",
     "source_details":{
@@ -13471,7 +13922,7 @@
     "global_rank":null,
     "model_family":"HyperCLOVA",
     "family_order":32,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -13487,7 +13938,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":82,
+    "source_rank":85,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/hypernova-60b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/hypernova-60b\/providers",
     "source_details":{
@@ -13627,7 +14078,7 @@
     "global_rank":null,
     "model_family":"GPT",
     "family_order":6026050120,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -13643,7 +14094,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":86,
+    "source_rank":89,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/intellect-3",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/intellect-3\/providers",
     "source_details":{
@@ -13781,7 +14232,7 @@
     "global_rank":null,
     "model_family":"GLM",
     "family_order":300040005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -13797,7 +14248,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":146,
+    "source_rank":149,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/inkling-interaction",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/inkling-interaction\/providers",
     "source_details":{
@@ -13928,7 +14379,7 @@
     "global_rank":null,
     "model_family":"Inkling",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -13944,7 +14395,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":55,
+    "source_rank":58,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/inkling",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/inkling\/providers",
     "source_details":{
@@ -13999,9 +14450,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.27",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"124",
-      "First Answer Token (s)":"15.63",
-      "First Token (s)":"1.10",
+      "Average tok\/s":"131",
+      "First Answer Token (s)":"15.24",
+      "First Token (s)":"1.09",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -14084,7 +14535,7 @@
     "global_rank":null,
     "model_family":"Inkling",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -14100,7 +14551,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":42,
+    "source_rank":45,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/jt-35b-flash",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/jt-35b-flash\/providers",
     "source_details":{
@@ -14238,7 +14689,7 @@
     "global_rank":null,
     "model_family":"JT-35B-Flash",
     "family_order":35,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -14254,7 +14705,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":180,
+    "source_rank":183,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/jt-4-1-flash-236b-a21b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/jt-4-1-flash-236b-a21b\/providers",
     "source_details":{
@@ -14387,7 +14838,7 @@
     "global_rank":null,
     "model_family":"JT-4.1",
     "family_order":4000102360021,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -14403,7 +14854,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":91,
+    "source_rank":94,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/jt-mini",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/jt-mini\/providers",
     "source_details":{
@@ -14541,7 +14992,7 @@
     "global_rank":null,
     "model_family":"JT-MINI",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -14557,7 +15008,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":135,
+    "source_rank":138,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/jamba-1-7-large",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/jamba-1-7-large\/providers",
     "source_details":{
@@ -14695,7 +15146,7 @@
     "global_rank":null,
     "model_family":"Jamba",
     "family_order":10007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -14711,7 +15162,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":181,
+    "source_rank":184,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/jamba-1-7-mini",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/jamba-1-7-mini\/providers",
     "source_details":{
@@ -14849,7 +15300,7 @@
     "global_rank":null,
     "model_family":"Jamba",
     "family_order":10007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -14865,7 +15316,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":210,
+    "source_rank":213,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/jamba-reasoning-3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/jamba-reasoning-3b\/providers",
     "source_details":{
@@ -15003,7 +15454,7 @@
     "global_rank":null,
     "model_family":"Jamba",
     "family_order":3,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -15019,7 +15470,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":113,
+    "source_rank":116,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/joyai-vl",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/joyai-vl\/providers",
     "source_details":{
@@ -15152,7 +15603,7 @@
     "global_rank":null,
     "model_family":"JoyAI-VL-Preview",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -15168,7 +15619,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":66,
+    "source_rank":69,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/k-exaone-2-0",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/k-exaone-2-0\/providers",
     "source_details":{
@@ -15308,7 +15759,7 @@
     "global_rank":null,
     "model_family":"K-EXAONE",
     "family_order":20000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -15324,7 +15775,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":165,
+    "source_rank":168,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-0-9b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-0-9b\/providers",
     "source_details":{
@@ -15464,7 +15915,7 @@
     "global_rank":null,
     "model_family":"K2",
     "family_order":200000009,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -15480,7 +15931,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":79,
+    "source_rank":82,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-3-7b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-3-7b\/providers",
     "source_details":{
@@ -15620,7 +16071,7 @@
     "global_rank":null,
     "model_family":"K2",
     "family_order":200030007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -15636,7 +16087,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":155,
+    "source_rank":158,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-32b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-32b\/providers",
     "source_details":{
@@ -15769,7 +16220,7 @@
     "global_rank":null,
     "model_family":"K2",
     "family_order":20032,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -15785,7 +16236,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":185,
+    "source_rank":188,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-375b-a23b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-375b-a23b\/providers",
     "source_details":{
@@ -15840,9 +16291,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"156",
-      "First Answer Token (s)":"13.86",
-      "First Token (s)":"1.76",
+      "Average tok\/s":"136",
+      "First Answer Token (s)":"16.32",
+      "First Token (s)":"2.68",
       "Context Window":"524k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -15925,7 +16376,7 @@
     "global_rank":null,
     "model_family":"K2",
     "family_order":203750023,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -15941,7 +16392,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":58,
+    "source_rank":61,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-7b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-7b\/providers",
     "source_details":{
@@ -16081,7 +16532,7 @@
     "global_rank":null,
     "model_family":"K2",
     "family_order":20007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -16097,7 +16548,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":104,
+    "source_rank":107,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-mova-36b-a4b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/k2-horizon-mova-36b-a4b\/providers",
     "source_details":{
@@ -16237,7 +16688,7 @@
     "global_rank":null,
     "model_family":"K2",
     "family_order":200360004,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -16253,7 +16704,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":213,
+    "source_rank":216,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/kat-coder-pro-v2",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/kat-coder-pro-v2\/providers",
     "source_details":{
@@ -16393,7 +16844,7 @@
     "global_rank":null,
     "model_family":"KAT",
     "family_order":2,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -16409,7 +16860,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":151,
+    "source_rank":154,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/kimi-k2-7-code",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/kimi-k2-7-code\/providers",
     "source_details":{
@@ -16466,7 +16917,7 @@
       "Time per Task Minutes":"--",
       "Average tok\/s":"86",
       "First Answer Token (s)":"21.40",
-      "First Token (s)":"6.09",
+      "First Token (s)":"6.12",
       "Context Window":"256k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -16550,7 +17001,7 @@
     "global_rank":null,
     "model_family":"Kimi",
     "family_order":20007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -16566,7 +17017,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":107,
+    "source_rank":110,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/kimi-linear-48b-a3b-instruct",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/kimi-linear-48b-a3b-instruct\/providers",
     "source_details":{
@@ -16704,7 +17155,7 @@
     "global_rank":null,
     "model_family":"Kimi",
     "family_order":480003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -16720,7 +17171,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":212,
+    "source_rank":215,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-24b-a2b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-24b-a2b\/providers",
     "source_details":{
@@ -16858,7 +17309,7 @@
     "global_rank":null,
     "model_family":"LFM2",
     "family_order":200240002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -16874,7 +17325,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":99,
+    "source_rank":102,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-5-1-2b-instruct",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-5-1-2b-instruct\/providers",
     "source_details":{
@@ -17012,7 +17463,7 @@
     "global_rank":null,
     "model_family":"LFM2.5-1.2B-Instruct",
     "family_order":2000500010002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -17028,7 +17479,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":110,
+    "source_rank":113,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-5-1-2b-thinking",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-5-1-2b-thinking\/providers",
     "source_details":{
@@ -17166,7 +17617,7 @@
     "global_rank":null,
     "model_family":"LFM2.5-1.2B-Thinking",
     "family_order":2000500010002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -17182,7 +17633,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":201,
+    "source_rank":204,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-5-2-6b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-5-2-6b\/providers",
     "source_details":{
@@ -17321,7 +17772,7 @@
     "global_rank":null,
     "model_family":"LFM2.5-2.6B",
     "family_order":2000500020006,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -17337,7 +17788,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":202,
+    "source_rank":205,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-5-8b-a1b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-5-8b-a1b\/providers",
     "source_details":{
@@ -17475,7 +17926,7 @@
     "global_rank":null,
     "model_family":"LFM2.5-8B-A1B",
     "family_order":2000500080001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -17491,7 +17942,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":89,
+    "source_rank":92,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-5-vl-1-6b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/lfm2-5-vl-1-6b\/providers",
     "source_details":{
@@ -17629,7 +18080,7 @@
     "global_rank":null,
     "model_family":"LFM2.5-VL-1.6B",
     "family_order":2000500010006,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -17645,7 +18096,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":191,
+    "source_rank":194,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/lfm3-1-7b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/lfm3-1-7b\/providers",
     "source_details":{
@@ -17700,9 +18151,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.02",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"303",
-      "First Answer Token (s)":"8.07",
-      "First Token (s)":"0.35",
+      "Average tok\/s":"312",
+      "First Answer Token (s)":"8.69",
+      "First Token (s)":"0.36",
       "Context Window":"262k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -17778,7 +18229,7 @@
     "global_rank":null,
     "model_family":"LFM3-1.7B",
     "family_order":300010007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -17794,7 +18245,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":73,
+    "source_rank":76,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/lfm3-vl-2b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/lfm3-vl-2b\/providers",
     "source_details":{
@@ -17849,9 +18300,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.02",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"322",
-      "First Answer Token (s)":"7.56",
-      "First Token (s)":"0.43",
+      "Average tok\/s":"315",
+      "First Answer Token (s)":"7.07",
+      "First Token (s)":"0.44",
       "Context Window":"128k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -17927,7 +18378,7 @@
     "global_rank":null,
     "model_family":"LFM3-VL-2B",
     "family_order":30002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -17943,7 +18394,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":138,
+    "source_rank":141,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ling-3-0-tiny",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ling-3-0-tiny\/providers",
     "source_details":{
@@ -17998,8 +18449,8 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"181",
-      "First Answer Token (s)":"11.52",
+      "Average tok\/s":"177",
+      "First Answer Token (s)":"11.24",
       "First Token (s)":"2.08",
       "Context Window":"262k",
       "License":"Open",
@@ -18082,7 +18533,7 @@
     "global_rank":null,
     "model_family":"Ling",
     "family_order":30000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -18098,7 +18549,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":124,
+    "source_rank":127,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ling-3-0-flash-fin",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ling-3-0-flash-fin\/providers",
     "source_details":{
@@ -18237,7 +18688,7 @@
     "global_rank":null,
     "model_family":"Ling-3.0-flash-Fin",
     "family_order":30000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -18253,7 +18704,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":94,
+    "source_rank":97,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ling-3-0-flash-vl",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ling-3-0-flash-vl\/providers",
     "source_details":{
@@ -18392,7 +18843,7 @@
     "global_rank":null,
     "model_family":"Ling-3.0-flash-VL",
     "family_order":30000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -18408,7 +18859,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":209,
+    "source_rank":212,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ling-3-2-air",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ling-3-2-air\/providers",
     "source_details":{
@@ -18541,7 +18992,7 @@
     "global_rank":null,
     "model_family":"Ling-3.2-air",
     "family_order":30002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -18557,7 +19008,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":78,
+    "source_rank":81,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/lingsante-3-1-flash-1119",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/lingsante-3-1-flash-1119\/providers",
     "source_details":{
@@ -18688,7 +19139,7 @@
     "global_rank":null,
     "model_family":"LingSante-3.1-flash",
     "family_order":30001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -18704,7 +19155,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":97,
+    "source_rank":100,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/llama-3-1-instruct-405b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/llama-3-1-instruct-405b\/providers",
     "source_details":{
@@ -18842,7 +19293,7 @@
     "global_rank":null,
     "model_family":"Llama",
     "family_order":300010405,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -18858,7 +19309,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":195,
+    "source_rank":198,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/llama-3-1-nemotron-ultra-253b-v1",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/llama-3-1-nemotron-ultra-253b-v1\/providers",
     "source_details":{
@@ -18995,7 +19446,7 @@
     "global_rank":null,
     "model_family":"Llama",
     "family_order":3000102530001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -19011,7 +19462,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":116,
+    "source_rank":119,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/llama-3-2-instruct-11b-vision",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/llama-3-2-instruct-11b-vision\/providers",
     "source_details":{
@@ -19149,7 +19600,7 @@
     "global_rank":null,
     "model_family":"Llama",
     "family_order":300020011,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -19165,7 +19616,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":164,
+    "source_rank":167,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/llama-3-2-instruct-90b-vision",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/llama-3-2-instruct-90b-vision\/providers",
     "source_details":{
@@ -19299,7 +19750,7 @@
     "global_rank":null,
     "model_family":"Llama",
     "family_order":300020090,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -19315,7 +19766,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":160,
+    "source_rank":163,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/llama-3-3-instruct-70b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/llama-3-3-instruct-70b\/providers",
     "source_details":{
@@ -19371,8 +19822,8 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"72",
-      "First Answer Token (s)":"1.70",
-      "First Token (s)":"1.70",
+      "First Answer Token (s)":"1.66",
+      "First Token (s)":"1.66",
       "Context Window":"128k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -19455,7 +19906,7 @@
     "global_rank":null,
     "model_family":"Llama",
     "family_order":300030070,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -19471,7 +19922,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":156,
+    "source_rank":159,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/llama-4-maverick",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/llama-4-maverick\/providers",
     "source_details":{
@@ -19526,7 +19977,7 @@
       "Cache Hit Price USD\/1M Tokens":"$0.24",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"127",
+      "Average tok\/s":"129",
       "First Answer Token (s)":"1.08",
       "First Token (s)":"1.08",
       "Context Window":"1M",
@@ -19612,7 +20063,7 @@
     "global_rank":null,
     "model_family":"Llama",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -19628,7 +20079,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":175,
+    "source_rank":178,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/llama-4-scout",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/llama-4-scout\/providers",
     "source_details":{
@@ -19683,9 +20134,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"77",
-      "First Answer Token (s)":"1.17",
-      "First Token (s)":"1.17",
+      "Average tok\/s":"80",
+      "First Answer Token (s)":"1.10",
+      "First Token (s)":"1.10",
       "Context Window":"10M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -19769,7 +20220,7 @@
     "global_rank":null,
     "model_family":"Llama",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -19785,7 +20236,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":112,
+    "source_rank":115,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/longcat-2-0",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/longcat-2-0\/providers",
     "source_details":{
@@ -19840,9 +20291,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.015",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"57",
-      "First Answer Token (s)":"48.38",
-      "First Token (s)":"2.87",
+      "Average tok\/s":"58",
+      "First Answer Token (s)":"45.00",
+      "First Token (s)":"2.81",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -19924,7 +20375,7 @@
     "global_rank":null,
     "model_family":"LongCat",
     "family_order":20000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -19940,7 +20391,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":117,
+    "source_rank":120,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/longcat-flash-lite",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/longcat-flash-lite\/providers",
     "source_details":{
@@ -20078,7 +20529,7 @@
     "global_rank":null,
     "model_family":"LongCat",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -20094,7 +20545,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":65,
+    "source_rank":68,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/mai-code-2",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/mai-code-2\/providers",
     "source_details":{
@@ -20225,7 +20676,7 @@
     "global_rank":null,
     "model_family":"MAI",
     "family_order":2,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -20241,7 +20692,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":149,
+    "source_rank":152,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/mai-code-2-1",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/mai-code-2-1\/providers",
     "source_details":{
@@ -20372,7 +20823,7 @@
     "global_rank":null,
     "model_family":"MAI",
     "family_order":20001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -20388,7 +20839,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":147,
+    "source_rank":150,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/magistral-medium-2509",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/magistral-medium-2509\/providers",
     "source_details":{
@@ -20528,7 +20979,7 @@
     "global_rank":null,
     "model_family":"Magistral",
     "family_order":10002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -20544,7 +20995,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":128,
+    "source_rank":131,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/magistral-small-2509",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/magistral-small-2509\/providers",
     "source_details":{
@@ -20599,8 +21050,8 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"88",
-      "First Answer Token (s)":"2.43",
+      "Average tok\/s":"91",
+      "First Answer Token (s)":"2.27",
       "First Token (s)":"1.73",
       "Context Window":"128k",
       "License":"Open",
@@ -20684,7 +21135,7 @@
     "global_rank":null,
     "model_family":"Magistral",
     "family_order":10002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -20700,7 +21151,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":132,
+    "source_rank":135,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/mercury-2-5",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/mercury-2-5\/providers",
     "source_details":{
@@ -20755,9 +21206,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.02",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"339",
-      "First Answer Token (s)":"4.62",
-      "First Token (s)":"4.62",
+      "Average tok\/s":"352",
+      "First Answer Token (s)":"4.45",
+      "First Token (s)":"4.45",
       "Context Window":"260k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -20837,7 +21288,7 @@
     "global_rank":null,
     "model_family":"Mercury",
     "family_order":20005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -20853,7 +21304,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":145,
+    "source_rank":148,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/midm-k-3-0-pro",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/midm-k-3-0-pro\/providers",
     "source_details":{
@@ -20986,7 +21437,7 @@
     "global_rank":null,
     "model_family":"Mi:dm",
     "family_order":30000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -21002,7 +21453,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":59,
+    "source_rank":62,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/mimo-v2-6-flash",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/mimo-v2-6-flash\/providers",
     "source_details":{
@@ -21057,9 +21508,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.0028",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"39",
-      "First Answer Token (s)":"33.64",
-      "First Token (s)":"3.45",
+      "Average tok\/s":"40",
+      "First Answer Token (s)":"36.08",
+      "First Token (s)":"3.46",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -21140,7 +21591,7 @@
     "global_rank":null,
     "model_family":"MiMo-V2.6-Flash",
     "family_order":20006,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -21156,7 +21607,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":95,
+    "source_rank":98,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/minicpm-v-4-6-1-3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/minicpm-v-4-6-1-3b\/providers",
     "source_details":{
@@ -21295,7 +21746,7 @@
     "global_rank":null,
     "model_family":"MiniCPM-V",
     "family_order":4000600010003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -21311,7 +21762,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":152,
+    "source_rank":155,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/minicpm5-15b-a2-5b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/minicpm5-15b-a2-5b\/providers",
     "source_details":{
@@ -21366,9 +21817,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"89",
-      "First Answer Token (s)":"58.63",
-      "First Token (s)":"13.27",
+      "Average tok\/s":"73",
+      "First Answer Token (s)":"57.11",
+      "First Token (s)":"13.16",
       "Context Window":"524k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -21444,7 +21895,7 @@
     "global_rank":null,
     "model_family":"MiniCPM5-15B-A2.5B",
     "family_order":5001500020005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -21460,7 +21911,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":134,
+    "source_rank":137,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/minicpm5-1b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/minicpm5-1b\/providers",
     "source_details":{
@@ -21598,7 +22049,7 @@
     "global_rank":null,
     "model_family":"MiniCPM5-1B",
     "family_order":50001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -21614,7 +22065,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":121,
+    "source_rank":124,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/minicpm5-2b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/minicpm5-2b\/providers",
     "source_details":{
@@ -21753,7 +22204,7 @@
     "global_rank":null,
     "model_family":"MiniCPM5-2B",
     "family_order":50002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -21769,7 +22220,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":196,
+    "source_rank":199,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/minimax-m3-1-flash",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/minimax-m3-1-flash\/providers",
     "source_details":{
@@ -21824,9 +22275,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.015",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"147",
-      "First Answer Token (s)":"55.12",
-      "First Token (s)":"1.54",
+      "Average tok\/s":"152",
+      "First Answer Token (s)":"47.14",
+      "First Token (s)":"1.60",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -21907,7 +22358,7 @@
     "global_rank":null,
     "model_family":"MiniMax",
     "family_order":30001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -21923,7 +22374,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":129,
+    "source_rank":132,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ministral-3-14b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ministral-3-14b\/providers",
     "source_details":{
@@ -21978,9 +22429,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.02",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"63",
-      "First Answer Token (s)":"2.23",
-      "First Token (s)":"2.23",
+      "Average tok\/s":"67",
+      "First Answer Token (s)":"2.35",
+      "First Token (s)":"2.35",
       "Context Window":"256k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -22064,7 +22515,7 @@
     "global_rank":null,
     "model_family":"Ministral",
     "family_order":30014,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -22080,7 +22531,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":123,
+    "source_rank":126,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ministral-3-3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ministral-3-3b\/providers",
     "source_details":{
@@ -22135,9 +22586,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.01",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"168",
-      "First Answer Token (s)":"1.50",
-      "First Token (s)":"1.50",
+      "Average tok\/s":"178",
+      "First Answer Token (s)":"1.47",
+      "First Token (s)":"1.47",
       "Context Window":"256k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -22221,7 +22672,7 @@
     "global_rank":null,
     "model_family":"Ministral",
     "family_order":30003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -22237,7 +22688,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":159,
+    "source_rank":162,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ministral-3-8b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ministral-3-8b\/providers",
     "source_details":{
@@ -22292,9 +22743,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.015",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"86",
-      "First Answer Token (s)":"1.89",
-      "First Token (s)":"1.89",
+      "Average tok\/s":"84",
+      "First Answer Token (s)":"1.90",
+      "First Token (s)":"1.90",
       "Context Window":"256k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -22378,7 +22829,7 @@
     "global_rank":null,
     "model_family":"Ministral",
     "family_order":30008,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -22394,7 +22845,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":200,
+    "source_rank":203,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/mistral-medium-3-5",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/mistral-medium-3-5\/providers",
     "source_details":{
@@ -22449,9 +22900,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.15",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"137",
-      "First Answer Token (s)":"25.85",
-      "First Token (s)":"7.56",
+      "Average tok\/s":"143",
+      "First Answer Token (s)":"25.71",
+      "First Token (s)":"7.35",
       "Context Window":"256k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -22536,7 +22987,7 @@
     "global_rank":null,
     "model_family":"Mistral",
     "family_order":30005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -22552,7 +23003,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":60,
+    "source_rank":63,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/mistral-small-4",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/mistral-small-4\/providers",
     "source_details":{
@@ -22608,8 +23059,8 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"125",
-      "First Answer Token (s)":"1.46",
-      "First Token (s)":"1.46",
+      "First Answer Token (s)":"1.51",
+      "First Token (s)":"1.51",
       "Context Window":"256k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -22690,7 +23141,7 @@
     "global_rank":null,
     "model_family":"Mistral",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -22706,7 +23157,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":178,
+    "source_rank":181,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/molmo-7b-d",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/molmo-7b-d\/providers",
     "source_details":{
@@ -22844,7 +23295,7 @@
     "global_rank":null,
     "model_family":"Molmo",
     "family_order":7,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -22860,7 +23311,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":92,
+    "source_rank":95,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/molmo2-8b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/molmo2-8b\/providers",
     "source_details":{
@@ -22998,7 +23449,7 @@
     "global_rank":null,
     "model_family":"Molmo2-8B",
     "family_order":20008,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -23014,7 +23465,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":179,
+    "source_rank":182,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/motif-3",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/motif-3\/providers",
     "source_details":{
@@ -23153,7 +23604,7 @@
     "global_rank":null,
     "model_family":"Motif",
     "family_order":3,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -23169,7 +23620,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":122,
+    "source_rank":125,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/motif-2-12-7b-reasoning",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/motif-2-12-7b-reasoning\/providers",
     "source_details":{
@@ -23307,7 +23758,7 @@
     "global_rank":null,
     "model_family":"Motif-2-12.7B-Reasoning",
     "family_order":200120007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -23323,7 +23774,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":85,
+    "source_rank":88,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/muse-spark-open",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/muse-spark-open\/providers",
     "source_details":{
@@ -23378,9 +23829,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.15",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"176",
-      "First Answer Token (s)":"8.41",
-      "First Token (s)":"0.96",
+      "Average tok\/s":"194",
+      "First Answer Token (s)":"9.97",
+      "First Token (s)":"0.97",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -23462,7 +23913,7 @@
     "global_rank":null,
     "model_family":"Muse",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -23478,7 +23929,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":70,
+    "source_rank":73,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nvidia-nemotron-3-nano-30b-a3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nvidia-nemotron-3-nano-30b-a3b\/providers",
     "source_details":{
@@ -23533,9 +23984,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.03",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"180",
-      "First Answer Token (s)":"0.73",
-      "First Token (s)":"0.73",
+      "Average tok\/s":"177",
+      "First Answer Token (s)":"0.74",
+      "First Token (s)":"0.74",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -23617,7 +24068,7 @@
     "global_rank":null,
     "model_family":"NVIDIA",
     "family_order":300300003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -23633,7 +24084,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":166,
+    "source_rank":169,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nvidia-nemotron-3-nano-4b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nvidia-nemotron-3-nano-4b\/providers",
     "source_details":{
@@ -23774,7 +24225,7 @@
     "global_rank":null,
     "model_family":"NVIDIA",
     "family_order":30004,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -23790,7 +24241,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":126,
+    "source_rank":129,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nvidia-nemotron-nano-12b-v2-vl",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nvidia-nemotron-nano-12b-v2-vl\/providers",
     "source_details":{
@@ -23928,7 +24379,7 @@
     "global_rank":null,
     "model_family":"NVIDIA",
     "family_order":120002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -23944,7 +24395,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":75,
+    "source_rank":78,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nvidia-nemotron-nano-9b-v2",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nvidia-nemotron-nano-9b-v2\/providers",
     "source_details":{
@@ -23999,9 +24450,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"155",
-      "First Answer Token (s)":"1.45",
-      "First Token (s)":"1.45",
+      "Average tok\/s":"152",
+      "First Answer Token (s)":"1.50",
+      "First Token (s)":"1.50",
       "Context Window":"131k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -24082,7 +24533,7 @@
     "global_rank":null,
     "model_family":"NVIDIA",
     "family_order":90002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -24098,7 +24549,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":102,
+    "source_rank":105,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nanbeige4-3-33b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nanbeige4-3-33b\/providers",
     "source_details":{
@@ -24231,7 +24682,7 @@
     "global_rank":null,
     "model_family":"Nanbeige4.3-33B",
     "family_order":400030033,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -24247,7 +24698,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":119,
+    "source_rank":122,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nanbeige4-3-3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nanbeige4-3-3b\/providers",
     "source_details":{
@@ -24380,7 +24831,7 @@
     "global_rank":null,
     "model_family":"Nanbeige4.3-3B",
     "family_order":400030003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -24396,7 +24847,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":150,
+    "source_rank":153,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-nano-omni-30b-a3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-nano-omni-30b-a3b\/providers",
     "source_details":{
@@ -24535,7 +24986,7 @@
     "global_rank":null,
     "model_family":"Nemotron",
     "family_order":300300003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -24551,7 +25002,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":111,
+    "source_rank":114,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-ultra-550b-a55b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-ultra-550b-a55b\/providers",
     "source_details":{
@@ -24606,9 +25057,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.11",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"145",
-      "First Answer Token (s)":"5.38",
-      "First Token (s)":"1.39",
+      "Average tok\/s":"149",
+      "First Answer Token (s)":"8.75",
+      "First Token (s)":"1.45",
       "Context Window":"262k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -24693,7 +25144,7 @@
     "global_rank":null,
     "model_family":"Nemotron",
     "family_order":305500055,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -24709,7 +25160,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":136,
+    "source_rank":139,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-5-bolt-74b-a9b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-5-bolt-74b-a9b\/providers",
     "source_details":{
@@ -24846,7 +25297,7 @@
     "global_rank":null,
     "model_family":"Nemotron",
     "family_order":3000500740009,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -24862,7 +25313,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":50,
+    "source_rank":53,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-5-bolt-e4b-q4km",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-5-bolt-e4b-q4km\/providers",
     "source_details":{
@@ -24996,7 +25447,7 @@
     "global_rank":null,
     "model_family":"Nemotron",
     "family_order":3000500040004,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -25012,7 +25463,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":118,
+    "source_rank":121,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-5-bolt-e4b-4gb",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-5-bolt-e4b-4gb\/providers",
     "source_details":{
@@ -25145,7 +25596,7 @@
     "global_rank":null,
     "model_family":"Nemotron",
     "family_order":3000500040004,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -25161,7 +25612,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":72,
+    "source_rank":75,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-5-lightning",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-3-5-lightning\/providers",
     "source_details":{
@@ -25213,12 +25664,12 @@
       "Cost per Task USD":"--",
       "Input Price USD\/1M Tokens":"$0.06",
       "Output Price USD\/1M Tokens":"$0.20",
-      "Cache Hit Price USD\/1M Tokens":"$0.035",
+      "Cache Hit Price USD\/1M Tokens":"$0.04",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"314",
-      "First Answer Token (s)":"10.03",
-      "First Token (s)":"0.79",
+      "Average tok\/s":"266",
+      "First Answer Token (s)":"11.51",
+      "First Token (s)":"0.77",
       "Context Window":"1M",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -25301,7 +25752,7 @@
     "global_rank":null,
     "model_family":"Nemotron",
     "family_order":30005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -25317,7 +25768,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":161,
+    "source_rank":164,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-cascade-2-30b-a3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nemotron-cascade-2-30b-a3b\/providers",
     "source_details":{
@@ -25456,7 +25907,7 @@
     "global_rank":null,
     "model_family":"Nemotron",
     "family_order":200300003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -25472,7 +25923,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":90,
+    "source_rank":93,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nex-n3-flash-preview",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nex-n3-flash-preview\/providers",
     "source_details":{
@@ -25605,7 +26056,7 @@
     "global_rank":null,
     "model_family":"Nex",
     "family_order":3,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -25621,7 +26072,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":88,
+    "source_rank":91,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nex-n2-pro",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nex-n2-pro\/providers",
     "source_details":{
@@ -25761,7 +26212,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":2000300050397,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -25777,7 +26228,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":120,
+    "source_rank":123,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nova-2-0-lite",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nova-2-0-lite\/providers",
     "source_details":{
@@ -25832,9 +26283,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"135",
-      "First Answer Token (s)":"19.47",
-      "First Token (s)":"19.47",
+      "Average tok\/s":"151",
+      "First Answer Token (s)":"19.11",
+      "First Token (s)":"19.11",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -25916,7 +26367,7 @@
     "global_rank":null,
     "model_family":"Amazon Nova",
     "family_order":20000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -25932,7 +26383,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":44,
+    "source_rank":47,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nova-2-0-omni",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nova-2-0-omni\/providers",
     "source_details":{
@@ -26070,7 +26521,7 @@
     "global_rank":null,
     "model_family":"Amazon Nova",
     "family_order":20000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -26086,7 +26537,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":54,
+    "source_rank":57,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nova-2-0-pro-preview",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nova-2-0-pro-preview\/providers",
     "source_details":{
@@ -26141,9 +26592,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.31",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"98",
-      "First Answer Token (s)":"12.36",
-      "First Token (s)":"12.36",
+      "Average tok\/s":"96",
+      "First Answer Token (s)":"12.44",
+      "First Token (s)":"12.44",
       "Context Window":"256k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -26225,7 +26676,7 @@
     "global_rank":null,
     "model_family":"Amazon Nova",
     "family_order":20000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -26241,7 +26692,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":83,
+    "source_rank":86,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nova-micro",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nova-micro\/providers",
     "source_details":{
@@ -26296,9 +26747,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.0088",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"233",
-      "First Answer Token (s)":"1.25",
-      "First Token (s)":"1.25",
+      "Average tok\/s":"234",
+      "First Answer Token (s)":"1.31",
+      "First Token (s)":"1.31",
       "Context Window":"130k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -26379,7 +26830,7 @@
     "global_rank":null,
     "model_family":"Amazon Nova",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -26395,7 +26846,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":204,
+    "source_rank":207,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/nova-premier",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/nova-premier\/providers",
     "source_details":{
@@ -26533,7 +26984,7 @@
     "global_rank":null,
     "model_family":"Amazon Nova",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -26549,7 +27000,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":154,
+    "source_rank":157,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/olmo-3-7b-instruct",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/olmo-3-7b-instruct\/providers",
     "source_details":{
@@ -26687,7 +27138,7 @@
     "global_rank":null,
     "model_family":"Olmo",
     "family_order":30007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -26703,7 +27154,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":80,
+    "source_rank":83,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/olmo-3-7b-think",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/olmo-3-7b-think\/providers",
     "source_details":{
@@ -26841,7 +27292,7 @@
     "global_rank":null,
     "model_family":"Olmo",
     "family_order":30007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -26857,7 +27308,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":158,
+    "source_rank":161,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/olmo-3-1-32b-instruct",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/olmo-3-1-32b-instruct\/providers",
     "source_details":{
@@ -26995,7 +27446,7 @@
     "global_rank":null,
     "model_family":"Olmo",
     "family_order":300010032,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -27011,7 +27462,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":87,
+    "source_rank":90,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/olmo-3-1-32b-think",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/olmo-3-1-32b-think\/providers",
     "source_details":{
@@ -27149,7 +27600,7 @@
     "global_rank":null,
     "model_family":"Olmo",
     "family_order":300010032,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -27165,7 +27616,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":208,
+    "source_rank":211,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/phi-4",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/phi-4\/providers",
     "source_details":{
@@ -27221,8 +27672,8 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"40",
-      "First Answer Token (s)":"1.56",
-      "First Token (s)":"1.56",
+      "First Answer Token (s)":"1.61",
+      "First Token (s)":"1.61",
       "Context Window":"16k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -27303,7 +27754,7 @@
     "global_rank":null,
     "model_family":"Microsoft",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -27319,7 +27770,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":167,
+    "source_rank":170,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/phi-4-mini",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/phi-4-mini\/providers",
     "source_details":{
@@ -27374,9 +27825,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"14",
-      "First Answer Token (s)":"4.64",
-      "First Token (s)":"4.64",
+      "Average tok\/s":"18",
+      "First Answer Token (s)":"4.63",
+      "First Token (s)":"4.63",
       "Context Window":"128k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -27458,7 +27909,7 @@
     "global_rank":null,
     "model_family":"Microsoft",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -27474,7 +27925,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":74,
+    "source_rank":77,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/phi-4-multimodal",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/phi-4-multimodal\/providers",
     "source_details":{
@@ -27529,9 +27980,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"20",
-      "First Answer Token (s)":"0.40",
-      "First Token (s)":"0.40",
+      "Average tok\/s":"19",
+      "First Answer Token (s)":"0.38",
+      "First Token (s)":"0.38",
       "Context Window":"128k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -27608,7 +28059,7 @@
     "global_rank":null,
     "model_family":"Microsoft",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -27624,7 +28075,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":64,
+    "source_rank":67,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/quasar-1-2-358b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/quasar-1-2-358b\/providers",
     "source_details":{
@@ -27679,9 +28130,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.006",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"137",
-      "First Answer Token (s)":"42.40",
-      "First Token (s)":"4.37",
+      "Average tok\/s":"139",
+      "First Answer Token (s)":"45.04",
+      "First Token (s)":"3.34",
       "Context Window":"1M",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -27757,7 +28208,7 @@
     "global_rank":null,
     "model_family":"GLM",
     "family_order":1000203580005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -27773,7 +28224,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":211,
+    "source_rank":214,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/quasar-438b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/quasar-438b\/providers",
     "source_details":{
@@ -27912,7 +28363,7 @@
     "global_rank":null,
     "model_family":"GLM",
     "family_order":43800050002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -27928,7 +28379,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":214,
+    "source_rank":217,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-coder-next",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-coder-next\/providers",
     "source_details":{
@@ -27983,7 +28434,7 @@
       "Cache Hit Price USD\/1M Tokens":"$0.29",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"57",
+      "Average tok\/s":"59",
       "First Answer Token (s)":"1.51",
       "First Token (s)":"1.51",
       "Context Window":"256k",
@@ -28069,7 +28520,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":3,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -28085,7 +28536,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":192,
+    "source_rank":195,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-next-80b-a3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-next-80b-a3b\/providers",
     "source_details":{
@@ -28225,7 +28676,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":300800003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -28241,7 +28692,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":71,
+    "source_rank":74,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-next-80b-a3b-instruct",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-next-80b-a3b-instruct\/providers",
     "source_details":{
@@ -28296,9 +28747,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.09",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"135",
-      "First Answer Token (s)":"0.91",
-      "First Token (s)":"0.91",
+      "Average tok\/s":"131",
+      "First Answer Token (s)":"0.89",
+      "First Token (s)":"0.89",
       "Context Window":"262k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -28379,7 +28830,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":300800003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -28395,7 +28846,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":184,
+    "source_rank":187,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-omni-30b-a3b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-omni-30b-a3b\/providers",
     "source_details":{
@@ -28450,9 +28901,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"85",
-      "First Answer Token (s)":"23.66",
-      "First Token (s)":"1.27",
+      "Average tok\/s":"84",
+      "First Answer Token (s)":"25.61",
+      "First Token (s)":"1.29",
       "Context Window":"66k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -28533,7 +28984,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":300300003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -28549,7 +29000,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":52,
+    "source_rank":55,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-omni-30b-a3b-instruct",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-omni-30b-a3b-instruct\/providers",
     "source_details":{
@@ -28604,9 +29055,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"79",
-      "First Answer Token (s)":"1.38",
-      "First Token (s)":"1.38",
+      "Average tok\/s":"77",
+      "First Answer Token (s)":"1.40",
+      "First Token (s)":"1.40",
       "Context Window":"66k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -28687,7 +29138,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":300300003,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -28703,7 +29154,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":93,
+    "source_rank":96,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-0-8b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-0-8b\/providers",
     "source_details":{
@@ -28842,7 +29293,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":3000500000008,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -28858,7 +29309,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":45,
+    "source_rank":48,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-122b-a10b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-122b-a10b\/providers",
     "source_details":{
@@ -28913,9 +29364,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"105",
-      "First Answer Token (s)":"4.40",
-      "First Token (s)":"4.40",
+      "Average tok\/s":"104",
+      "First Answer Token (s)":"4.43",
+      "First Token (s)":"4.43",
       "Context Window":"262k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -28998,7 +29449,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":3000501220010,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -29014,7 +29465,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":51,
+    "source_rank":54,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-2b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-2b\/providers",
     "source_details":{
@@ -29153,7 +29604,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":300050002,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -29169,7 +29620,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":56,
+    "source_rank":59,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-397b-a17b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-397b-a17b\/providers",
     "source_details":{
@@ -29224,9 +29675,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"45",
-      "First Answer Token (s)":"42.88",
-      "First Token (s)":"6.88",
+      "Average tok\/s":"44",
+      "First Answer Token (s)":"47.37",
+      "First Token (s)":"6.75",
       "Context Window":"262k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -29312,7 +29763,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":3000503970017,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -29328,7 +29779,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":77,
+    "source_rank":80,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-4b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-4b\/providers",
     "source_details":{
@@ -29467,7 +29918,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":300050004,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -29483,7 +29934,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":68,
+    "source_rank":71,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-9b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-9b\/providers",
     "source_details":{
@@ -29539,8 +29990,8 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"129",
-      "First Answer Token (s)":"2.77",
-      "First Token (s)":"2.77",
+      "First Answer Token (s)":"1.79",
+      "First Token (s)":"1.79",
       "Context Window":"262k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -29621,7 +30072,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":300050009,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -29637,7 +30088,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":127,
+    "source_rank":130,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-omni-flash",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-omni-flash\/providers",
     "source_details":{
@@ -29693,8 +30144,8 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"23",
-      "First Answer Token (s)":"2.99",
-      "First Token (s)":"2.99",
+      "First Answer Token (s)":"2.98",
+      "First Token (s)":"2.98",
       "Context Window":"256k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -29775,7 +30226,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":30005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -29791,7 +30242,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":43,
+    "source_rank":46,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-omni-plus",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-5-omni-plus\/providers",
     "source_details":{
@@ -29846,9 +30297,9 @@
       "Cache Hit Price USD\/1M Tokens":"--",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"94",
-      "First Answer Token (s)":"2.66",
-      "First Token (s)":"2.66",
+      "Average tok\/s":"96",
+      "First Answer Token (s)":"2.65",
+      "First Token (s)":"2.65",
       "Context Window":"256k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -29929,7 +30380,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":30005,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -29945,7 +30396,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":172,
+    "source_rank":175,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-7-plus",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-7-plus\/providers",
     "source_details":{
@@ -30001,7 +30452,7 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"57",
-      "First Answer Token (s)":"48.92",
+      "First Answer Token (s)":"48.93",
       "First Token (s)":"2.65",
       "Context Window":"1M",
       "License":"Proprietary",
@@ -30087,7 +30538,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":30007,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -30103,7 +30554,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":153,
+    "source_rank":156,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-8-2-4t-a95b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-8-2-4t-a95b\/providers",
     "source_details":{
@@ -30159,8 +30610,8 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"42",
-      "First Answer Token (s)":"127.85",
-      "First Token (s)":"5.08",
+      "First Answer Token (s)":"144.49",
+      "First Token (s)":"5.18",
       "Context Window":"262k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -30242,7 +30693,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":3000800020004,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -30258,7 +30709,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":163,
+    "source_rank":166,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-8-flash-next",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/qwen3-8-flash-next\/providers",
     "source_details":{
@@ -30313,9 +30764,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.016",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"93",
-      "First Answer Token (s)":"63.49",
-      "First Token (s)":"2.78",
+      "Average tok\/s":"94",
+      "First Answer Token (s)":"61.79",
+      "First Token (s)":"2.88",
       "Context Window":"256k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -30398,7 +30849,7 @@
     "global_rank":null,
     "model_family":"Qwen",
     "family_order":30008,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -30414,7 +30865,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":162,
+    "source_rank":165,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/r1-1776",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/r1-1776\/providers",
     "source_details":{
@@ -30545,7 +30996,7 @@
     "global_rank":null,
     "model_family":"DeepSeek",
     "family_order":11776,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -30561,7 +31012,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":199,
+    "source_rank":202,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/reka-flash-3",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/reka-flash-3\/providers",
     "source_details":{
@@ -30617,8 +31068,8 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"146",
-      "First Answer Token (s)":"26.62",
-      "First Token (s)":"0.99",
+      "First Answer Token (s)":"30.03",
+      "First Token (s)":"0.84",
       "Context Window":"128k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -30699,7 +31150,7 @@
     "global_rank":null,
     "model_family":"Reka",
     "family_order":3,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -30715,7 +31166,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":206,
+    "source_rank":209,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ring-2-6-1t",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ring-2-6-1t\/providers",
     "source_details":{
@@ -30856,7 +31307,7 @@
     "global_rank":null,
     "model_family":"Ring-2.6-1T",
     "family_order":200060001,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -30872,7 +31323,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":98,
+    "source_rank":101,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/ring-flash-2-0",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/ring-flash-2-0\/providers",
     "source_details":{
@@ -31010,7 +31461,7 @@
     "global_rank":null,
     "model_family":"Ring-flash-2.0",
     "family_order":20000,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -31026,7 +31477,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":96,
+    "source_rank":99,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/sarvam-105b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/sarvam-105b\/providers",
     "source_details":{
@@ -31081,9 +31532,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.026",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"218",
-      "First Answer Token (s)":"13.79",
-      "First Token (s)":"2.28",
+      "Average tok\/s":"217",
+      "First Answer Token (s)":"10.21",
+      "First Token (s)":"2.26",
       "Context Window":"128k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -31164,7 +31615,7 @@
     "global_rank":null,
     "model_family":"Sarvam",
     "family_order":105,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -31180,7 +31631,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":131,
+    "source_rank":134,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/sarvam-30b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/sarvam-30b\/providers",
     "source_details":{
@@ -31318,7 +31769,7 @@
     "global_rank":null,
     "model_family":"Sarvam",
     "family_order":30,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -31334,7 +31785,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":108,
+    "source_rank":111,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/solar-open-100b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/solar-open-100b\/providers",
     "source_details":{
@@ -31472,7 +31923,7 @@
     "global_rank":null,
     "model_family":"Solar",
     "family_order":100,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -31488,7 +31939,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":137,
+    "source_rank":140,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/solar-open2-250b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/solar-open2-250b\/providers",
     "source_details":{
@@ -31627,7 +32078,7 @@
     "global_rank":null,
     "model_family":"Solar",
     "family_order":20250,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -31643,7 +32094,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":61,
+    "source_rank":64,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/solar-pro-4",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/solar-pro-4\/providers",
     "source_details":{
@@ -31698,9 +32149,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.06",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"137",
-      "First Answer Token (s)":"24.14",
-      "First Token (s)":"2.60",
+      "Average tok\/s":"133",
+      "First Answer Token (s)":"22.26",
+      "First Token (s)":"2.62",
       "Context Window":"512k",
       "License":"Proprietary",
       "Further Analysis":"Model Providers"
@@ -31783,7 +32234,7 @@
     "global_rank":null,
     "model_family":"Solar",
     "family_order":4,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -31799,7 +32250,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":174,
+    "source_rank":177,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/step3-vl-10b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/step3-vl-10b\/providers",
     "source_details":{
@@ -31937,7 +32388,7 @@
     "global_rank":null,
     "model_family":"Step3",
     "family_order":30010,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -31953,7 +32404,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":140,
+    "source_rank":143,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/tiny-aya-global",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/tiny-aya-global\/providers",
     "source_details":{
@@ -32009,8 +32460,8 @@
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
       "Average tok\/s":"128",
-      "First Answer Token (s)":"0.20",
-      "First Token (s)":"0.20",
+      "First Answer Token (s)":"0.21",
+      "First Token (s)":"0.21",
       "Context Window":"8k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -32091,7 +32542,7 @@
     "global_rank":null,
     "model_family":"Tiny",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -32107,7 +32558,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":114,
+    "source_rank":117,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/tri-21b-think-v0-5",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/tri-21b-think-v0-5\/providers",
     "source_details":{
@@ -32245,7 +32696,7 @@
     "global_rank":null,
     "model_family":"Tri-21B-Think",
     "family_order":21,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -32261,7 +32712,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":182,
+    "source_rank":185,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/trinity-large-thinking",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/trinity-large-thinking\/providers",
     "source_details":{
@@ -32402,7 +32853,7 @@
     "global_rank":null,
     "model_family":"Trinity",
     "family_order":1,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -32418,7 +32869,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":193,
+    "source_rank":196,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gpt-oss-120b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gpt-oss-120b\/providers",
     "source_details":{
@@ -32473,9 +32924,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.13",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"207",
+      "Average tok\/s":"200",
       "First Answer Token (s)":"1.51",
-      "First Token (s)":"1.13",
+      "First Token (s)":"1.07",
       "Context Window":"131k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -32558,7 +33009,7 @@
     "global_rank":null,
     "model_family":"GPT",
     "family_order":120,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -32574,7 +33025,7 @@
     "arena_votes":null,
     "license_type":"Open",
     "creator":null,
-    "source_rank":62,
+    "source_rank":65,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/gpt-oss-20b",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/gpt-oss-20b\/providers",
     "source_details":{
@@ -32629,9 +33080,9 @@
       "Cache Hit Price USD\/1M Tokens":"$0.07",
       "Cache Write Price USD\/1M Tokens":"--",
       "Time per Task Minutes":"--",
-      "Average tok\/s":"202",
-      "First Answer Token (s)":"1.38",
-      "First Token (s)":"1.23",
+      "Average tok\/s":"181",
+      "First Answer Token (s)":"1.43",
+      "First Token (s)":"1.24",
       "Context Window":"131k",
       "License":"Open",
       "Further Analysis":"Model Providers"
@@ -32712,7 +33163,7 @@
     "global_rank":null,
     "model_family":"GPT",
     "family_order":20,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   },
   {
     "model_id":null,
@@ -32728,7 +33179,7 @@
     "arena_votes":null,
     "license_type":"Proprietary",
     "creator":null,
-    "source_rank":63,
+    "source_rank":66,
     "model_url":"https:\/\/artificialanalysis.ai\/models\/o3",
     "providers_url":"https:\/\/artificialanalysis.ai\/models\/o3\/providers",
     "source_details":{
@@ -32866,6 +33317,6 @@
     "global_rank":null,
     "model_family":"o3",
     "family_order":3,
-    "last_updated":"2026-12-20"
+    "last_updated":"2026-12-21"
   }
 ]
