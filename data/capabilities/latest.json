@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-21T19:55:50.504831+00:00",
+  "generated_at": "2026-12-22T17:40:26.065489+00:00",
   "methodology_version": "LLMStats source-native current",
-  "source_updated_at": "2026-12-21T19:56:19.418468+00:00",
+  "source_updated_at": "2026-12-22T17:40:53.982417+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 108,
+    "rows_scraped": 110,
     "expected_range": [
       20,
       250
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 28.909,
-    "timestamp": "2026-12-21T19:56:19.418468+00:00",
+    "duration_seconds": 27.912,
+    "timestamp": "2026-12-22T17:40:53.982417+00:00",
     "parse_warning_count": 0,
     "warnings": [],
-    "last_successful_update": "2026-12-21T19:56:19.418468+00:00",
+    "last_successful_update": "2026-12-22T17:40:53.982417+00:00",
     "schema_changes": []
   },
   "categories": {
@@ -45,7 +45,7 @@
           "version": null,
           "source_name": "LiveCodeBench",
           "source_url": "https://llm-stats.com/benchmarks/livecodebench",
-          "source_population": 76
+          "source_population": 77
         },
         {
           "benchmark_id": "llmstats__humaneval",
@@ -56,20 +56,20 @@
           "source_population": 66
         },
         {
+          "benchmark_id": "llmstats__deepswe-1-1",
+          "canonical_name": "DeepSWE 1.1",
+          "version": null,
+          "source_name": "DeepSWE 1.1",
+          "source_url": "https://llm-stats.com/benchmarks/deepswe-1.1",
+          "source_population": 65
+        },
+        {
           "benchmark_id": "llmstats__swe-bench-pro",
           "canonical_name": "SWE-Bench Pro",
           "version": null,
           "source_name": "SWE-Bench Pro",
           "source_url": "https://llm-stats.com/benchmarks/swe-bench-pro",
           "source_population": 65
-        },
-        {
-          "benchmark_id": "llmstats__deepswe-1-1",
-          "canonical_name": "DeepSWE 1.1",
-          "version": null,
-          "source_name": "DeepSWE 1.1",
-          "source_url": "https://llm-stats.com/benchmarks/deepswe-1.1",
-          "source_population": 64
         },
         {
           "benchmark_id": "llmstats__terminal-bench-2-1",
@@ -158,20 +158,20 @@
           "source_population": 37
         },
         {
+          "benchmark_id": "llmstats__aime-2026",
+          "canonical_name": "AIME 2026",
+          "version": null,
+          "source_name": "AIME 2026",
+          "source_url": "https://llm-stats.com/benchmarks/aime-2026",
+          "source_population": 29
+        },
+        {
           "benchmark_id": "aime_2025",
           "canonical_name": "AIME 2025",
           "version": "2025",
           "source_name": "AIME 2025",
           "source_url": "https://llm-stats.com/benchmarks/aime-2025",
           "source_population": 123
-        },
-        {
-          "benchmark_id": "llmstats__aime-2026",
-          "canonical_name": "AIME 2026",
-          "version": null,
-          "source_name": "AIME 2026",
-          "source_url": "https://llm-stats.com/benchmarks/aime-2026",
-          "source_population": 28
         },
         {
           "benchmark_id": "llmstats__mmlu-pro",
@@ -222,12 +222,12 @@
           "source_population": 71
         },
         {
-          "benchmark_id": "llmstats__math-500",
-          "canonical_name": "MATH-500",
+          "benchmark_id": "llmstats__humanity-s-last-exam-no-tools-text-only",
+          "canonical_name": "Humanity's Last Exam (no tools, text-only)",
           "version": null,
-          "source_name": "MATH-500",
-          "source_url": "https://llm-stats.com/benchmarks/math-500",
-          "source_population": 34
+          "source_name": "Humanity's Last Exam (no tools, text-only)",
+          "source_url": "https://llm-stats.com/benchmarks/humanity's-last-exam-(no-tools,-text-only)",
+          "source_population": 17
         }
       ]
     },
@@ -241,7 +241,7 @@
           "version": null,
           "source_name": "Terminal-Bench 2.1",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
-          "source_population": 62
+          "source_population": 64
         },
         {
           "benchmark_id": "llmstats__terminal-bench-4-0",
@@ -249,7 +249,7 @@
           "version": null,
           "source_name": "Terminal-Bench 4.0",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
-          "source_population": 41
+          "source_population": 42
         },
         {
           "benchmark_id": "scicode",
@@ -268,6 +268,14 @@
           "source_population": 44
         },
         {
+          "benchmark_id": "llmstats__aime-2026",
+          "canonical_name": "AIME 2026",
+          "version": null,
+          "source_name": "AIME 2026",
+          "source_url": "https://llm-stats.com/benchmarks/aime-2026",
+          "source_population": 29
+        },
+        {
           "benchmark_id": "aime_2025",
           "canonical_name": "AIME 2025",
           "version": "2025",
@@ -281,7 +289,7 @@
           "version": "source-reported",
           "source_name": "BrowseComp",
           "source_url": "https://llm-stats.com/benchmarks/browsecomp",
-          "source_population": 77
+          "source_population": 78
         },
         {
           "benchmark_id": "llmstats__humaneval",
@@ -292,28 +300,20 @@
           "source_population": 66
         },
         {
+          "benchmark_id": "llmstats__swe-bench-pro",
+          "canonical_name": "SWE-Bench Pro",
+          "version": null,
+          "source_name": "SWE-Bench Pro",
+          "source_url": "https://llm-stats.com/benchmarks/swe-bench-pro",
+          "source_population": 66
+        },
+        {
           "benchmark_id": "llmstats__aa-lcr",
           "canonical_name": "AA-LCR",
           "version": null,
           "source_name": "AA-LCR",
           "source_url": "https://llm-stats.com/benchmarks/aa-lcr",
           "source_population": 32
-        },
-        {
-          "benchmark_id": "llmstats__automationbench",
-          "canonical_name": "AutomationBench",
-          "version": null,
-          "source_name": "AutomationBench",
-          "source_url": "https://llm-stats.com/benchmarks/automationbench",
-          "source_population": 31
-        },
-        {
-          "benchmark_id": "llmstats__aime-2026",
-          "canonical_name": "AIME 2026",
-          "version": null,
-          "source_name": "AIME 2026",
-          "source_url": "https://llm-stats.com/benchmarks/aime-2026",
-          "source_population": 28
         }
       ]
     },
@@ -413,7 +413,7 @@
           "version": "source-reported",
           "source_name": "BrowseComp",
           "source_url": "https://llm-stats.com/benchmarks/browsecomp",
-          "source_population": 77
+          "source_population": 78
         },
         {
           "benchmark_id": "llmstats__deepsearchqa",
@@ -421,7 +421,7 @@
           "version": null,
           "source_name": "DeepSearchQA",
           "source_url": "https://llm-stats.com/benchmarks/deepsearchqa",
-          "source_population": 13
+          "source_population": 14
         },
         {
           "benchmark_id": "llmstats__browsecomp-zh",
@@ -585,7 +585,7 @@
           "version": null,
           "source_name": "Terminal-Bench 2.1",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
-          "source_population": 62
+          "source_population": 64
         },
         {
           "benchmark_id": "llmstats__terminal-bench-4-0",
@@ -593,7 +593,7 @@
           "version": null,
           "source_name": "Terminal-Bench 4.0",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
-          "source_population": 41
+          "source_population": 42
         },
         {
           "benchmark_id": "mcp_atlas",
@@ -609,7 +609,7 @@
           "version": null,
           "source_name": "AutomationBench",
           "source_url": "https://llm-stats.com/benchmarks/automationbench",
-          "source_population": 31
+          "source_population": 32
         },
         {
           "benchmark_id": "llmstats__toolathlon",
@@ -641,7 +641,7 @@
           "version": null,
           "source_name": "Agents' Last Exam",
           "source_url": "https://llm-stats.com/benchmarks/agents-last-exam",
-          "source_population": 34
+          "source_population": 36
         },
         {
           "benchmark_id": "llmstats__tau2-airline",

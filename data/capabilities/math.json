@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-21T19:55:50.504831+00:00",
+  "generated_at": "2026-12-22T17:40:26.065489+00:00",
   "methodology_version": "LLMStats source-native current",
   "source": "LLMStats",
-  "source_updated_at": "2026-12-21T19:56:19.418468+00:00",
+  "source_updated_at": "2026-12-22T17:40:53.982417+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 108,
+    "rows_scraped": 110,
     "expected_range": [
       20,
       250
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 28.909,
-    "timestamp": "2026-12-21T19:56:19.418468+00:00",
+    "duration_seconds": 27.912,
+    "timestamp": "2026-12-22T17:40:53.982417+00:00",
     "parse_warning_count": 0,
     "warnings": [],
-    "last_successful_update": "2026-12-21T19:56:19.418468+00:00",
+    "last_successful_update": "2026-12-22T17:40:53.982417+00:00",
     "schema_changes": []
   },
   "capability": "math",
@@ -30,20 +30,20 @@
       "source_population": 37
     },
     {
+      "benchmark_id": "llmstats__aime-2026",
+      "canonical_name": "AIME 2026",
+      "version": null,
+      "source_name": "AIME 2026",
+      "source_url": "https://llm-stats.com/benchmarks/aime-2026",
+      "source_population": 29
+    },
+    {
       "benchmark_id": "aime_2025",
       "canonical_name": "AIME 2025",
       "version": "2025",
       "source_name": "AIME 2025",
       "source_url": "https://llm-stats.com/benchmarks/aime-2025",
       "source_population": 123
-    },
-    {
-      "benchmark_id": "llmstats__aime-2026",
-      "canonical_name": "AIME 2026",
-      "version": null,
-      "source_name": "AIME 2026",
-      "source_url": "https://llm-stats.com/benchmarks/aime-2026",
-      "source_population": 28
     },
     {
       "benchmark_id": "llmstats__mmlu-pro",
@@ -94,12 +94,12 @@
       "source_population": 71
     },
     {
-      "benchmark_id": "llmstats__math-500",
-      "canonical_name": "MATH-500",
+      "benchmark_id": "llmstats__humanity-s-last-exam-no-tools-text-only",
+      "canonical_name": "Humanity's Last Exam (no tools, text-only)",
       "version": null,
-      "source_name": "MATH-500",
-      "source_url": "https://llm-stats.com/benchmarks/math-500",
-      "source_population": 34
+      "source_name": "Humanity's Last Exam (no tools, text-only)",
+      "source_url": "https://llm-stats.com/benchmarks/humanity's-last-exam-(no-tools,-text-only)",
+      "source_population": 17
     }
   ],
   "rows": [
@@ -285,27 +285,6 @@
     {
       "category_rank": 7.0,
       "category_score": 42.2,
-      "source_name": "Claude Opus 5.5",
-      "provider": "Anthropic",
-      "source_model_id": "claude-opus-5-5",
-      "source_model_url": "https://llm-stats.com/models/claude-opus-5-5",
-      "license": "Proprietary",
-      "family_id": "anthropic/claude-opus-5-5",
-      "matched_aa_family_id": null,
-      "match_status": "identity_unresolved",
-      "match_confidence": 0.7742,
-      "score_status": "identity_review",
-      "score_status_label": "Identity review",
-      "availability_class": "unknown",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {},
-      "source_updated_at": null
-    },
-    {
-      "category_rank": 8.0,
-      "category_score": 42.2,
       "source_name": "Kimi K3",
       "provider": "MoonshotAI",
       "source_model_id": "kimi-k3",
@@ -325,7 +304,7 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 9.0,
+      "category_rank": 8.0,
       "category_score": 42.0,
       "source_name": "Claude Fable 5",
       "provider": "Anthropic",
@@ -346,7 +325,7 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 10.0,
+      "category_rank": 9.0,
       "category_score": 42.0,
       "source_name": "GLM-5.3",
       "provider": "ZAI",
@@ -367,7 +346,7 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 11.0,
+      "category_rank": 10.0,
       "category_score": 41.7,
       "source_name": "Grok-4 Heavy",
       "provider": "xAI",
@@ -398,7 +377,7 @@
             "math"
           ],
           "source_column_indices": {
-            "math": 8
+            "math": 9
           },
           "source_population": 123
         }
@@ -406,7 +385,7 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 12.0,
+      "category_rank": 11.0,
       "category_score": 41.4,
       "source_name": "Muse Spark 1.1",
       "provider": "Baidu",
@@ -427,7 +406,7 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 13.0,
+      "category_rank": 12.0,
       "category_score": 41.2,
       "source_name": "GLM-5.2",
       "provider": "Z AI",
@@ -458,9 +437,48 @@
             "math"
           ],
           "source_column_indices": {
-            "math": 9
+            "math": 8
           },
-          "source_population": 28
+          "source_population": 29
+        }
+      },
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 13.0,
+      "category_score": 40.7,
+      "source_name": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "source_model_id": "claude-opus-5-5",
+      "source_model_url": "https://llm-stats.com/models/claude-opus-5-5",
+      "license": "Proprietary",
+      "family_id": "anthropic/claude-opus-5-5",
+      "matched_aa_family_id": null,
+      "match_status": "identity_unresolved",
+      "match_confidence": 0.7742,
+      "score_status": "identity_review",
+      "score_status_label": "Identity review",
+      "availability_class": "unknown",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {
+        "llmstats__humanity-s-last-exam-no-tools-text-only": {
+          "benchmark_id": "llmstats__humanity-s-last-exam-no-tools-text-only",
+          "canonical_name": "Humanity's Last Exam (no tools, text-only)",
+          "source_name": "Humanity's Last Exam (no tools, text-only)",
+          "value": 64.4,
+          "raw_value": "64.4%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/humanity's-last-exam-(no-tools,-text-only)",
+          "capabilities": [
+            "math"
+          ],
+          "source_column_indices": {
+            "math": 16
+          },
+          "source_population": 17
         }
       },
       "source_updated_at": null
@@ -497,7 +515,7 @@
             "math"
           ],
           "source_column_indices": {
-            "math": 8
+            "math": 9
           },
           "source_population": 123
         }
@@ -845,9 +863,9 @@
             "math"
           ],
           "source_column_indices": {
-            "math": 9
+            "math": 8
           },
-          "source_population": 28
+          "source_population": 29
         },
         "llmstats__mmlu-pro": {
           "benchmark_id": "llmstats__mmlu-pro",
@@ -922,7 +940,7 @@
             "math"
           ],
           "source_column_indices": {
-            "math": 8
+            "math": 9
           },
           "source_population": 123
         }
@@ -952,7 +970,7 @@
     },
     {
       "category_rank": 27.0,
-      "category_score": 38.1,
+      "category_score": 38.4,
       "source_name": "DeepSeek-V4-Pro-0813",
       "provider": "DeepSeek",
       "source_model_id": "deepseek-v4-pro-0813",
@@ -968,33 +986,30 @@
       "is_sota": false,
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {},
+      "benchmark_observations": {
+        "llmstats__humanity-s-last-exam-no-tools-text-only": {
+          "benchmark_id": "llmstats__humanity-s-last-exam-no-tools-text-only",
+          "canonical_name": "Humanity's Last Exam (no tools, text-only)",
+          "source_name": "Humanity's Last Exam (no tools, text-only)",
+          "value": 42.7,
+          "raw_value": "42.7%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/humanity's-last-exam-(no-tools,-text-only)",
+          "capabilities": [
+            "math"
+          ],
+          "source_column_indices": {
+            "math": 16
+          },
+          "source_population": 17
+        }
+      },
       "source_updated_at": null
     },
     {
       "category_rank": 28.0,
       "category_score": 38.0,
-      "source_name": "Claude Sonnet 5.5",
-      "provider": "Anthropic",
-      "source_model_id": "claude-sonnet-5-5",
-      "source_model_url": "https://llm-stats.com/models/claude-sonnet-5-5",
-      "license": "Proprietary",
-      "family_id": "anthropic/claude-sonnet-5-5",
-      "matched_aa_family_id": null,
-      "match_status": "source_missing",
-      "match_confidence": 0.0,
-      "score_status": "llmstats_only",
-      "score_status_label": "LLMStats only",
-      "availability_class": "unknown",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {},
-      "source_updated_at": null
-    },
-    {
-      "category_rank": 29.0,
-      "category_score": 37.9,
       "source_name": "Sakana Namazu",
       "provider": "Sakana AI",
       "source_model_id": "sakana-namazu",
@@ -1024,9 +1039,9 @@
             "math"
           ],
           "source_column_indices": {
-            "math": 9
+            "math": 8
           },
-          "source_population": 28
+          "source_population": 29
         },
         "llmstats__mmlu-pro": {
           "benchmark_id": "llmstats__mmlu-pro",
@@ -1049,7 +1064,7 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 30.0,
+      "category_rank": 29.0,
       "category_score": 37.9,
       "source_name": "GPT-5.5 Pro",
       "provider": "OpenAI",
@@ -1067,6 +1082,79 @@
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
       "benchmark_observations": {},
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 30.0,
+      "category_score": 37.8,
+      "source_name": "Kimi K2-Thinking-0905",
+      "provider": "Moonshot AI",
+      "source_model_id": "kimi-k2-thinking-0905",
+      "source_model_url": "https://llm-stats.com/models/kimi-k2-thinking-0905",
+      "license": "Open Source",
+      "family_id": "moonshot-ai/kimi-k2-thinking-0905",
+      "matched_aa_family_id": null,
+      "match_status": "source_missing",
+      "match_confidence": 0.0,
+      "score_status": "llmstats_only",
+      "score_status_label": "LLMStats only",
+      "availability_class": "unknown",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {
+        "scicode": {
+          "benchmark_id": "scicode",
+          "canonical_name": "SciCode",
+          "source_name": "SciCode",
+          "value": 44.8,
+          "raw_value": "44.8%",
+          "version": "source-reported",
+          "provenance": "Separate source observations; never averaged",
+          "source_url": "https://llm-stats.com/benchmarks/scicode",
+          "capabilities": [
+            "math"
+          ],
+          "source_column_indices": {
+            "math": 7
+          },
+          "source_population": 37
+        },
+        "aime_2025": {
+          "benchmark_id": "aime_2025",
+          "canonical_name": "AIME 2025",
+          "source_name": "AIME 2025",
+          "value": 100.0,
+          "raw_value": "100.0%",
+          "version": "2025",
+          "provenance": "Separate source observations; never averaged",
+          "source_url": "https://llm-stats.com/benchmarks/aime-2025",
+          "capabilities": [
+            "math"
+          ],
+          "source_column_indices": {
+            "math": 9
+          },
+          "source_population": 123
+        },
+        "llmstats__mmlu-pro": {
+          "benchmark_id": "llmstats__mmlu-pro",
+          "canonical_name": "MMLU-Pro",
+          "source_name": "MMLU-Pro",
+          "value": 84.6,
+          "raw_value": "84.6%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/mmlu-pro",
+          "capabilities": [
+            "math"
+          ],
+          "source_column_indices": {
+            "math": 10
+          },
+          "source_population": 144
+        }
+      },
       "source_updated_at": null
     }
   ],
