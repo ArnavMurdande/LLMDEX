@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-23T04:57:43.927643+00:00",
+  "generated_at": "2026-12-23T17:30:59.931240+00:00",
   "methodology_version": "LLMStats source-native current",
   "source": "LLMStats",
-  "source_updated_at": "2026-12-23T04:58:08.698607+00:00",
+  "source_updated_at": "2026-12-23T17:31:27.024479+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 111,
+    "rows_scraped": 112,
     "expected_range": [
       20,
       250
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 24.764,
-    "timestamp": "2026-12-23T04:58:08.698607+00:00",
+    "duration_seconds": 27.089,
+    "timestamp": "2026-12-23T17:31:27.024479+00:00",
     "parse_warning_count": 0,
     "warnings": [],
-    "last_successful_update": "2026-12-23T04:58:08.698607+00:00",
+    "last_successful_update": "2026-12-23T17:31:27.024479+00:00",
     "schema_changes": []
   },
   "capability": "math",
@@ -126,7 +126,7 @@
     },
     {
       "category_rank": 2.0,
-      "category_score": 47.0,
+      "category_score": 47.1,
       "source_name": "Claude Fable 5.2",
       "provider": "Anthropic",
       "source_model_id": "claude-fable-5-2",
@@ -189,7 +189,46 @@
     },
     {
       "category_rank": 5.0,
-      "category_score": 42.7,
+      "category_score": 42.6,
+      "source_name": "Gemini 3.1 Pro",
+      "provider": "Google",
+      "source_model_id": "gemini-3.1-pro-preview",
+      "source_model_url": "https://llm-stats.com/models/gemini-3.1-pro-preview",
+      "license": "Proprietary",
+      "family_id": "google/gemini-3-1-pro-preview",
+      "matched_aa_family_id": "google/gemini-3-1-pro-preview",
+      "match_status": "matched_manual",
+      "match_confidence": 1.0,
+      "score_status": "consensus",
+      "score_status_label": "Consensus",
+      "availability_class": "proprietary",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {
+        "scicode": {
+          "benchmark_id": "scicode",
+          "canonical_name": "SciCode",
+          "source_name": "SciCode",
+          "value": 59.0,
+          "raw_value": "59.0%",
+          "version": "source-reported",
+          "provenance": "Separate source observations; never averaged",
+          "source_url": "https://llm-stats.com/benchmarks/scicode",
+          "capabilities": [
+            "math"
+          ],
+          "source_column_indices": {
+            "math": 7
+          },
+          "source_population": 37
+        }
+      },
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 6.0,
+      "category_score": 42.6,
       "source_name": "Qwen3.7 Max",
       "provider": "Alibaba",
       "source_model_id": "qwen3.7-max",
@@ -239,45 +278,6 @@
             "math": 10
           },
           "source_population": 144
-        }
-      },
-      "source_updated_at": null
-    },
-    {
-      "category_rank": 6.0,
-      "category_score": 42.6,
-      "source_name": "Gemini 3.1 Pro",
-      "provider": "Google",
-      "source_model_id": "gemini-3.1-pro-preview",
-      "source_model_url": "https://llm-stats.com/models/gemini-3.1-pro-preview",
-      "license": "Proprietary",
-      "family_id": "google/gemini-3-1-pro-preview",
-      "matched_aa_family_id": "google/gemini-3-1-pro-preview",
-      "match_status": "matched_manual",
-      "match_confidence": 1.0,
-      "score_status": "consensus",
-      "score_status_label": "Consensus",
-      "availability_class": "proprietary",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {
-        "scicode": {
-          "benchmark_id": "scicode",
-          "canonical_name": "SciCode",
-          "source_name": "SciCode",
-          "value": 59.0,
-          "raw_value": "59.0%",
-          "version": "source-reported",
-          "provenance": "Separate source observations; never averaged",
-          "source_url": "https://llm-stats.com/benchmarks/scicode",
-          "capabilities": [
-            "math"
-          ],
-          "source_column_indices": {
-            "math": 7
-          },
-          "source_population": 37
         }
       },
       "source_updated_at": null
@@ -407,7 +407,7 @@
     },
     {
       "category_rank": 12.0,
-      "category_score": 41.2,
+      "category_score": 40.9,
       "source_name": "GLM-5.2",
       "provider": "Z AI",
       "source_model_id": "glm-5.2",
@@ -889,27 +889,6 @@
     },
     {
       "category_rank": 24.0,
-      "category_score": 38.6,
-      "source_name": "GPT-5.5",
-      "provider": "OpenAI",
-      "source_model_id": "gpt-5.5",
-      "source_model_url": "https://llm-stats.com/models/gpt-5.5",
-      "license": "Proprietary",
-      "family_id": "openai/gpt-5-5",
-      "matched_aa_family_id": null,
-      "match_status": "identity_unresolved",
-      "match_confidence": 0.7778,
-      "score_status": "identity_review",
-      "score_status_label": "Identity review",
-      "availability_class": "unknown",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {},
-      "source_updated_at": null
-    },
-    {
-      "category_rank": 25.0,
       "category_score": 38.5,
       "source_name": "GPT-5.2 Pro",
       "provider": "OpenAI",
@@ -948,8 +927,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 26.0,
-      "category_score": 38.4,
+      "category_rank": 25.0,
+      "category_score": 38.5,
       "source_name": "Kimi K3.1 Pro",
       "provider": "MoonshotAI",
       "source_model_id": "kimi-k3.1-pro",
@@ -969,8 +948,8 @@
       "source_updated_at": null
     },
     {
-      "category_rank": 27.0,
-      "category_score": 38.4,
+      "category_rank": 26.0,
+      "category_score": 38.5,
       "source_name": "DeepSeek-V4-Pro-0813",
       "provider": "DeepSeek",
       "source_model_id": "deepseek-v4-pro-0813",
@@ -1005,6 +984,27 @@
           "source_population": 17
         }
       },
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 27.0,
+      "category_score": 38.2,
+      "source_name": "GPT-5.5",
+      "provider": "OpenAI",
+      "source_model_id": "gpt-5.5",
+      "source_model_url": "https://llm-stats.com/models/gpt-5.5",
+      "license": "Proprietary",
+      "family_id": "openai/gpt-5-5",
+      "matched_aa_family_id": null,
+      "match_status": "identity_unresolved",
+      "match_confidence": 0.7778,
+      "score_status": "identity_review",
+      "score_status_label": "Identity review",
+      "availability_class": "unknown",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {},
       "source_updated_at": null
     },
     {
@@ -1065,27 +1065,6 @@
     },
     {
       "category_rank": 29.0,
-      "category_score": 37.9,
-      "source_name": "GPT-5.5 Pro",
-      "provider": "OpenAI",
-      "source_model_id": "gpt-5.5-pro",
-      "source_model_url": "https://llm-stats.com/models/gpt-5.5-pro",
-      "license": "Proprietary",
-      "family_id": "openai/gpt-5-5-pro",
-      "matched_aa_family_id": "openai/gpt-5-5-pro",
-      "match_status": "matched_family",
-      "match_confidence": 0.95,
-      "score_status": "consensus",
-      "score_status_label": "Consensus",
-      "availability_class": "proprietary",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {},
-      "source_updated_at": null
-    },
-    {
-      "category_rank": 30.0,
       "category_score": 37.8,
       "source_name": "Kimi K2-Thinking-0905",
       "provider": "Moonshot AI",
@@ -1155,6 +1134,27 @@
           "source_population": 144
         }
       },
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 30.0,
+      "category_score": 37.6,
+      "source_name": "GLM-5.3-Flash",
+      "provider": "Z AI",
+      "source_model_id": "glm-5.3-flash",
+      "source_model_url": "https://llm-stats.com/models/glm-5.3-flash",
+      "license": "Open Source",
+      "family_id": "z-ai/glm-5-3-flash",
+      "matched_aa_family_id": null,
+      "match_status": "source_missing",
+      "match_confidence": 0.0,
+      "score_status": "llmstats_only",
+      "score_status_label": "LLMStats only",
+      "availability_class": "unknown",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {},
       "source_updated_at": null
     }
   ],
