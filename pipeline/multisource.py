@@ -425,6 +425,7 @@ def _quality_report(
 def publish_multisource(
     *,
     aa_index_path: Optional[Path] = None,
+    aa_report: Optional[dict] = None,
     llmstats_result: Optional[ScrapeResult] = None,
     generated_at: Optional[str] = None,
 ) -> Dict[str, Any]:
@@ -437,7 +438,9 @@ def publish_multisource(
 
     live_result = llmstats_result or scrape_llmstats()
     llmstats_rows, llmstats_health, used_fallback = _use_live_or_fallback(live_result)
-    aa_health = _health_from_current_aa(aa_rows, timestamp)
+    aa_health = dict(aa_report) if aa_report else _health_from_current_aa(aa_rows, timestamp)
+    if aa_report and not aa_health.get("last_successful_update"):
+        aa_health["last_successful_update"] = aa_report.get("timestamp") or timestamp
     overrides = _load_json(DATA_DIR / "identity" / "manual_overrides.json", {})
     enriched_aa, registry = enrich_aa_rows(aa_rows)
     consensus = build_consensus(

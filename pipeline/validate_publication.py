@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 import csv
 import sys
 from pathlib import Path
@@ -25,6 +26,37 @@ def _read_csv(relative_path: str):
         return list(csv.DictReader(file))
 
 
+def validate_metrics(index: list[dict]) -> None:
+    """Fail closed if upstream headers change or a metric gets lost in merging."""
+    from scraper.scrape_artificialanalysis import _model_to_scraped_row
+    from pipeline.scoring import compute_speed_index, compute_cost_index, compute_composite_index
+
+    for field in ("tokens_per_second", "latency_seconds", "intelligence_score"):
+        if not any(row.get(field) is not None for row in index):
+            raise ValueError(f"No {field} values. Check upstream column names.")
+    for row in index:
+        name = row.get("model_name") or row.get("canonical_name")
+        if not row.get("source_details"):
+            raise ValueError(f"Source observations missing for {name}")
+        raw = _model_to_scraped_row({"name": name, "source_rank": row.get("source_rank") or 1,
+                                     "source_details": row["source_details"]})
+        def check(field, expected):
+            actual = row.get(field)
+            if actual != expected and (actual is None or expected is None
+                    or not math.isclose(actual, expected, abs_tol=0.000051)):
+                raise ValueError(f"{name}: {field} expected {expected}, published {actual}")
+
+        for field in ("tokens_per_second", "latency_seconds", "latency_first_token",
+                      "terminalbench_v21", "cache_read_cost_per_1m", "cache_write_cost_per_1m",
+                      "intelligence_score", "aa_official_coding_index"):
+            check(field, getattr(raw, field))
+        speed = compute_speed_index(row)
+        cost = compute_cost_index(row)
+        check("speed_index", speed)
+        check("cost_index", cost)
+        check("composite_index", compute_composite_index(raw.intelligence_score, cost, speed))
+
+
 def validate_publication() -> None:
     index = _read("data/index/latest.json")
     history = _read("data/history/family_growth.json")
@@ -38,6 +70,7 @@ def validate_publication() -> None:
 
     if len(index) < 100:
         raise ValueError(f"Index unexpectedly small: {len(index)} rows")
+    validate_metrics(index)
     ranked = [row for row in index if row.get("performance_rank") is not None]
     if not ranked or min(row["performance_rank"] for row in ranked) != 1:
         raise ValueError("Performance ranking has no rank 1")

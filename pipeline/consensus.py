@@ -454,23 +454,12 @@ def build_consensus(
         for row in consensus_families
         if row["availability_class"] in {"open_source", "open_weights"}
     ]
-    sota_family_id = (
-        max(proprietary, key=lambda row: (row["llmdex_score"], row["family_id"]))[
-            "family_id"
-        ]
-        if proprietary
-        else None
-    )
-    open_sota_family_id = (
-        max(open_models, key=lambda row: (row["llmdex_score"], row["family_id"]))[
-            "family_id"
-        ]
-        if open_models
-        else None
-    )
-    for family in family_records:
-        family["is_sota"] = family["family_id"] == sota_family_id
-        family["is_open_sota"] = family["family_id"] == open_sota_family_id
+    # Ties are shared, independent of provider spelling and input order.
+    for candidates, flag in ((proprietary, "is_sota"), (open_models, "is_open_sota")):
+        best = max((row["llmdex_score"] for row in candidates), default=None)
+        leaders = {row["family_id"] for row in candidates if row["llmdex_score"] == best}
+        for family in family_records:
+            family[flag] = family["family_id"] in leaders
 
     family_by_id = {row["family_id"]: row for row in family_records}
     enriched_aa: List[Dict[str, Any]] = []

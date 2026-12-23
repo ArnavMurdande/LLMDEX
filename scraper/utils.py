@@ -17,17 +17,11 @@ import logging
 from contextlib import contextmanager
 from typing import Generator, Optional
 
-from selenium import webdriver
-from selenium.webdriver.chrome.options import Options
-from selenium.webdriver.chrome.service import Service
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
-from selenium.common.exceptions import (
-    TimeoutException,
-    WebDriverException,
-    NoSuchElementException,
-)
-from webdriver_manager.chrome import ChromeDriverManager
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from selenium import webdriver
+    from selenium.webdriver.chrome.options import Options
 
 logger = logging.getLogger(__name__)
 
@@ -53,6 +47,8 @@ class PartialPageError(ScraperBrowserError):
 
 def _build_chrome_options(headless: bool = True) -> Options:
     """Construct Chrome options with stability flags for CI environments."""
+    from selenium.webdriver.chrome.options import Options
+
     options = Options()
     if headless:
         options.add_argument("--headless=new")  # Modern headless mode
@@ -83,6 +79,11 @@ def managed_driver(headless: bool = True) -> Generator[webdriver.Chrome, None, N
 
     The driver is ALWAYS quit, even on exception.
     """
+    from selenium import webdriver
+    from selenium.webdriver.chrome.service import Service
+    from selenium.common.exceptions import WebDriverException
+    from webdriver_manager.chrome import ChromeDriverManager
+
     driver = None
     try:
         service = Service(ChromeDriverManager().install())
@@ -117,6 +118,9 @@ def navigate_with_retry(
 
     Raises ScraperBrowserError if all retries are exhausted.
     """
+    from selenium.common.exceptions import TimeoutException, WebDriverException
+    from selenium.webdriver.support.ui import WebDriverWait
+
     last_error: Optional[Exception] = None
     for attempt in range(1, retries + 1):
         try:
@@ -167,6 +171,9 @@ def wait_for_element(
     timeout: int = 15,
 ) -> None:
     """Wait until an element is present in the DOM. Raises TimeoutException."""
+    from selenium.webdriver.support.ui import WebDriverWait
+    from selenium.webdriver.support import expected_conditions as EC
+
     WebDriverWait(driver, timeout).until(
         EC.presence_of_element_located((by, value))
     )
