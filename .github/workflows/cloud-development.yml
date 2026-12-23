@@ -1,0 +1,25 @@
+name: Cloud development checks
+on:
+  push:
+    branches: [mobile/llmdex]
+  pull_request:
+    branches: [mobile/llmdex]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: bash scripts/cloud-setup.sh
+      - run: bash scripts/cloud-check.sh

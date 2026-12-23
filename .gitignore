@@ -45,3 +45,11 @@ data/sentiment_cache/*.json
 # ─── Build output ───
 _site/
 node_modules/
+
+# Private development inputs
+.env.*
+!.env.example
+.venv/
+**/uploads/
+*.pem
+*.key
