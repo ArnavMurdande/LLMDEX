@@ -9,13 +9,13 @@ import os
 import shutil
 import tempfile
 import unittest
+from unittest.mock import patch
 from html.parser import HTMLParser
 from pathlib import Path
 
 from pipeline.export_powerbi import clean_llmstats_display_name, run_exports
 
 ROOT = Path(__file__).resolve().parents[1]
-POWERBI_DIR = ROOT / "data" / "powerbi" / "v1"
 
 
 class _CardCollector(HTMLParser):
@@ -41,8 +41,12 @@ class _CardCollector(HTMLParser):
 class PowerBIExportsTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        # Run exporter to ensure files exist
-        run_exports(include_git_history=False)
+        # Fixture exports must never overwrite the published history or manifest.
+        sandbox = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(sandbox.cleanup)
+        cls.export_dir = Path(sandbox.name)
+        with patch("pipeline.export_powerbi.POWERBI_DIR", cls.export_dir):
+            run_exports(include_git_history=False)
 
     def test_01_primary_export_files_exist(self):
         required_files = [
@@ -56,7 +60,7 @@ class PowerBIExportsTests(unittest.TestCase):
             "data_dictionary.csv",
         ]
         for fn in required_files:
-            p = POWERBI_DIR / fn
+            p = self.export_dir / fn
             self.assertTrue(p.is_file(), f"Expected export file missing: {p}")
             self.assertGreater(p.stat().st_size, 0, f"Export file is empty: {p}")
 
@@ -80,7 +84,7 @@ class PowerBIExportsTests(unittest.TestCase):
         self.assertFalse(ok4)
 
         # Assert exported CSV does not contain malformed names
-        with open(POWERBI_DIR / "llmstats_benchmarks.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "llmstats_benchmarks.csv", "r", encoding="utf-8-sig") as f:
             reader = csv.DictReader(f)
             names = [r["source_name"] for r in reader]
             self.assertNotIn("25Claude 3.7 Sonnet", names)
@@ -88,7 +92,7 @@ class PowerBIExportsTests(unittest.TestCase):
             self.assertNotIn("29Gemini 2.5 Pro", names)
 
     def test_03_fallback_family_ids_and_matched_integrity(self):
-        with open(POWERBI_DIR / "llmstats_benchmarks.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "llmstats_benchmarks.csv", "r", encoding="utf-8-sig") as f:
             reader = csv.DictReader(f)
             for r in reader:
                 fid = r["family_id"]
@@ -99,11 +103,11 @@ class PowerBIExportsTests(unittest.TestCase):
                     self.assertNotIn("29gemini", fid)
 
     def test_04_llmstats_general_category_score_and_rank(self):
-        manifest = json.loads((POWERBI_DIR / "manifest.json").read_text(encoding="utf-8"))
+        manifest = json.loads((self.export_dir / "manifest.json").read_text(encoding="utf-8"))
         self.assertIn("llmstats_general_row_count", manifest)
         self.assertGreater(manifest["llmstats_general_row_count"], 0)
 
-        with open(POWERBI_DIR / "llmstats_benchmarks.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "llmstats_benchmarks.csv", "r", encoding="utf-8-sig") as f:
             reader = csv.DictReader(f)
             gen_rows = [r for r in reader if r["capability"] == "general"]
             self.assertGreater(len(gen_rows), 0)
@@ -111,7 +115,7 @@ class PowerBIExportsTests(unittest.TestCase):
             self.assertGreater(len(populated_scores), 0)
 
     def test_05_provider_enrichment_from_approved_metadata(self):
-        manifest = json.loads((POWERBI_DIR / "manifest.json").read_text(encoding="utf-8"))
+        manifest = json.loads((self.export_dir / "manifest.json").read_text(encoding="utf-8"))
         self.assertGreater(manifest["llmstats_provider_populated_count"], 0)
         total_rows = manifest.get("llmstats_provider_populated_count", 0) + manifest.get("llmstats_provider_missing_count", 0)
         self.assertGreater(total_rows, 0)
@@ -120,13 +124,13 @@ class PowerBIExportsTests(unittest.TestCase):
         self.assertGreaterEqual(coverage, 0.90)
         self.assertLessEqual(manifest.get("llmstats_provider_missing_count", 0), 10)
 
-        with open(POWERBI_DIR / "llmstats_benchmarks.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "llmstats_benchmarks.csv", "r", encoding="utf-8-sig") as f:
             reader = csv.DictReader(f)
             for r in reader:
                 self.assertNotEqual(r["provider"], "", f"Unpopulated provider in row: {r['source_name']}")
 
     def test_06_json_native_typing_in_combined(self):
-        doc = json.loads((POWERBI_DIR / "combined_latest.json").read_text(encoding="utf-8"))
+        doc = json.loads((self.export_dir / "combined_latest.json").read_text(encoding="utf-8"))
         self.assertEqual(doc["schema_version"], "powerbi-v2-wide")
 
         aa_models = doc["artificial_analysis"]["models"]
@@ -154,12 +158,12 @@ class PowerBIExportsTests(unittest.TestCase):
         check_types(doc)
 
     def test_07_dedicated_consensus_array(self):
-        doc = json.loads((POWERBI_DIR / "combined_latest.json").read_text(encoding="utf-8"))
+        doc = json.loads((self.export_dir / "combined_latest.json").read_text(encoding="utf-8"))
         self.assertIn("consensus", doc["llmdex"])
         consensus = doc["llmdex"]["consensus"]
         self.assertGreater(len(consensus), 0)
 
-        manifest = json.loads((POWERBI_DIR / "manifest.json").read_text(encoding="utf-8"))
+        manifest = json.loads((self.export_dir / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["consensus_family_count"], len(consensus))
 
         for c in consensus:
@@ -168,14 +172,14 @@ class PowerBIExportsTests(unittest.TestCase):
             self.assertIsNotNone(c.get("llmdex_rank"))
 
     def test_08_reserved_aa_columns_in_csv_and_dictionary(self):
-        with open(POWERBI_DIR / "artificial_analysis_benchmarks.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "artificial_analysis_benchmarks.csv", "r", encoding="utf-8-sig") as f:
             reader = csv.DictReader(f)
             fieldnames = reader.fieldnames or []
             self.assertIn("aa_aime25", fieldnames)
             self.assertIn("aa_livecodebench", fieldnames)
             self.assertIn("aa_arena_elo", fieldnames)
 
-        with open(POWERBI_DIR / "data_dictionary.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "data_dictionary.csv", "r", encoding="utf-8-sig") as f:
             reader = csv.DictReader(f)
             dict_rows = {r["column_name"]: r for r in reader if r["table_name"] == "artificial_analysis_benchmarks"}
             self.assertEqual(dict_rows["aa_aime25"]["currently_populated"], "False")
@@ -183,7 +187,7 @@ class PowerBIExportsTests(unittest.TestCase):
 
     def test_09_history_record_typing_and_proprietary_preservation(self):
         proprietary_fids = {"openai/gpt-3-5-turbo", "openai/gpt-4", "anthropic/claude-instant"}
-        with open(POWERBI_DIR / "model_family_history.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "model_family_history.csv", "r", encoding="utf-8-sig") as f:
             reader = csv.DictReader(f)
             for row in reader:
                 if row["family_id"] in proprietary_fids:
@@ -192,7 +196,7 @@ class PowerBIExportsTests(unittest.TestCase):
     def test_10_natural_keys_uniqueness(self):
         # AA natural key
         seen_aa = set()
-        with open(POWERBI_DIR / "artificial_analysis_benchmarks.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "artificial_analysis_benchmarks.csv", "r", encoding="utf-8-sig") as f:
             for r in csv.DictReader(f):
                 k = (r["snapshot_date"], r["model_key"])
                 self.assertNotIn(k, seen_aa, f"Duplicate AA key: {k}")
@@ -200,7 +204,7 @@ class PowerBIExportsTests(unittest.TestCase):
 
         # LLMStats natural key
         seen_llm = set()
-        with open(POWERBI_DIR / "llmstats_benchmarks.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "llmstats_benchmarks.csv", "r", encoding="utf-8-sig") as f:
             for r in csv.DictReader(f):
                 k = (r["snapshot_date"], r["capability"], r["source_model_id"] or r["source_name"])
                 self.assertNotIn(k, seen_llm, f"Duplicate LLMStats key: {k}")
@@ -208,7 +212,7 @@ class PowerBIExportsTests(unittest.TestCase):
 
         # History natural key
         seen_hist = set()
-        with open(POWERBI_DIR / "model_family_history.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "model_family_history.csv", "r", encoding="utf-8-sig") as f:
             for r in csv.DictReader(f):
                 k = (r["observation_date"], r["family_id"], r["record_type"])
                 self.assertNotIn(k, seen_hist, f"Duplicate History key: {k}")
@@ -241,7 +245,7 @@ class PowerBIExportsTests(unittest.TestCase):
             "website_url", "logo_url", "logo_dark_url", "brand_color",
             "founded_year", "is_active", "metadata_source_url", "metadata_verified_at",
         ]
-        with open(POWERBI_DIR / "provider_metadata.csv", "r", encoding="utf-8-sig") as f:
+        with open(self.export_dir / "provider_metadata.csv", "r", encoding="utf-8-sig") as f:
             reader = csv.DictReader(f)
             rows = list(reader)
             self.assertEqual(expected, reader.fieldnames)
@@ -257,7 +261,7 @@ class PowerBIExportsTests(unittest.TestCase):
             self.assertTrue((ROOT / "website" / "assets" / "providers" / f"{row['provider_id']}.svg").is_file())
         provider_ids = set(ids)
         for filename in ("artificial_analysis_benchmarks.csv", "llmstats_benchmarks.csv", "model_family_history.csv"):
-            with open(POWERBI_DIR / filename, "r", encoding="utf-8-sig") as f:
+            with open(self.export_dir / filename, "r", encoding="utf-8-sig") as f:
                 fact_rows = list(csv.DictReader(f))
             self.assertIn("provider_id", fact_rows[0])
             for row in fact_rows:
