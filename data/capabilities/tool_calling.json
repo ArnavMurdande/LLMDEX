@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-22T17:40:26.065489+00:00",
+  "generated_at": "2026-12-23T00:48:33.857880+00:00",
   "methodology_version": "LLMStats source-native current",
   "source": "LLMStats",
-  "source_updated_at": "2026-12-22T17:40:53.982417+00:00",
+  "source_updated_at": "2026-12-23T00:48:59.698756+00:00",
   "source_health": {
     "source": "LLMStats",
-    "rows_scraped": 110,
+    "rows_scraped": 111,
     "expected_range": [
       20,
       250
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 27.912,
-    "timestamp": "2026-12-22T17:40:53.982417+00:00",
+    "duration_seconds": 25.835,
+    "timestamp": "2026-12-23T00:48:59.698756+00:00",
     "parse_warning_count": 0,
     "warnings": [],
-    "last_successful_update": "2026-12-22T17:40:53.982417+00:00",
+    "last_successful_update": "2026-12-23T00:48:59.698756+00:00",
     "schema_changes": []
   },
   "capability": "tool_calling",
@@ -113,10 +113,10 @@
       "license": "Proprietary",
       "family_id": "anthropic/claude-mythos-5-2",
       "matched_aa_family_id": null,
-      "match_status": "source_missing",
-      "match_confidence": 0.0,
-      "score_status": "llmstats_only",
-      "score_status_label": "LLMStats only",
+      "match_status": "identity_unresolved",
+      "match_confidence": 0.75,
+      "score_status": "identity_review",
+      "score_status_label": "Identity review",
       "availability_class": "unknown",
       "is_sota": false,
       "is_open_sota": false,
@@ -250,12 +250,12 @@
       "source_model_url": "https://llm-stats.com/models/claude-fable-5-2",
       "license": "Proprietary",
       "family_id": "anthropic/claude-fable-5-2",
-      "matched_aa_family_id": null,
-      "match_status": "source_missing",
-      "match_confidence": 0.0,
-      "score_status": "llmstats_only",
-      "score_status_label": "LLMStats only",
-      "availability_class": "unknown",
+      "matched_aa_family_id": "anthropic/claude-fable-5-2",
+      "match_status": "matched_family",
+      "match_confidence": 0.95,
+      "score_status": "consensus",
+      "score_status_label": "Consensus",
+      "availability_class": "proprietary",
       "is_sota": false,
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
@@ -310,13 +310,13 @@
       "source_model_url": "https://llm-stats.com/models/claude-opus-5-6",
       "license": "Proprietary",
       "family_id": "anthropic/claude-opus-5-6",
-      "matched_aa_family_id": null,
-      "match_status": "source_missing",
-      "match_confidence": 0.0,
-      "score_status": "llmstats_only",
-      "score_status_label": "LLMStats only",
-      "availability_class": "unknown",
-      "is_sota": false,
+      "matched_aa_family_id": "anthropic/claude-opus-5-6",
+      "match_status": "matched_family",
+      "match_confidence": 0.95,
+      "score_status": "consensus",
+      "score_status_label": "Consensus",
+      "availability_class": "proprietary",
+      "is_sota": true,
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
       "benchmark_observations": {},
@@ -388,10 +388,10 @@
       "license": "Proprietary",
       "family_id": "anthropic/claude-sonnet-5-5",
       "matched_aa_family_id": null,
-      "match_status": "source_missing",
-      "match_confidence": 0.0,
-      "score_status": "llmstats_only",
-      "score_status_label": "LLMStats only",
+      "match_status": "identity_unresolved",
+      "match_confidence": 0.8,
+      "score_status": "identity_review",
+      "score_status_label": "Identity review",
       "availability_class": "unknown",
       "is_sota": false,
       "is_open_sota": false,
@@ -453,7 +453,7 @@
       "score_status": "consensus",
       "score_status_label": "Consensus",
       "availability_class": "proprietary",
-      "is_sota": true,
+      "is_sota": false,
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
       "benchmark_observations": {},
@@ -547,7 +547,7 @@
       "family_id": "anthropic/claude-opus-5-5",
       "matched_aa_family_id": null,
       "match_status": "identity_unresolved",
-      "match_confidence": 0.7742,
+      "match_confidence": 0.8,
       "score_status": "identity_review",
       "score_status_label": "Identity review",
       "availability_class": "unknown",
@@ -1004,12 +1004,12 @@
       "source_model_url": "https://llm-stats.com/models/claude-sonnet-5-6",
       "license": "Proprietary",
       "family_id": "anthropic/claude-sonnet-5-6",
-      "matched_aa_family_id": null,
-      "match_status": "source_missing",
-      "match_confidence": 0.0,
-      "score_status": "llmstats_only",
-      "score_status_label": "LLMStats only",
-      "availability_class": "unknown",
+      "matched_aa_family_id": "anthropic/claude-sonnet-5-6",
+      "match_status": "matched_family",
+      "match_confidence": 0.95,
+      "score_status": "consensus",
+      "score_status_label": "Consensus",
+      "availability_class": "proprietary",
       "is_sota": false,
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
@@ -1257,12 +1257,10 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
           "capabilities": [
-            "coding",
             "reasoning",
             "tool_calling"
           ],
           "source_column_indices": {
-            "coding": 13,
             "reasoning": 7,
             "tool_calling": 7
           },
@@ -1463,11 +1461,11 @@
       "category_rank": 25.0,
       "category_score": 30.0,
       "source_name": "GLM-5.3",
-      "provider": "ZAI",
+      "provider": "Z AI",
       "source_model_id": "glm-5.3",
       "source_model_url": "https://llm-stats.com/models/glm-5.3",
       "license": "Open Source",
-      "family_id": "zai/glm-5-3",
+      "family_id": "z-ai/glm-5-3",
       "matched_aa_family_id": null,
       "match_status": "source_missing",
       "match_confidence": 0.0,
@@ -1478,23 +1476,6 @@
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
       "benchmark_observations": {
-        "llmstats__toolathlon": {
-          "benchmark_id": "llmstats__toolathlon",
-          "canonical_name": "Toolathlon",
-          "source_name": "Toolathlon",
-          "value": 73.0,
-          "raw_value": "73.0%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/toolathlon",
-          "capabilities": [
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "tool_calling": 11
-          },
-          "source_population": 42
-        },
         "llmstats__terminal-bench-2-1": {
           "benchmark_id": "llmstats__terminal-bench-2-1",
           "canonical_name": "Terminal-Bench 2.1",
@@ -1554,6 +1535,23 @@
           },
           "source_population": 32
         },
+        "llmstats__toolathlon": {
+          "benchmark_id": "llmstats__toolathlon",
+          "canonical_name": "Toolathlon",
+          "source_name": "Toolathlon",
+          "value": 73.0,
+          "raw_value": "73.0%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/toolathlon",
+          "capabilities": [
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "tool_calling": 11
+          },
+          "source_population": 42
+        },
         "llmstats__agents-last-exam": {
           "benchmark_id": "llmstats__agents-last-exam",
           "canonical_name": "Agents' Last Exam",
@@ -1584,10 +1582,10 @@
       "license": "Proprietary",
       "family_id": "anthropic/claude-mythos-5-1",
       "matched_aa_family_id": null,
-      "match_status": "source_missing",
-      "match_confidence": 0.0,
-      "score_status": "llmstats_only",
-      "score_status_label": "LLMStats only",
+      "match_status": "identity_unresolved",
+      "match_confidence": 0.75,
+      "score_status": "identity_review",
+      "score_status_label": "Identity review",
       "availability_class": "unknown",
       "is_sota": false,
       "is_open_sota": false,
@@ -1673,25 +1671,6 @@
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
       "benchmark_observations": {
-        "mcp_atlas": {
-          "benchmark_id": "mcp_atlas",
-          "canonical_name": "MCP Atlas",
-          "source_name": "MCP Atlas",
-          "value": 83.1,
-          "raw_value": "83.1%",
-          "version": "source-reported",
-          "provenance": "Source observation",
-          "source_url": "https://llm-stats.com/benchmarks/mcp-atlas",
-          "capabilities": [
-            "coding",
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "coding": 16,
-            "tool_calling": 9
-          },
-          "source_population": 44
-        },
         "llmstats__terminal-bench-2-1": {
           "benchmark_id": "llmstats__terminal-bench-2-1",
           "canonical_name": "Terminal-Bench 2.1",
@@ -1702,11 +1681,9 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
           "capabilities": [
-            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
-            "coding": 13,
             "tool_calling": 7
           },
           "source_population": 64
@@ -1721,14 +1698,29 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
           "capabilities": [
-            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
-            "coding": 17,
             "tool_calling": 8
           },
           "source_population": 42
+        },
+        "mcp_atlas": {
+          "benchmark_id": "mcp_atlas",
+          "canonical_name": "MCP Atlas",
+          "source_name": "MCP Atlas",
+          "value": 83.1,
+          "raw_value": "83.1%",
+          "version": "source-reported",
+          "provenance": "Source observation",
+          "source_url": "https://llm-stats.com/benchmarks/mcp-atlas",
+          "capabilities": [
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "tool_calling": 9
+          },
+          "source_population": 44
         }
       },
       "source_updated_at": null

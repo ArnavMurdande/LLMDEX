@@ -1,21 +1,66 @@
 [
   {
     "source": "llmstats",
-    "source_name": "Claude Opus 5.5",
-    "source_model_id": "claude-opus-5-5",
-    "source_model_url": "https://llm-stats.com/models/claude-opus-5-5",
+    "source_name": "Claude Mythos 5.2",
+    "source_model_id": "claude-mythos-5-2",
+    "source_model_url": "https://llm-stats.com/models/claude-mythos-5-2",
     "provider": "Anthropic",
-    "candidate_family_id": "anthropic/claude-haiku-5-5",
-    "candidate_family_name": "Claude Haiku 5.5",
+    "candidate_family_id": "anthropic/claude-opus-5-6",
+    "candidate_family_name": "Claude Opus 5.6",
     "match_status": "identity_unresolved",
-    "match_confidence": 0.7742,
+    "match_confidence": 0.75,
     "match_method": "fuzzy_review_candidate",
     "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
     "competing_candidates": [
       {
+        "family_id": "anthropic/claude-opus-5-6",
+        "family_name": "Claude Opus 5.6",
+        "similarity": 0.75
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Opus 5.5",
+    "source_model_id": "claude-opus-5-5",
+    "source_model_url": "https://llm-stats.com/models/claude-opus-5-5",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-opus-5-6",
+    "candidate_family_name": "Claude Opus 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-opus-5-6",
+        "family_name": "Claude Opus 5.6",
+        "similarity": 0.9333
+      },
+      {
         "family_id": "anthropic/claude-haiku-5-5",
         "family_name": "Claude Haiku 5.5",
         "similarity": 0.7742
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Sonnet 5.5",
+    "source_model_id": "claude-sonnet-5-5",
+    "source_model_url": "https://llm-stats.com/models/claude-sonnet-5-5",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-sonnet-5-6",
+    "candidate_family_name": "Claude Sonnet 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-sonnet-5-6",
+        "family_name": "Claude Sonnet 5.6",
+        "similarity": 0.9412
       }
     ]
   },
@@ -76,6 +121,26 @@
   },
   {
     "source": "llmstats",
+    "source_name": "Claude Opus 5",
+    "source_model_id": "claude-opus-5",
+    "source_model_url": "https://llm-stats.com/models/claude-opus-5",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-opus-5-6",
+    "candidate_family_name": "Claude Opus 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-opus-5-6",
+        "family_name": "Claude Opus 5.6",
+        "similarity": 0.9286
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
     "source_name": "GPT-6.1 Sol",
     "source_model_id": "gpt-6.1-sol",
     "source_model_url": "https://llm-stats.com/models/gpt-6.1-sol",
@@ -91,6 +156,46 @@
         "family_id": "openai/gpt-6-2-sol",
         "family_name": "GPT-6.2 Sol",
         "similarity": 0.9091
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Fable 5.1",
+    "source_model_id": "claude-fable-5-1",
+    "source_model_url": "https://llm-stats.com/models/claude-fable-5-1",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-fable-5-2",
+    "candidate_family_name": "Claude Fable 5.2",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-fable-5-2",
+        "family_name": "Claude Fable 5.2",
+        "similarity": 0.9375
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Fable 5",
+    "source_model_id": "claude-fable-5",
+    "source_model_url": "https://llm-stats.com/models/claude-fable-5",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-fable-5-2",
+    "candidate_family_name": "Claude Fable 5.2",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-fable-5-2",
+        "family_name": "Claude Fable 5.2",
+        "similarity": 0.9333
       }
     ]
   },
@@ -146,26 +251,6 @@
   },
   {
     "source": "llmstats",
-    "source_name": "Qwen3.8 Max",
-    "source_model_id": "qwen3.8-max",
-    "source_model_url": "https://llm-stats.com/models/qwen3.8-max",
-    "provider": "Alibaba",
-    "candidate_family_id": "alibaba/qwen3-5-0-8b",
-    "candidate_family_name": "Qwen3.5 0.8B",
-    "match_status": "identity_unresolved",
-    "match_confidence": 0.7368,
-    "match_method": "fuzzy_review_candidate",
-    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
-    "competing_candidates": [
-      {
-        "family_id": "alibaba/qwen3-5-0-8b",
-        "family_name": "Qwen3.5 0.8B",
-        "similarity": 0.7368
-      }
-    ]
-  },
-  {
-    "source": "llmstats",
     "source_name": "DeepSeek-V4.1-Flash",
     "source_model_id": "deepseek-v4.1-flash",
     "source_model_url": "https://llm-stats.com/models/deepseek-v4.1-flash",
@@ -191,6 +276,26 @@
   },
   {
     "source": "llmstats",
+    "source_name": "Claude Opus 4.8",
+    "source_model_id": "claude-opus-4-8",
+    "source_model_url": "https://llm-stats.com/models/claude-opus-4-8",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-opus-5-6",
+    "candidate_family_name": "Claude Opus 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-opus-5-6",
+        "family_name": "Claude Opus 5.6",
+        "similarity": 0.8667
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
     "source_name": "Qwen3.7 Max",
     "source_model_id": "qwen3.7-max",
     "source_model_url": "https://llm-stats.com/models/qwen3.7-max",
@@ -211,6 +316,26 @@
   },
   {
     "source": "llmstats",
+    "source_name": "Claude Opus 4.6",
+    "source_model_id": "claude-opus-4-6",
+    "source_model_url": "https://llm-stats.com/models/claude-opus-4-6",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-opus-5-6",
+    "candidate_family_name": "Claude Opus 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-opus-5-6",
+        "family_name": "Claude Opus 5.6",
+        "similarity": 0.9333
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
     "source_name": "DeepSeek-V4-Pro-Max",
     "source_model_id": "deepseek-v4-pro-max",
     "source_model_url": "https://llm-stats.com/models/deepseek-v4-pro-max",
@@ -226,6 +351,26 @@
         "family_id": "deepseek/deepseek-v4-pro-0813",
         "family_name": "DeepSeek V4 Pro 0813",
         "similarity": 0.8571
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Opus 4.7",
+    "source_model_id": "claude-opus-4-7",
+    "source_model_url": "https://llm-stats.com/models/claude-opus-4-7",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-opus-5-6",
+    "candidate_family_name": "Claude Opus 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-opus-5-6",
+        "family_name": "Claude Opus 5.6",
+        "similarity": 0.8667
       }
     ]
   },
@@ -326,6 +471,86 @@
   },
   {
     "source": "llmstats",
+    "source_name": "Qwen3.8 Max",
+    "source_model_id": "qwen3.8-max",
+    "source_model_url": "https://llm-stats.com/models/qwen3.8-max",
+    "provider": "Alibaba",
+    "candidate_family_id": "alibaba/qwen3-5-0-8b",
+    "candidate_family_name": "Qwen3.5 0.8B",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.7368,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "alibaba/qwen3-5-0-8b",
+        "family_name": "Qwen3.5 0.8B",
+        "similarity": 0.7368
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Opus 4.5",
+    "source_model_id": "claude-opus-4-5-20251101",
+    "source_model_url": "https://llm-stats.com/models/claude-opus-4-5-20251101",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-opus-5-6",
+    "candidate_family_name": "Claude Opus 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-opus-5-6",
+        "family_name": "Claude Opus 5.6",
+        "similarity": 0.8667
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Sonnet 4.6",
+    "source_model_id": "claude-sonnet-4-6",
+    "source_model_url": "https://llm-stats.com/models/claude-sonnet-4-6",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-sonnet-5-6",
+    "candidate_family_name": "Claude Sonnet 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-sonnet-5-6",
+        "family_name": "Claude Sonnet 5.6",
+        "similarity": 0.9412
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Sonnet 4.5",
+    "source_model_id": "claude-sonnet-4-5-20250929",
+    "source_model_url": "https://llm-stats.com/models/claude-sonnet-4-5-20250929",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-sonnet-5-6",
+    "candidate_family_name": "Claude Sonnet 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-sonnet-5-6",
+        "family_name": "Claude Sonnet 5.6",
+        "similarity": 0.8824
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
     "source_name": "Nova 2 Omni",
     "source_model_id": "nova-2-omni",
     "source_model_url": "https://llm-stats.com/models/nova-2-omni",
@@ -366,6 +591,26 @@
   },
   {
     "source": "llmstats",
+    "source_name": "Claude Opus 4",
+    "source_model_id": "claude-opus-4-20250514",
+    "source_model_url": "https://llm-stats.com/models/claude-opus-4-20250514",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-opus-5-6",
+    "candidate_family_name": "Claude Opus 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-opus-5-6",
+        "family_name": "Claude Opus 5.6",
+        "similarity": 0.8571
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
     "source_name": "Claude Haiku 4.5",
     "source_model_id": "claude-haiku-4-5-20251001",
     "source_model_url": "https://llm-stats.com/models/claude-haiku-4-5-20251001",
@@ -381,6 +626,66 @@
         "family_id": "anthropic/claude-haiku-5-5",
         "family_name": "Claude Haiku 5.5",
         "similarity": 0.9375
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Sonnet 4",
+    "source_model_id": "claude-sonnet-4-20250514",
+    "source_model_url": "https://llm-stats.com/models/claude-sonnet-4-20250514",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-sonnet-5-6",
+    "candidate_family_name": "Claude Sonnet 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-sonnet-5-6",
+        "family_name": "Claude Sonnet 5.6",
+        "similarity": 0.875
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Opus 4.1",
+    "source_model_id": "claude-opus-4-1-20250805",
+    "source_model_url": "https://llm-stats.com/models/claude-opus-4-1-20250805",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-opus-5-6",
+    "candidate_family_name": "Claude Opus 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-opus-5-6",
+        "family_name": "Claude Opus 5.6",
+        "similarity": 0.8667
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude 3.7 Sonnet",
+    "source_model_id": "claude-3-7-sonnet-20250219",
+    "source_model_url": "https://llm-stats.com/models/claude-3-7-sonnet-20250219",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-sonnet-5-6",
+    "candidate_family_name": "Claude Sonnet 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.7647,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-sonnet-5-6",
+        "family_name": "Claude Sonnet 5.6",
+        "similarity": 0.7647
       }
     ]
   },
@@ -431,6 +736,26 @@
         "family_id": "openai/gpt-6-1-terra",
         "family_name": "GPT-6.1 Terra",
         "similarity": 0.8462
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Sonnet 5",
+    "source_model_id": "claude-sonnet-5",
+    "source_model_url": "https://llm-stats.com/models/claude-sonnet-5",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-sonnet-5-6",
+    "candidate_family_name": "Claude Sonnet 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.8,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-sonnet-5-6",
+        "family_name": "Claude Sonnet 5.6",
+        "similarity": 0.9375
       }
     ]
   },
@@ -591,6 +916,26 @@
         "family_id": "meta/llama-3-3-instruct-70b",
         "family_name": "Llama 3.3 Instruct 70B",
         "similarity": 0.7556
+      }
+    ]
+  },
+  {
+    "source": "llmstats",
+    "source_name": "Claude Mythos 5.1",
+    "source_model_id": "claude-mythos-5-1",
+    "source_model_url": "https://llm-stats.com/models/claude-mythos-5-1",
+    "provider": "Anthropic",
+    "candidate_family_id": "anthropic/claude-opus-5-6",
+    "candidate_family_name": "Claude Opus 5.6",
+    "match_status": "identity_unresolved",
+    "match_confidence": 0.75,
+    "match_method": "fuzzy_review_candidate",
+    "review_reason": "Fuzzy candidates require manual approval and are excluded from scoring.",
+    "competing_candidates": [
+      {
+        "family_id": "anthropic/claude-opus-5-6",
+        "family_name": "Claude Opus 5.6",
+        "similarity": 0.75
       }
     ]
   }

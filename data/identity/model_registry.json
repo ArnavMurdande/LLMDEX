@@ -786,16 +786,18 @@
       }
     }
   },
-  "anthropic/claude-fable-5-2-max-default-fallback": {
-    "family_id": "anthropic/claude-fable-5-2-max-default-fallback",
-    "canonical_family_name": "Claude Fable 5.2 Max, Default Fallback",
+  "anthropic/claude-fable-5-2": {
+    "family_id": "anthropic/claude-fable-5-2",
+    "canonical_family_name": "Claude Fable 5.2",
     "provider": "Anthropic",
     "version": "5.2",
     "source_aliases": {
       "artificial_analysis": [
         "Claude Fable 5.2 Max, Default Fallback"
       ],
-      "llmstats": []
+      "llmstats": [
+        "Claude Fable 5.2"
+      ]
     },
     "source_ids": {},
     "source_urls": {
@@ -804,9 +806,9 @@
       ]
     },
     "variants": {
-      "anthropic/claude-fable-5-2-max-default-fallback:max-fallback": {
-        "variant_id": "anthropic/claude-fable-5-2-max-default-fallback:max-fallback",
-        "deployment_profile_id": "anthropic/claude-fable-5-2-max-default-fallback:max-fallback:deployment",
+      "anthropic/claude-fable-5-2:max-fallback": {
+        "variant_id": "anthropic/claude-fable-5-2:max-fallback",
+        "deployment_profile_id": "anthropic/claude-fable-5-2:max-fallback:deployment",
         "source_name": "Claude Fable 5.2 Max, Default Fallback",
         "reasoning_effort": "max",
         "deployment_profile": [
@@ -846,16 +848,18 @@
       }
     }
   },
-  "anthropic/claude-opus-5-6-max-default-fallback": {
-    "family_id": "anthropic/claude-opus-5-6-max-default-fallback",
-    "canonical_family_name": "Claude Opus 5.6 Max, Default Fallback",
+  "anthropic/claude-opus-5-6": {
+    "family_id": "anthropic/claude-opus-5-6",
+    "canonical_family_name": "Claude Opus 5.6",
     "provider": "Anthropic",
     "version": "5.6",
     "source_aliases": {
       "artificial_analysis": [
         "Claude Opus 5.6 Max, Default Fallback"
       ],
-      "llmstats": []
+      "llmstats": [
+        "Claude Opus 5.6"
+      ]
     },
     "source_ids": {},
     "source_urls": {
@@ -864,9 +868,9 @@
       ]
     },
     "variants": {
-      "anthropic/claude-opus-5-6-max-default-fallback:max-fallback": {
-        "variant_id": "anthropic/claude-opus-5-6-max-default-fallback:max-fallback",
-        "deployment_profile_id": "anthropic/claude-opus-5-6-max-default-fallback:max-fallback:deployment",
+      "anthropic/claude-opus-5-6:max-fallback": {
+        "variant_id": "anthropic/claude-opus-5-6:max-fallback",
+        "deployment_profile_id": "anthropic/claude-opus-5-6:max-fallback:deployment",
         "source_name": "Claude Opus 5.6 Max, Default Fallback",
         "reasoning_effort": "max",
         "deployment_profile": [
@@ -877,16 +881,18 @@
       }
     }
   },
-  "anthropic/claude-sonnet-5-6-max-default-fallback": {
-    "family_id": "anthropic/claude-sonnet-5-6-max-default-fallback",
-    "canonical_family_name": "Claude Sonnet 5.6 Max, Default Fallback",
+  "anthropic/claude-sonnet-5-6": {
+    "family_id": "anthropic/claude-sonnet-5-6",
+    "canonical_family_name": "Claude Sonnet 5.6",
     "provider": "Anthropic",
     "version": "5.6",
     "source_aliases": {
       "artificial_analysis": [
         "Claude Sonnet 5.6 Max, Default Fallback"
       ],
-      "llmstats": []
+      "llmstats": [
+        "Claude Sonnet 5.6"
+      ]
     },
     "source_ids": {},
     "source_urls": {
@@ -895,9 +901,9 @@
       ]
     },
     "variants": {
-      "anthropic/claude-sonnet-5-6-max-default-fallback:max-fallback": {
-        "variant_id": "anthropic/claude-sonnet-5-6-max-default-fallback:max-fallback",
-        "deployment_profile_id": "anthropic/claude-sonnet-5-6-max-default-fallback:max-fallback:deployment",
+      "anthropic/claude-sonnet-5-6:max-fallback": {
+        "variant_id": "anthropic/claude-sonnet-5-6:max-fallback",
+        "deployment_profile_id": "anthropic/claude-sonnet-5-6:max-fallback:deployment",
         "source_name": "Claude Sonnet 5.6 Max, Default Fallback",
         "reasoning_effort": "max",
         "deployment_profile": [
@@ -2243,7 +2249,7 @@
     "version": "3.2",
     "source_aliases": {
       "artificial_analysis": [
-        "Kimi K3.2 Flash"
+        "Kimi K3.2 Flash Max"
       ],
       "llmstats": []
     },
@@ -2254,11 +2260,11 @@
       ]
     },
     "variants": {
-      "moonshot-ai/kimi-k3-2-flash:default": {
-        "variant_id": "moonshot-ai/kimi-k3-2-flash:default",
-        "deployment_profile_id": "moonshot-ai/kimi-k3-2-flash:default:deployment",
-        "source_name": "Kimi K3.2 Flash",
-        "reasoning_effort": null,
+      "moonshot-ai/kimi-k3-2-flash:max": {
+        "variant_id": "moonshot-ai/kimi-k3-2-flash:max",
+        "deployment_profile_id": "moonshot-ai/kimi-k3-2-flash:max:deployment",
+        "source_name": "Kimi K3.2 Flash Max",
+        "reasoning_effort": "max",
         "deployment_profile": [],
         "fallback_enabled": false,
         "parameter_count": null
@@ -2479,28 +2485,28 @@
       }
     }
   },
-  "openai/gpt-6-3-astra-max-default-system-prompt": {
-    "family_id": "openai/gpt-6-3-astra-max-default-system-prompt",
-    "canonical_family_name": "GPT-6.3 Astra Max, Default System Prompt",
+  "openai/gpt-6-3-astra-max-pre-release-no-default-system-prompt": {
+    "family_id": "openai/gpt-6-3-astra-max-pre-release-no-default-system-prompt",
+    "canonical_family_name": "GPT-6.3 Astra Max, Pre-Release, No Default System Prompt",
     "provider": "OpenAI",
     "version": "6.3",
     "source_aliases": {
       "artificial_analysis": [
-        "GPT-6.3 Astra Max, Default System Prompt"
+        "GPT-6.3 Astra Max, Pre-Release, No Default System Prompt"
       ],
       "llmstats": []
     },
     "source_ids": {},
     "source_urls": {
       "artificial_analysis": [
-        "https://artificialanalysis.ai/models/gpt-6-3-astra-default-system-prompt"
+        "https://artificialanalysis.ai/models/gpt-6-3-astra-pre-release"
       ]
     },
     "variants": {
-      "openai/gpt-6-3-astra-max-default-system-prompt:max": {
-        "variant_id": "openai/gpt-6-3-astra-max-default-system-prompt:max",
-        "deployment_profile_id": "openai/gpt-6-3-astra-max-default-system-prompt:max:deployment",
-        "source_name": "GPT-6.3 Astra Max, Default System Prompt",
+      "openai/gpt-6-3-astra-max-pre-release-no-default-system-prompt:max": {
+        "variant_id": "openai/gpt-6-3-astra-max-pre-release-no-default-system-prompt:max",
+        "deployment_profile_id": "openai/gpt-6-3-astra-max-pre-release-no-default-system-prompt:max:deployment",
+        "source_name": "GPT-6.3 Astra Max, Pre-Release, No Default System Prompt",
         "reasoning_effort": "max",
         "deployment_profile": [],
         "fallback_enabled": false,
