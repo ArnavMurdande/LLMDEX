@@ -5,7 +5,6 @@ on:
     branches:
       - main
     paths:
-      - ".github/workflows/powerbi_exports.yml"
       - "data/cleaned/**"
       - "data/capabilities/**"
       - "data/families/**"
@@ -13,9 +12,7 @@ on:
       - "data/index/**"
       - "data/identity/**"
       - "data/methodology/provider_metadata_registry.json"
-      - "pipeline/export_powerbi.py"
-      - "pipeline/provider_metadata.py"
-      - "tests/test_powerbi_exports.py"
+      # Code changes already regenerate exports in the daily pipeline.
   workflow_dispatch:
 
 concurrency:
@@ -41,15 +38,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Test exports before generating production files
+        run: |
+          python -m unittest discover -s tests -p 'test_powerbi_exports.py' -v
+          git diff --exit-code --stat -- data/ website/assets/providers/
+
       - name: Generate Power BI Exports
         run: python -m pipeline.export_powerbi --include-git-history
-        env:
-          PYTHONPATH: .
-
-      - name: Run Power BI Export Unit Tests
-        run: python -m unittest tests/test_powerbi_exports.py -v
-        env:
-          PYTHONPATH: .
 
       - name: Commit and Push Power BI Exports
         run: |
@@ -69,7 +64,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git stash --include-untracked || true
-            if git rebase -X theirs origin/main; then
+            if git rebase origin/main; then
               git stash pop || true
               if git push origin HEAD:main; then
                 exit 0

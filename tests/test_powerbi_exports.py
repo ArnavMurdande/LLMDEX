@@ -9,11 +9,11 @@ import os
 import shutil
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 from html.parser import HTMLParser
 from pathlib import Path
 
-from pipeline.export_powerbi import clean_llmstats_display_name, run_exports
+from pipeline.export_powerbi import clean_llmstats_display_name, load_git_historical_snapshots, run_exports
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -36,6 +36,26 @@ class _CardCollector(HTMLParser):
                 "download": "download" in attr_dict or attr_dict.get("download") is not None,
             }
             self.cards.append(self._current_card)
+
+
+class GitHistoryTests(unittest.TestCase):
+    @patch("pipeline.export_powerbi.subprocess.run")
+    def test_use_observation_dates_and_deduplicate_republished_snapshots(self, run):
+        def result(text):
+            return Mock(returncode=0, stdout=text)
+
+        snapshot = json.dumps({"generated_at": "2026-12-22T17:40:00Z", "rows": [{"family_id": "sample"}]})
+        run.side_effect = [
+            result("abc 2026-12-23\ndef 2026-12-22\n123 2026-12-21"),
+            result(snapshot),
+            result(snapshot),
+            result('[{"family_id": "legacy"}]'),
+        ]
+        rows = load_git_historical_snapshots()
+        self.assertEqual(
+            [(r["family_id"], r["snapshot_date"]) for r in rows],
+            [("sample", "2026-12-22"), ("legacy", "2026-12-21")],
+        )
 
 
 class PowerBIExportsTests(unittest.TestCase):

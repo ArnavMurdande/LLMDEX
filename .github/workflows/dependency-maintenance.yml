@@ -5,6 +5,9 @@ on:
     types:
       - dependency-merged
   workflow_dispatch:
+  schedule:
+    # Recover if a merge succeeded but its dispatch or rebuild failed.
+    - cron: "47 1 * * 6"
 
 concurrency:
   group: llmdex-multisource-update

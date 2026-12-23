@@ -900,25 +900,28 @@ def load_git_historical_snapshots() -> List[Dict[str, str]]:
             if len(parts) != 2:
                 continue
             commit_sha, commit_date = parts[0], parts[1].strip()
-            if commit_date in seen_dates:
-                continue
-            seen_dates.add(commit_date)
-
             show_res = subprocess.run(
                 ["git", "show", f"{commit_sha}:data/families/latest.json"],
                 cwd=str(ROOT),
                 capture_output=True,
-                text=True,
+                encoding="utf-8",
                 check=False,
             )
             if show_res.returncode == 0 and show_res.stdout.strip():
                 try:
                     data = json.loads(show_res.stdout)
                     rows = data.get("rows", []) if isinstance(data, dict) else (data if isinstance(data, list) else [])
+                    # A code-only commit can carry yesterday's data. Never label it
+                    # as a fresh observation merely because the commit is newer.
+                    generated = data.get("generated_at") if isinstance(data, dict) else None
+                    observed = date.fromisoformat(generated[:10]).isoformat() if generated else commit_date
+                    if not rows or observed in seen_dates:
+                        continue
+                    seen_dates.add(observed)
                     for r in rows:
                         if isinstance(r, dict) and r.get("family_id"):
                             snapshots.append({
-                                "snapshot_date": commit_date,
+                                "snapshot_date": observed,
                                 "family_id": r.get("family_id"),
                                 "canonical_family_name": r.get("canonical_family_name") or r.get("family_id"),
                                 "provider": r.get("provider") or "",

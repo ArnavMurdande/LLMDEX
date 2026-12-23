@@ -2,6 +2,10 @@ name: LLMDEX CI
 
 on:
   pull_request:
+  workflow_dispatch:
+  schedule:
+    # Exercise a clean install even during weeks without code changes.
+    - cron: "17 3 * * 0"
   push:
     branches:
       - main
@@ -46,12 +50,18 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          python -m pip install -r requirements.txt
+          python -m pip check
 
       - name: Run regression tests
         run: python -m unittest discover -s tests -v
         env:
           PYTHONPATH: .
+
+      - name: Validate the published data and detect test side effects
+        run: |
+          python -m pipeline.validate_publication
+          git diff --exit-code --stat -- data/ website/assets/providers/
 
       - name: Lint Python for runtime errors
         run: ruff check --select E9,F63,F7,F82 api_server.py pipeline scraper scripts utils tests

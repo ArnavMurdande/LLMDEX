@@ -37,7 +37,8 @@ jobs:
             jq -r --arg sha "$SHA" --arg repo "$REPO" '
               [.[] | select(.user.login == "dependabot[bot]" and .head.sha == $sha and
               .head.repo.full_name == $repo and .draft == false and
-              (.title | startswith("Bump the safe-minor-and-patch group")))]
+              (.title | (startswith("Bump the safe-minor-and-patch group") or
+                (startswith("Bump ") and endswith(" in the safe-minor-and-patch group")))))]
               | if length == 1 then .[0].number else empty end')
           [[ "$pr" =~ ^[0-9]+$ ]] || exit 0
           gh pr merge "$pr" --repo "$REPO" --squash --match-head-commit "$SHA"

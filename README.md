@@ -710,6 +710,21 @@ The repository includes GitHub Actions workflows for:
 
 The update workflow commits generated files only when their content changes.
 
+### Keeping main healthy
+
+LLMDEX uses one permanent branch, `main`. GitHub removes temporary branches after merge.
+Dependabot checks Python on Mondays, GitHub Actions on Wednesdays and npm on Fridays.
+Each ecosystem groups minor and patch releases into one update. Automatic merging
+requires a successful LLMDEX CI run for the matching Dependabot commit. Review
+failed checks, major upgrades and incompatible peer requirements manually.
+Never force a package upgrade past a failed compatibility check.
+
+The benchmark job runs daily at 16:00 IST. It uses full Git history for Power BI
+exports and checks published metrics before pushing. A Saturday rebuild checks
+the frontend bundle, and a Sunday CI run tests a clean dependency install.
+For manual verification use bash scripts/cloud-setup.sh followed by
+bash scripts/cloud-check.sh from the repository root.
+
 Relevant workflow:
 
 ```text
