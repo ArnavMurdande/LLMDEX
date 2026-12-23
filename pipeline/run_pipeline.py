@@ -180,7 +180,10 @@ def run_pipeline() -> bool:
     # identities, publish capability views, and calculate the family consensus.
     log.info("Stage 6: MULTI-SOURCE IDENTITY → CONSENSUS → PUBLICATION")
     try:
-        multisource_result = publish_multisource()
+        multisource_result = publish_multisource(
+            aa_report=next((report for report in health_reports
+                            if report.get("source") == "Artificial Analysis"), None)
+        )
         llmstats_health = multisource_result["source_health"]["llmstats"]
         health_reports.append(llmstats_health)
         log.info(

@@ -146,6 +146,8 @@ def normalize_family_name(name: str) -> str:
         return "" if _is_variant_parenthetical(match.group(1)) else f" ({_clean(match.group(1))})"
 
     value = re.sub(r"\s*\(([^)]*)\)", keep_or_remove, value)
+    # A comma-delimited fallback policy is deployment metadata, not a release.
+    value = re.sub(r",\s*(?:default|with)\s+fallback$", "", value, flags=re.I)
     value = re.sub(
         r"(?:[-\s]+)(?:non[-\s]?reasoning|non[-\s]?thinking|thinking|adaptive|"
         r"xhigh|max|high|medium|low|min)(?:[-\s]+\d+(?:\.\d+)?[kKmM])?$",

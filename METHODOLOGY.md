@@ -59,7 +59,7 @@ Consensus is family-level. One Artificial Analysis variant represents a family:
 2. Highest AA Intelligence.
 3. Stable alphabetical source name.
 
-Manual representative overrides are supported for exceptional deployments. Only the representative AA row receives the numeric family score. Other variants show `Family score available`.
+Manual representative overrides are supported for exceptional deployments. All configurations in an approved family share its numeric score. The representative supplies the AA input.
 
 ## LLMDEX General Consensus v1
 
@@ -118,6 +118,9 @@ Null is never converted to zero.
 Availability is conservative: `open_source`, `open_weights`, `research_license`, `proprietary`, or `unknown`. A visible non-proprietary license is not automatically labeled open source.
 
 `SOTA` is the highest valid proprietary consensus family. `Open-Weights SOTA` is the highest valid eligible open-weights consensus family. A single-source AA leader can receive `AA LEADER`, never LLMDEX SOTA.
+
+Tied leaders share the corresponding SOTA badge and are listed together. Average ranks still apply.
+Throughput uses Median Tokens/s when available, otherwise Average tok/s. Latency uses the first chunk or first token in seconds. First answer latency is reported separately. The coding index requires both Terminal-Bench 2.1 and SciCode. A newer Terminal-Bench edition cannot stand in for 2.1.
 
 ## History
 

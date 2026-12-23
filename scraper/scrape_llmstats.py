@@ -18,7 +18,6 @@ from typing import Any, Dict, Iterable, List, Optional
 from urllib.parse import urljoin, urlparse
 
 import requests
-from selenium.common.exceptions import TimeoutException
 
 from scraper.contracts import (
     LLMStatsObservation,
@@ -465,6 +464,8 @@ def _extract_rendered_capability_tables(
     """Read the visible public capability tables with one bounded browser."""
     tables: Dict[str, Dict[str, Any]] = {}
     warnings: List[str] = []
+    from selenium.common.exceptions import TimeoutException
+
     category_urls = dict(urls)
     try:
         with managed_driver(headless=True) as driver:

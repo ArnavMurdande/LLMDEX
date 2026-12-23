@@ -957,14 +957,17 @@ function renderConsensusDashboardMetrics(data = allDataRef || []) {
     .filter((row) => row.llmdex_score != null)
     .sort((a, b) => a.llmdex_rank - b.llmdex_rank);
   const topLLMDEX = consensusRanked[0];
-  const openSota = familyRows.find((row) => row.is_open_sota);
+  const openLeaders = familyRows.filter((row) => row.is_open_sota);
+  const openSota = openLeaders[0];
+  const leaderNames = (leaders) => leaders.map((row) => row.canonical_family_name)
+    .sort().join(" / ") || "Pending";
   const setText = (id, value) => {
     const element = document.getElementById(id);
     if (element) element.textContent = value;
   };
   setText(
     "top-llmdex-model",
-    topLLMDEX?.canonical_family_name || "Pending",
+    leaderNames(consensusRanked.filter((row) => row.llmdex_score === topLLMDEX?.llmdex_score)),
   );
   setText(
     "top-llmdex-score",
@@ -972,7 +975,7 @@ function renderConsensusDashboardMetrics(data = allDataRef || []) {
       ? "Consensus unavailable"
       : `LLMDEX: ${Number(topLLMDEX.llmdex_score).toFixed(1)}`,
   );
-  setText("open-sota-model", openSota?.canonical_family_name || "Pending");
+  setText("open-sota-model", leaderNames(openLeaders));
   setText(
     "open-sota-score",
     openSota?.llmdex_score == null
@@ -992,7 +995,7 @@ function renderConsensusDashboardMetrics(data = allDataRef || []) {
   setText("last-updated", snapshotDate || "N/A");
   setText(
     "last-updated-status",
-    qualityContractRef?.status === "healthy"
+    qualityContractRef?.status === "healthy" && !staleSources(qualityContractRef).length
       ? "All source checks passed"
       : "Review source health",
   );
@@ -2667,7 +2670,7 @@ function showModelDetailsDrawer(familyId, sourceModelId, modelSlug) {
           ${detailMetric("Output $/1M", representative.output_cost_per_1m, { digits: 2 })}
           ${detailMetric("Speed", representative.tokens_per_second, { suffix: " t/s" })}
           ${detailMetric("First answer", representative.latency_first_token, { suffix: "s" })}
-          ${detailMetric("First chunk", representative.latency_seconds, { suffix: "s" })}
+          ${detailMetric("First token / chunk", representative.latency_seconds, { suffix: "s" })}
           ${detailMetric("Total response", representative.total_response_time, { suffix: "s" })}
           ${detailMetric("Context", representative.context_window, { digits: 0 })}
           ${detailMetric("Availability", escapeDisplay(representative.availability_class || "unknown"), { html: true })}
@@ -5701,6 +5704,23 @@ async function setupFamilyExplorer(allData) {
  * benchmark record by the publication pipeline, so score order is never
  * misrepresented as time.
  */
+function sourceAgeHours(source) {
+  const timestamp = Date.parse(source.last_successful_update || source.timestamp);
+  return Number.isFinite(timestamp) ? Math.max(0, (Date.now() - timestamp) / 3600000) : null;
+}
+
+function ageLabel(source) {
+  const hours = sourceAgeHours(source);
+  return hours == null ? "age unavailable" : hours.toFixed(1) + "h old";
+}
+
+function staleSources(contract) {
+  return Object.values(contract?.sources || {}).filter((source) => {
+    const hours = sourceAgeHours(source);
+    return hours == null || hours > 48;
+  });
+}
+
 function renderDataQuality(contract) {
   const pill = document.getElementById("quality-status-pill");
   const health = document.getElementById("leaderboard-health");
@@ -5711,7 +5731,8 @@ function renderDataQuality(contract) {
     if (health) health.innerHTML = '<span class="health-dot"></span><span>Quality contract unavailable</span>';
     return;
   }
-  const status = contract.status || "unknown";
+  const stale = staleSources(contract);
+  const status = stale.length ? "degraded" : contract.status || "unknown";
   if (pill) {
     pill.textContent = status === "healthy" ? "All sources healthy" : "Degraded";
     pill.className = `quality-status-pill quality-${status}`;
@@ -5733,13 +5754,13 @@ function renderDataQuality(contract) {
     qualityCard(
       "Artificial Analysis",
       aa.status || "unknown",
-      `${aa.rows_scraped ?? 0} rows · ${Number(aa.snapshot_age_hours ?? 0).toFixed(1)}h old`,
+      `${aa.rows_scraped ?? 0} rows · ${ageLabel(aa)}`,
       aa.status,
     ),
     qualityCard(
       "LLMStats",
       llmstats.status || "unknown",
-      `${llmstats.rows_scraped ?? 0} rows · ${Number(llmstats.snapshot_age_hours ?? 0).toFixed(1)}h old`,
+      `${llmstats.rows_scraped ?? 0} rows · ${ageLabel(llmstats)}`,
       llmstats.status,
     ),
     qualityCard(
@@ -5763,7 +5784,8 @@ function renderDataQuality(contract) {
       "Retained in capability views",
     ),
   ].join("");
-  const warnings = contract.warnings || [];
+  const warnings = [...(contract.warnings || []), ...stale.map((source) =>
+    (source.source || "Source") + " snapshot: " + ageLabel(source))];
   if (staleBanner) {
     staleBanner.hidden = warnings.length === 0;
     staleBanner.innerHTML = warnings.length

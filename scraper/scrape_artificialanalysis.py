@@ -12,6 +12,7 @@ discarded before the typed schema is updated.
 from __future__ import annotations
 
 import logging
+import unicodedata
 import time
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
@@ -61,17 +62,18 @@ def _parse_context_window(text: str) -> Optional[int]:
         return None
 
 
-def _field(details: Dict[str, str], prefix: str) -> Optional[str]:
-    """Find a column by stable heading prefix.
+def _field(details: Dict[str, str], prefix: str, *aliases: str) -> Optional[str]:
+    """Match whole heading prefixes, including earlier versions of the table."""
+    def key(value: str) -> str:
+        return " ".join(unicodedata.normalize("NFKC", value).casefold().split())
 
-    Artificial Analysis occasionally changes the descriptive subtitle beneath
-    a metric name. Prefix matching keeps extraction stable while the complete
-    current heading/value pair remains preserved in ``source_details``.
-    """
-    wanted = prefix.casefold()
-    for heading, value in details.items():
-        if heading.casefold().startswith(wanted):
-            return value
+    for name in (prefix, *aliases):
+        wanted = key(name)
+        for heading, value in details.items():
+            actual = key(heading)
+            if actual == wanted or actual.startswith(wanted + " "):
+                if value is not None and str(value).strip() not in {"", "--", "\u2014"}:
+                    return value
     return None
 
 
@@ -272,7 +274,7 @@ def _model_to_scraped_row(model: Dict[str, Any]) -> Optional[ScrapedRow]:
         return None
 
     terminal_hard = _percentage(_field(details, "Terminal-Bench Hard"))
-    terminal_v21 = _percentage(_field(details, "Terminal-Bench v2.1"))
+    terminal_v21 = _percentage(_field(details, "Terminal-Bench v2.1", "Terminal-Bench 2.1"))
     scicode = _percentage(_field(details, "SciCode"))
     itbench = _percentage(_field(details, "ITBench-AA"))
 
@@ -281,19 +283,19 @@ def _model_to_scraped_row(model: Dict[str, Any]) -> Optional[ScrapedRow]:
             _field(details, "Artificial Analysis Intelligence Index")
         ),
         "omniscience_index": _number(
-            _field(details, "Artificial Analysis Omniscience Index")
+            _field(details, "Artificial Analysis Omniscience Index", "AA-Omniscience Net Score")
         ),
-        "gdpval": _percentage(_field(details, "GDPval-AA v2")),
+        "gdpval": _percentage(_field(details, "GDPval-AA v2", "GDPval-AA v2.1")),
         "terminalbench_hard": terminal_hard,
         "terminalbench_v21": terminal_v21,
         "tau2": _percentage(_field(details, "τ²-Bench Telecom")),
         "tau3_banking": _percentage(_field(details, "𝜏³-Banking")),
         "lcr": _percentage(_field(details, "AA-LCR")),
         "omniscience": _percentage(
-            _field(details, "AA-Omniscience Accuracy")
+            _field(details, "AA-Omniscience Accuracy", "AA-Omniscience v1.1 Accuracy")
         ),
         "omniscience_hallucination": _percentage(
-            _field(details, "AA-Omniscience Non-Hallucination Rate")
+            _field(details, "AA-Omniscience Non-Hallucination Rate", "AA-Omniscience v1.1 Non-Hallucination Rate")
         ),
         "hle": _percentage(_field(details, "Humanity's Last Exam")),
         "gpqa": _percentage(_field(details, "GPQA Diamond")),
@@ -302,7 +304,7 @@ def _model_to_scraped_row(model: Dict[str, Any]) -> Optional[ScrapedRow]:
         "critpt": _percentage(_field(details, "CritPt")),
         "apex_agents": _percentage(_field(details, "APEX-Agents-AA")),
         "itbench": itbench,
-        "mmmu_pro": _percentage(_field(details, "MMMU Pro")),
+        "mmmu_pro": _percentage(_field(details, "MMMU Pro", "MMMU-Pro")),
         "blended_cost_per_1m": _number(
             _field(details, "Blended USD/1M Tokens")
         ),
@@ -313,20 +315,20 @@ def _model_to_scraped_row(model: Dict[str, Any]) -> Optional[ScrapedRow]:
             _field(details, "Output Price USD/1M Tokens")
         ),
         "cache_read_cost_per_1m": _number(
-            _field(details, "Cache Read USD/1M Tokens")
+            _field(details, "Cache Read USD/1M Tokens", "Cache Hit Price USD/1M Tokens")
         ),
         "cache_write_cost_per_1m": _number(
-            _field(details, "Cache Write USD/1M Tokens")
+            _field(details, "Cache Write USD/1M Tokens", "Cache Write Price USD/1M Tokens")
         ),
-        "tokens_per_second": _number(_field(details, "Median Tokens/s")),
+        "tokens_per_second": _number(_field(details, "Median Tokens/s", "Average tok/s")),
         "speed_p5": _number(_field(details, "P5 Tokens/s")),
         "speed_p25": _number(_field(details, "P25 Tokens/s")),
         "speed_p75": _number(_field(details, "P75 Tokens/s")),
         "speed_p95": _number(_field(details, "P95 Tokens/s")),
         "latency_seconds": _number(
-            _field(details, "Latency First Chunk (s)")
+            _field(details, "Latency First Chunk (s)", "First Token (s)")
         ),
-        "latency_first_token": _number(_field(details, "First Answer (s)")),
+        "latency_first_token": _number(_field(details, "First Answer (s)", "First Answer Token (s)")),
         "latency_p5": _number(_field(details, "P5 First Chunk (s)")),
         "latency_p25": _number(_field(details, "P25 First Chunk (s)")),
         "latency_p75": _number(_field(details, "P75 First Chunk (s)")),
@@ -339,7 +341,10 @@ def _model_to_scraped_row(model: Dict[str, Any]) -> Optional[ScrapedRow]:
     coding_score = _mean_available(
         terminal_hard, terminal_v21, scicode, itbench
     )
-    official_coding_index = _mean_available(terminal_v21, scicode)
+    official_coding_index = (
+        _mean_available(terminal_v21, scicode)
+        if terminal_v21 is not None and scicode is not None else None
+    )
     filled = sum(value is not None for value in typed_values.values())
     confidence = round(min(1.0, 0.65 + filled * 0.0125), 3)
 
