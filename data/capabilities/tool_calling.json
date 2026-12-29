@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T21:01:58.835347+00:00",
+  "generated_at": "2026-12-29T18:15:39.528436+00:00",
   "methodology_version": "LLMStats source-native current",
   "source": "LLMStats",
-  "source_updated_at": "2026-12-28T21:02:26.286448+00:00",
+  "source_updated_at": "2026-12-29T18:16:06.851621+00:00",
   "source_health": {
     "source": "LLMStats",
     "rows_scraped": 115,
@@ -12,11 +12,11 @@
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 27.446,
-    "timestamp": "2026-12-28T21:02:26.286448+00:00",
+    "duration_seconds": 27.318,
+    "timestamp": "2026-12-29T18:16:06.851621+00:00",
     "parse_warning_count": 0,
     "warnings": [],
-    "last_successful_update": "2026-12-28T21:02:26.286448+00:00",
+    "last_successful_update": "2026-12-29T18:16:06.851621+00:00",
     "schema_changes": []
   },
   "capability": "tool_calling",
@@ -153,9 +153,11 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
           "capabilities": [
+            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
+            "coding": 20,
             "tool_calling": 12
           },
           "source_population": 30
@@ -182,6 +184,25 @@
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
       "benchmark_observations": {
+        "llmstats__terminal-bench-science-0-1": {
+          "benchmark_id": "llmstats__terminal-bench-science-0-1",
+          "canonical_name": "Terminal-Bench-Science 0.1",
+          "source_name": "Terminal-Bench-Science 0.1",
+          "value": 70.5,
+          "raw_value": "70.5%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
+          "capabilities": [
+            "coding",
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "coding": 20,
+            "tool_calling": 12
+          },
+          "source_population": 30
+        },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
           "canonical_name": "AutomationBench",
@@ -200,23 +221,6 @@
             "tool_calling": 10
           },
           "source_population": 32
-        },
-        "llmstats__terminal-bench-science-0-1": {
-          "benchmark_id": "llmstats__terminal-bench-science-0-1",
-          "canonical_name": "Terminal-Bench-Science 0.1",
-          "source_name": "Terminal-Bench-Science 0.1",
-          "value": 70.5,
-          "raw_value": "70.5%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
-          "capabilities": [
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "tool_calling": 12
-          },
-          "source_population": 30
         },
         "llmstats__agents-last-exam": {
           "benchmark_id": "llmstats__agents-last-exam",
@@ -267,9 +271,11 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
           "capabilities": [
+            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
+            "coding": 20,
             "tool_calling": 12
           },
           "source_population": 30
@@ -334,6 +340,25 @@
           },
           "source_population": 42
         },
+        "llmstats__terminal-bench-science-0-1": {
+          "benchmark_id": "llmstats__terminal-bench-science-0-1",
+          "canonical_name": "Terminal-Bench-Science 0.1",
+          "source_name": "Terminal-Bench-Science 0.1",
+          "value": 74.6,
+          "raw_value": "74.6%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
+          "capabilities": [
+            "coding",
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "coding": 20,
+            "tool_calling": 12
+          },
+          "source_population": 30
+        },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
           "canonical_name": "AutomationBench",
@@ -352,23 +377,6 @@
             "tool_calling": 10
           },
           "source_population": 32
-        },
-        "llmstats__terminal-bench-science-0-1": {
-          "benchmark_id": "llmstats__terminal-bench-science-0-1",
-          "canonical_name": "Terminal-Bench-Science 0.1",
-          "source_name": "Terminal-Bench-Science 0.1",
-          "value": 74.6,
-          "raw_value": "74.6%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
-          "capabilities": [
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "tool_calling": 12
-          },
-          "source_population": 30
         }
       },
       "source_updated_at": null
@@ -402,9 +410,11 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
           "capabilities": [
+            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
+            "coding": 20,
             "tool_calling": 12
           },
           "source_population": 30
@@ -527,6 +537,25 @@
           },
           "source_population": 42
         },
+        "llmstats__terminal-bench-science-0-1": {
+          "benchmark_id": "llmstats__terminal-bench-science-0-1",
+          "canonical_name": "Terminal-Bench-Science 0.1",
+          "source_name": "Terminal-Bench-Science 0.1",
+          "value": 59.9,
+          "raw_value": "59.9%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
+          "capabilities": [
+            "coding",
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "coding": 20,
+            "tool_calling": 12
+          },
+          "source_population": 30
+        },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
           "canonical_name": "AutomationBench",
@@ -545,23 +574,6 @@
             "tool_calling": 10
           },
           "source_population": 32
-        },
-        "llmstats__terminal-bench-science-0-1": {
-          "benchmark_id": "llmstats__terminal-bench-science-0-1",
-          "canonical_name": "Terminal-Bench-Science 0.1",
-          "source_name": "Terminal-Bench-Science 0.1",
-          "value": 59.9,
-          "raw_value": "59.9%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
-          "capabilities": [
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "tool_calling": 12
-          },
-          "source_population": 30
         }
       },
       "source_updated_at": null
@@ -595,9 +607,11 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
           "capabilities": [
+            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
+            "coding": 20,
             "tool_calling": 12
           },
           "source_population": 30
@@ -645,6 +659,25 @@
           },
           "source_population": 42
         },
+        "llmstats__terminal-bench-science-0-1": {
+          "benchmark_id": "llmstats__terminal-bench-science-0-1",
+          "canonical_name": "Terminal-Bench-Science 0.1",
+          "source_name": "Terminal-Bench-Science 0.1",
+          "value": 64.6,
+          "raw_value": "64.6%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
+          "capabilities": [
+            "coding",
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "coding": 20,
+            "tool_calling": 12
+          },
+          "source_population": 30
+        },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
           "canonical_name": "AutomationBench",
@@ -663,23 +696,6 @@
             "tool_calling": 10
           },
           "source_population": 32
-        },
-        "llmstats__terminal-bench-science-0-1": {
-          "benchmark_id": "llmstats__terminal-bench-science-0-1",
-          "canonical_name": "Terminal-Bench-Science 0.1",
-          "source_name": "Terminal-Bench-Science 0.1",
-          "value": 64.6,
-          "raw_value": "64.6%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
-          "capabilities": [
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "tool_calling": 12
-          },
-          "source_population": 30
         },
         "llmstats__agents-last-exam": {
           "benchmark_id": "llmstats__agents-last-exam",
@@ -741,6 +757,25 @@
           },
           "source_population": 42
         },
+        "llmstats__terminal-bench-science-0-1": {
+          "benchmark_id": "llmstats__terminal-bench-science-0-1",
+          "canonical_name": "Terminal-Bench-Science 0.1",
+          "source_name": "Terminal-Bench-Science 0.1",
+          "value": 58.7,
+          "raw_value": "58.7%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
+          "capabilities": [
+            "coding",
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "coding": 20,
+            "tool_calling": 12
+          },
+          "source_population": 30
+        },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
           "canonical_name": "AutomationBench",
@@ -759,23 +794,6 @@
             "tool_calling": 10
           },
           "source_population": 32
-        },
-        "llmstats__terminal-bench-science-0-1": {
-          "benchmark_id": "llmstats__terminal-bench-science-0-1",
-          "canonical_name": "Terminal-Bench-Science 0.1",
-          "source_name": "Terminal-Bench-Science 0.1",
-          "value": 58.7,
-          "raw_value": "58.7%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
-          "capabilities": [
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "tool_calling": 12
-          },
-          "source_population": 30
         }
       },
       "source_updated_at": null
@@ -799,6 +817,25 @@
       "is_open_sota": false,
       "rank_evidence": "source_rendered_table_order",
       "benchmark_observations": {
+        "llmstats__terminal-bench-science-0-1": {
+          "benchmark_id": "llmstats__terminal-bench-science-0-1",
+          "canonical_name": "Terminal-Bench-Science 0.1",
+          "source_name": "Terminal-Bench-Science 0.1",
+          "value": 64.8,
+          "raw_value": "64.8%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
+          "capabilities": [
+            "coding",
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "coding": 20,
+            "tool_calling": 12
+          },
+          "source_population": 30
+        },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
           "canonical_name": "AutomationBench",
@@ -817,23 +854,6 @@
             "tool_calling": 10
           },
           "source_population": 32
-        },
-        "llmstats__terminal-bench-science-0-1": {
-          "benchmark_id": "llmstats__terminal-bench-science-0-1",
-          "canonical_name": "Terminal-Bench-Science 0.1",
-          "source_name": "Terminal-Bench-Science 0.1",
-          "value": 64.8,
-          "raw_value": "64.8%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
-          "capabilities": [
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "tool_calling": 12
-          },
-          "source_population": 30
         }
       },
       "source_updated_at": null
@@ -867,9 +887,11 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
           "capabilities": [
+            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
+            "coding": 20,
             "tool_calling": 12
           },
           "source_population": 30
@@ -1101,6 +1123,25 @@
           },
           "source_population": 42
         },
+        "llmstats__terminal-bench-science-0-1": {
+          "benchmark_id": "llmstats__terminal-bench-science-0-1",
+          "canonical_name": "Terminal-Bench-Science 0.1",
+          "source_name": "Terminal-Bench-Science 0.1",
+          "value": 57.6,
+          "raw_value": "57.6%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
+          "capabilities": [
+            "coding",
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "coding": 20,
+            "tool_calling": 12
+          },
+          "source_population": 30
+        },
         "llmstats__automationbench": {
           "benchmark_id": "llmstats__automationbench",
           "canonical_name": "AutomationBench",
@@ -1119,23 +1160,6 @@
             "tool_calling": 10
           },
           "source_population": 32
-        },
-        "llmstats__terminal-bench-science-0-1": {
-          "benchmark_id": "llmstats__terminal-bench-science-0-1",
-          "canonical_name": "Terminal-Bench-Science 0.1",
-          "source_name": "Terminal-Bench-Science 0.1",
-          "value": 57.6,
-          "raw_value": "57.6%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
-          "capabilities": [
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "tool_calling": 12
-          },
-          "source_population": 30
         },
         "llmstats__agents-last-exam": {
           "benchmark_id": "llmstats__agents-last-exam",
@@ -1186,9 +1210,11 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
           "capabilities": [
+            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
+            "coding": 20,
             "tool_calling": 12
           },
           "source_population": 30
@@ -1590,12 +1616,10 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
           "capabilities": [
-            "coding",
             "reasoning",
             "tool_calling"
           ],
           "source_column_indices": {
-            "coding": 13,
             "reasoning": 7,
             "tool_calling": 7
           },
@@ -1954,33 +1978,12 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-2.1",
           "capabilities": [
-            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
-            "coding": 13,
             "tool_calling": 7
           },
           "source_population": 65
-        },
-        "mcp_atlas": {
-          "benchmark_id": "mcp_atlas",
-          "canonical_name": "MCP Atlas",
-          "source_name": "MCP Atlas",
-          "value": 83.1,
-          "raw_value": "83.1%",
-          "version": "source-reported",
-          "provenance": "Source observation",
-          "source_url": "https://llm-stats.com/benchmarks/mcp-atlas",
-          "capabilities": [
-            "coding",
-            "tool_calling"
-          ],
-          "source_column_indices": {
-            "coding": 16,
-            "tool_calling": 9
-          },
-          "source_population": 44
         },
         "llmstats__terminal-bench-4-0": {
           "benchmark_id": "llmstats__terminal-bench-4-0",
@@ -1992,14 +1995,29 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
           "capabilities": [
-            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
-            "coding": 17,
             "tool_calling": 8
           },
           "source_population": 42
+        },
+        "mcp_atlas": {
+          "benchmark_id": "mcp_atlas",
+          "canonical_name": "MCP Atlas",
+          "source_name": "MCP Atlas",
+          "value": 83.1,
+          "raw_value": "83.1%",
+          "version": "source-reported",
+          "provenance": "Source observation",
+          "source_url": "https://llm-stats.com/benchmarks/mcp-atlas",
+          "capabilities": [
+            "tool_calling"
+          ],
+          "source_column_indices": {
+            "tool_calling": 9
+          },
+          "source_population": 44
         }
       },
       "source_updated_at": null
@@ -2151,9 +2169,11 @@
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/terminal-bench-science-0.1",
           "capabilities": [
+            "coding",
             "tool_calling"
           ],
           "source_column_indices": {
+            "coding": 20,
             "tool_calling": 12
           },
           "source_population": 30
