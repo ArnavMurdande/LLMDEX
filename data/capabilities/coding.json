@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T18:15:39.528436+00:00",
+  "generated_at": "2026-12-30T17:55:47.742124+00:00",
   "methodology_version": "LLMStats source-native current",
   "source": "LLMStats",
-  "source_updated_at": "2026-12-29T18:16:06.851621+00:00",
+  "source_updated_at": "2026-12-30T17:56:16.112926+00:00",
   "source_health": {
     "source": "LLMStats",
     "rows_scraped": 115,
@@ -12,11 +12,11 @@
     ],
     "status": "healthy",
     "error_message": null,
-    "duration_seconds": 27.318,
-    "timestamp": "2026-12-29T18:16:06.851621+00:00",
+    "duration_seconds": 28.365,
+    "timestamp": "2026-12-30T17:56:16.112926+00:00",
     "parse_warning_count": 0,
     "warnings": [],
-    "last_successful_update": "2026-12-29T18:16:06.851621+00:00",
+    "last_successful_update": "2026-12-30T17:56:16.112926+00:00",
     "schema_changes": []
   },
   "capability": "coding",
@@ -1768,6 +1768,79 @@
     {
       "category_rank": 25.0,
       "category_score": 34.5,
+      "source_name": "Muse Wonder",
+      "provider": "Baidu",
+      "source_model_id": "muse-wonder-1.0",
+      "source_model_url": "https://llm-stats.com/models/muse-wonder-1.0",
+      "license": "Proprietary",
+      "family_id": "baidu/muse-wonder",
+      "matched_aa_family_id": null,
+      "match_status": "source_missing",
+      "match_confidence": 0.0,
+      "score_status": "llmstats_only",
+      "score_status_label": "LLMStats only",
+      "availability_class": "unknown",
+      "is_sota": false,
+      "is_open_sota": false,
+      "rank_evidence": "source_rendered_table_order",
+      "benchmark_observations": {
+        "llmstats__deepswe-1-1": {
+          "benchmark_id": "llmstats__deepswe-1-1",
+          "canonical_name": "DeepSWE 1.1",
+          "source_name": "DeepSWE 1.1",
+          "value": 78.8,
+          "raw_value": "78.8%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/deepswe-1.1",
+          "capabilities": [
+            "coding"
+          ],
+          "source_column_indices": {
+            "coding": 10
+          },
+          "source_population": 69
+        },
+        "llmstats__terminal-bench-4-0": {
+          "benchmark_id": "llmstats__terminal-bench-4-0",
+          "canonical_name": "Terminal-Bench 4.0",
+          "source_name": "Terminal-Bench 4.0",
+          "value": 52.0,
+          "raw_value": "52.0%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
+          "capabilities": [
+            "coding"
+          ],
+          "source_column_indices": {
+            "coding": 17
+          },
+          "source_population": 42
+        },
+        "llmstats__program-bench": {
+          "benchmark_id": "llmstats__program-bench",
+          "canonical_name": "Program Bench",
+          "source_name": "Program Bench",
+          "value": 50.0,
+          "raw_value": "50.0%",
+          "version": null,
+          "provenance": "LLMStats public capability leaderboard",
+          "source_url": "https://llm-stats.com/benchmarks/program-bench",
+          "capabilities": [
+            "coding"
+          ],
+          "source_column_indices": {
+            "coding": 21
+          },
+          "source_population": 27
+        }
+      },
+      "source_updated_at": null
+    },
+    {
+      "category_rank": 26.0,
+      "category_score": 34.5,
       "source_name": "DeepSeek-V4.1-Flash-1017",
       "provider": "DeepSeek",
       "source_model_id": "deepseek-v4.1-flash-1017",
@@ -1843,79 +1916,6 @@
           "source_name": "Program Bench",
           "value": 29.1,
           "raw_value": "29.1%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/program-bench",
-          "capabilities": [
-            "coding"
-          ],
-          "source_column_indices": {
-            "coding": 21
-          },
-          "source_population": 27
-        }
-      },
-      "source_updated_at": null
-    },
-    {
-      "category_rank": 26.0,
-      "category_score": 34.5,
-      "source_name": "Muse Wonder",
-      "provider": "Baidu",
-      "source_model_id": "muse-wonder-1.0",
-      "source_model_url": "https://llm-stats.com/models/muse-wonder-1.0",
-      "license": "Proprietary",
-      "family_id": "baidu/muse-wonder",
-      "matched_aa_family_id": null,
-      "match_status": "source_missing",
-      "match_confidence": 0.0,
-      "score_status": "llmstats_only",
-      "score_status_label": "LLMStats only",
-      "availability_class": "unknown",
-      "is_sota": false,
-      "is_open_sota": false,
-      "rank_evidence": "source_rendered_table_order",
-      "benchmark_observations": {
-        "llmstats__deepswe-1-1": {
-          "benchmark_id": "llmstats__deepswe-1-1",
-          "canonical_name": "DeepSWE 1.1",
-          "source_name": "DeepSWE 1.1",
-          "value": 78.8,
-          "raw_value": "78.8%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/deepswe-1.1",
-          "capabilities": [
-            "coding"
-          ],
-          "source_column_indices": {
-            "coding": 10
-          },
-          "source_population": 69
-        },
-        "llmstats__terminal-bench-4-0": {
-          "benchmark_id": "llmstats__terminal-bench-4-0",
-          "canonical_name": "Terminal-Bench 4.0",
-          "source_name": "Terminal-Bench 4.0",
-          "value": 52.0,
-          "raw_value": "52.0%",
-          "version": null,
-          "provenance": "LLMStats public capability leaderboard",
-          "source_url": "https://llm-stats.com/benchmarks/terminal-bench-4.0",
-          "capabilities": [
-            "coding"
-          ],
-          "source_column_indices": {
-            "coding": 17
-          },
-          "source_population": 42
-        },
-        "llmstats__program-bench": {
-          "benchmark_id": "llmstats__program-bench",
-          "canonical_name": "Program Bench",
-          "source_name": "Program Bench",
-          "value": 50.0,
-          "raw_value": "50.0%",
           "version": null,
           "provenance": "LLMStats public capability leaderboard",
           "source_url": "https://llm-stats.com/benchmarks/program-bench",
