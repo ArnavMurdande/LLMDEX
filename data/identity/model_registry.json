@@ -2251,9 +2251,7 @@
       "artificial_analysis": [
         "Kimi K3.2 Flash Max"
       ],
-      "llmstats": [
-        "Kimi K3.2 Flash"
-      ]
+      "llmstats": []
     },
     "source_ids": {},
     "source_urls": {
@@ -6518,12 +6516,12 @@
   },
   "unknown/xing4-1-flash": {
     "family_id": "unknown/xing4-1-flash",
-    "canonical_family_name": "Xing4.1-flash",
+    "canonical_family_name": "Xing4.1-Flash",
     "provider": null,
     "version": "4.1",
     "source_aliases": {
       "artificial_analysis": [
-        "Xing4.1-flash"
+        "Xing4.1-Flash"
       ],
       "llmstats": []
     },
@@ -6537,7 +6535,7 @@
       "unknown/xing4-1-flash:default": {
         "variant_id": "unknown/xing4-1-flash:default",
         "deployment_profile_id": "unknown/xing4-1-flash:default:deployment",
-        "source_name": "Xing4.1-flash",
+        "source_name": "Xing4.1-Flash",
         "reasoning_effort": null,
         "deployment_profile": [],
         "fallback_enabled": false,
@@ -6545,29 +6543,29 @@
       }
     }
   },
-  "xai/grok-4-7": {
-    "family_id": "xai/grok-4-7",
-    "canonical_family_name": "Grok 4.7",
+  "xai/grok-5": {
+    "family_id": "xai/grok-5",
+    "canonical_family_name": "Grok 5",
     "provider": "xAI",
-    "version": "4.7",
+    "version": null,
     "source_aliases": {
       "artificial_analysis": [
-        "Grok 4.7 Xhigh"
+        "Grok 5 High"
       ],
       "llmstats": []
     },
     "source_ids": {},
     "source_urls": {
       "artificial_analysis": [
-        "https://artificialanalysis.ai/models/grok-4-7"
+        "https://artificialanalysis.ai/models/grok-5"
       ]
     },
     "variants": {
-      "xai/grok-4-7:xhigh": {
-        "variant_id": "xai/grok-4-7:xhigh",
-        "deployment_profile_id": "xai/grok-4-7:xhigh:deployment",
-        "source_name": "Grok 4.7 Xhigh",
-        "reasoning_effort": "xhigh",
+      "xai/grok-5:high": {
+        "variant_id": "xai/grok-5:high",
+        "deployment_profile_id": "xai/grok-5:high:deployment",
+        "source_name": "Grok 5 High",
+        "reasoning_effort": "high",
         "deployment_profile": [],
         "fallback_enabled": false,
         "parameter_count": null

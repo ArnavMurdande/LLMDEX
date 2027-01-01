@@ -1,21 +1,21 @@
 {
   "schema_version": "powerbi-v2-wide",
   "source_snapshot_dates": {
-    "artificial_analysis": "2026-12-31",
-    "llmstats": "2026-12-31"
+    "artificial_analysis": "2027-01-01",
+    "llmstats": "2027-01-01"
   },
   "earliest_catalog_event_date": "2026-03-16",
   "earliest_observed_snapshot_date": "2026-07-23",
-  "latest_observed_snapshot_date": "2026-12-31",
-  "catalog_event_row_count": 134,
-  "observed_snapshot_row_count": 42724,
+  "latest_observed_snapshot_date": "2027-01-01",
+  "catalog_event_row_count": 135,
+  "observed_snapshot_row_count": 43035,
   "historical_coverage_limitations": "Pre-LLMDEX historical rows represent repository-supported catalogue or release events and must not be interpreted as daily historical benchmark measurements.",
   "row_counts": {
     "artificial_analysis_benchmarks": 218,
     "llmstats_benchmarks": 323,
     "combined_latest": 1,
-    "model_family_history": 42858,
-    "provider_metadata": 33,
+    "model_family_history": 43170,
+    "provider_metadata": 34,
     "data_dictionary": 208
   },
   "column_counts": {
@@ -24,9 +24,9 @@
     "model_family_history": 36,
     "provider_metadata": 21
   },
-  "providers_discovered": 33,
+  "providers_discovered": 34,
   "providers_fully_enriched": 24,
-  "providers_requiring_metadata": 9,
+  "providers_requiring_metadata": 10,
   "unresolved_provider_ids": [
     "hy4",
     "inception",
@@ -36,6 +36,7 @@
     "liquid-ai",
     "nous-research",
     "reflection",
+    "spacex",
     "stepfun"
   ],
   "number_of_benchmark_columns": 60,
@@ -45,11 +46,11 @@
   "llmstats_general_missing_provider_count": 0,
   "llmstats_provider_populated_count": 323,
   "llmstats_provider_missing_count": 0,
-  "llmstats_availability_unknown_count": 251,
+  "llmstats_availability_unknown_count": 253,
   "malformed_name_count_detected": 0,
   "malformed_name_count_corrected": 0,
   "unresolved_malformed_name_count": 0,
-  "consensus_family_count": 10,
+  "consensus_family_count": 9,
   "empty_reserved_columns": [
     "aa_aime25",
     "aa_livecodebench",
@@ -62,17 +63,17 @@
   ],
   "corrected_open_weight_inconsistency_count": 155,
   "sha256_hashes": {
-    "artificial_analysis_benchmarks.csv": "3b14b8bc217d8dc0a8b0bc6217fd5777320bd0a2780e757d09d6e56d9535ecb7",
-    "llmstats_benchmarks.csv": "18bd5c6974b1091e39c49f89722e80cfb1ed20a165c050527b2470b761a161e6",
-    "combined_latest.json": "19408fb16ab9c51fd8d7ab0070a3ad5869ecc26409fee5df4f4af3c49fd24d07",
-    "model_family_history.csv": "e7d018dee6df6c2a1bba818b8924cf9e5ce2e4920eb656d1b6a115380e4c817a",
-    "provider_metadata.csv": "62f600c34c64f71f1d2d8f745e9d01d25bb15b94136f964aca75c274336aed5d",
-    "provider_metadata_validation.json": "557136c95f85327b656b79225d797c4eea07800a6d9927b3aaffd3fe5687e73d",
-    "data_dictionary.csv": "e13c820896c71fcd0b2674671b4b89910a64af53f40a86c005173cdbb27f08df"
+    "artificial_analysis_benchmarks.csv": "a3b84048a2d49b742a2ba075c021e4ccb3c6034eec9385adcbf1d3b1f9252993",
+    "llmstats_benchmarks.csv": "0ed8ebb500e1c55af0f6af67ba72977a5e0bee57b63a0c2373d5029af78bbe8a",
+    "combined_latest.json": "a222550c01410da7f2ef7df8fcc0198632a5c70e102d2320123e8f907405b9b9",
+    "model_family_history.csv": "92fe4ed3b7807256d34dc2a8c72ab32d949b656abdcd124d84e49e48ad3f693a",
+    "provider_metadata.csv": "7d44260e689600d8d01847e8d7d1e8a2268e5b6a1e16590cca7f5c3e0e79816e",
+    "provider_metadata_validation.json": "2fad96978b736f39f26599a8a1b24c2210caa484401b6fcf7db3c6b01668328a",
+    "data_dictionary.csv": "7a02454e3452fbb66421651fe7e915d193acf5ecf9828a9308b5c716d1ff1678"
   },
   "validation_status": "valid",
   "warnings": [
-    "Provider metadata required: hy4, inception, inclusionai, institute-of-foundation-models, k2, liquid-ai, nous-research, reflection, stepfun"
+    "Provider metadata required: hy4, inception, inclusionai, institute-of-foundation-models, k2, liquid-ai, nous-research, reflection, spacex, stepfun"
   ],
-  "generated_from_commit": "a6b4260874c4880f37506aea87c8be9dc5cc8401"
+  "generated_from_commit": "943369539a68b9b20d0f7a8d2152fd4857b6842e"
 }
