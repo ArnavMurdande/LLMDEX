@@ -1,20 +1,20 @@
 {
   "schema_version": "powerbi-v2-wide",
   "source_snapshot_dates": {
-    "artificial_analysis": "2027-01-01",
-    "llmstats": "2027-01-01"
+    "artificial_analysis": "2027-01-02",
+    "llmstats": "2027-01-02"
   },
   "earliest_catalog_event_date": "2026-03-16",
   "earliest_observed_snapshot_date": "2026-07-23",
-  "latest_observed_snapshot_date": "2027-01-01",
+  "latest_observed_snapshot_date": "2027-01-02",
   "catalog_event_row_count": 135,
-  "observed_snapshot_row_count": 43035,
+  "observed_snapshot_row_count": 43346,
   "historical_coverage_limitations": "Pre-LLMDEX historical rows represent repository-supported catalogue or release events and must not be interpreted as daily historical benchmark measurements.",
   "row_counts": {
     "artificial_analysis_benchmarks": 218,
     "llmstats_benchmarks": 323,
     "combined_latest": 1,
-    "model_family_history": 43170,
+    "model_family_history": 43481,
     "provider_metadata": 34,
     "data_dictionary": 208
   },
@@ -50,7 +50,7 @@
   "malformed_name_count_detected": 0,
   "malformed_name_count_corrected": 0,
   "unresolved_malformed_name_count": 0,
-  "consensus_family_count": 9,
+  "consensus_family_count": 10,
   "empty_reserved_columns": [
     "aa_aime25",
     "aa_livecodebench",
@@ -63,17 +63,17 @@
   ],
   "corrected_open_weight_inconsistency_count": 155,
   "sha256_hashes": {
-    "artificial_analysis_benchmarks.csv": "a3b84048a2d49b742a2ba075c021e4ccb3c6034eec9385adcbf1d3b1f9252993",
-    "llmstats_benchmarks.csv": "0ed8ebb500e1c55af0f6af67ba72977a5e0bee57b63a0c2373d5029af78bbe8a",
-    "combined_latest.json": "a222550c01410da7f2ef7df8fcc0198632a5c70e102d2320123e8f907405b9b9",
-    "model_family_history.csv": "92fe4ed3b7807256d34dc2a8c72ab32d949b656abdcd124d84e49e48ad3f693a",
-    "provider_metadata.csv": "7d44260e689600d8d01847e8d7d1e8a2268e5b6a1e16590cca7f5c3e0e79816e",
-    "provider_metadata_validation.json": "2fad96978b736f39f26599a8a1b24c2210caa484401b6fcf7db3c6b01668328a",
-    "data_dictionary.csv": "7a02454e3452fbb66421651fe7e915d193acf5ecf9828a9308b5c716d1ff1678"
+    "artificial_analysis_benchmarks.csv": "0fda0aad951402ae36ecf71f41159eca2a71dfd10dd151cc8f01e64b0b1b1666",
+    "llmstats_benchmarks.csv": "653b64c210f297246e8767c61c55d0e746b576d0b21fc8b4b6738daf99926bcd",
+    "combined_latest.json": "9906aa98ccf3fc64e5f0321301d7996da7fee817a45c5a58d35fc50bbe89ff25",
+    "model_family_history.csv": "45b6ca06c68a43096b7a687a77e88b193948c3b8bab9ebe26e9f69b1774481b4",
+    "provider_metadata.csv": "ade030ebb67c2582fdb671c1df153d4b36196eaeda6853627d2a0fea593634c9",
+    "provider_metadata_validation.json": "3704cd62af0180e362d6b9ffae37c1462b9ddb0ac1347177dd5322b2e796690c",
+    "data_dictionary.csv": "96ff9f4b43ab4673e6733a7fcfca69b9205e0097ccff7174391e52e8086f3ab8"
   },
   "validation_status": "valid",
   "warnings": [
     "Provider metadata required: hy4, inception, inclusionai, institute-of-foundation-models, k2, liquid-ai, nous-research, reflection, spacex, stepfun"
   ],
-  "generated_from_commit": "943369539a68b9b20d0f7a8d2152fd4857b6842e"
+  "generated_from_commit": "c057146541dbacbfc7320ead610782a0d259aab6"
 }
